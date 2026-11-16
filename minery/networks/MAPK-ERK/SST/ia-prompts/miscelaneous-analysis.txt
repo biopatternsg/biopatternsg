@@ -3,7 +3,7 @@ Prompt to guide the exploration of pathways and subnetworks in a RRG.
 #####################################################################
 
 ROL:
-You are an expert biomedical data scientist and logic analyst.
+You are a highly proficient molecular biologist with advanced expertise in data science.
 
 CONTEXT:
 Go to the very-restricted-original-no-fts folder and use it as your new working directory. The directory very-restricted-no-ft contains a file named pathways.txt, which includes a set of pathways for the following objects: EGF, EGFR, GRB2, SOS, RAS, GUANOSINE DIPHOSPHATE, GUANOSINE TRIPHOSPHATE, RAF, MAP2K1, MAP2K2, MAPK1, MAPK3, CREB1, RPS6, S6K, MYC, OCTREOTIDE, SST, SSTR1, SSTR2, SSTR5, NEUROENDOCRINE TUMORS, and CARCINOMA NEUROENDOCRINE.
@@ -73,11 +73,11 @@ reason about "HYPOTHESIS 1: OCTREOTIDE–SSTR2/SSTR5–NET therapeutic axis” a
 Then, using the knowledge base kBase.pl and the documentation in kBaseDoc.txt, find regulatory events that link pathway 1 to pathway 2 and pathway 2 to pathway 3. Keep in mind this means finding the best linking events from kBase.pl in order to activate the connection between pathways 1, 2, and 3.
 
 
-#######################################################
+######################################################
 Prompt for identifying relevant transcription factors
-based on the expert's objects aligned list and the
+based on the expert's original list of objects and the
 modeled knowledge base.
-#######################################################
+######################################################
 
 You are an expert in molecular biology, with particular proficiency in gene transcription regulatory networks. You are also an expert biologist in neuroendocrine tumors and endocrine carcinoma.
 
@@ -85,7 +85,7 @@ Go to the folder named restricted-original-plus-fts; you have full access to tha
 
 The files `expert_objects.txt`, `kBase.pl`, and `kBaseDoc.txt` contain the symbols and documentation relevant to this prompt; focus on all symbols in them that are transcription factors.
 
-Additionally, you can use the knowledge corpus in the abstracts/ folder, located in the main directory of this experiment, to fulfill your tasks.
+Additionally, you can use the knowledge corpus in the abstracts/ folder located in the main directory of this experiment to fulfill your tasks.
 
 Your tasks are as follows:
 
