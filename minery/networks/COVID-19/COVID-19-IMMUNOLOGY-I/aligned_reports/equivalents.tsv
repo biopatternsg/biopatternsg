@@ -1,0 +1,16 @@
+Symbol	Equivalent	Documentation	Criterion
+JAK	JAK3	event('IL2',association,'JAK3') PMID 16698439; synonyms.pl record JAK3 lists 'JAK'	PubTator synonym + kBase event text (Jak3/STAT5) confirms JAK3
+JAK	HOP	event('HOP',association,'SOX100B') PMID 32460025; synonyms.pl record HOP lists 'JAK'	PubTator synonym; verified alternative to JAK3
+MHC	HLA-C	event('COVID-19',association,'HLA-C') PMID 39173558; synonyms.pl record HLA-C lists 'MHC'	PubTator synonym + kBase doc uses MHC/major histocompatibility complex
+STAT	STAT92E	event('HOP',association,'STAT92E') PMID 42118999; synonyms.pl record STAT92E lists 'STAT'	PubTator synonym + kBase text (JAK-STAT pathway)
+CD4 +	CD4	event('TETRADECANOYLPHORBOL ACETATE',positive_correlation,'CD4') PMID 16698439; synonyms.pl record CD4 lists 'CD4 +'	PubTator synonym + kBase text uses CD4+ T lymphocytes
+CD8	CD8A	event('HLA-A',association,'CD8A') PMID 40469303; synonyms.pl record CD8A lists 'CD8'	PubTator synonym + kBase text uses CD8+ T-cell epitopes
+CD8 +	CD8A	event('HLA-A',association,'CD8A') PMID 40469303; synonyms.pl record CD8A lists 'CD8'	PubTator synonym; '+' denotes CD8-positive cells
+SARS-CoV-2	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029; synonyms.pl record COVID-19 lists 'SARS-COV-2'	PubTator synonym + kBase object-name list/text
+SARS-CoV	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029; synonyms.pl record COVID-19 lists 'SARS-COV'	PubTator synonym + kBase object-name list/text
+SARS-CoV-1	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029; synonyms.pl record COVID-19 lists 'SARS-COV-1 INFECTED' and 'SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS 1 (SARS-COV-1) INFECTION'	PubTator synonym variants + kBase evidence (loose viral/disease normalization)
+IMPα	KPNA1	event('KPNA1',association,'RUNX1T1') PMID 10951564; synonyms.pl record KPNA1 lists 'IMPORTIN ALPHA'	PubTator synonym + kBase doc uses importin-alpha
+IMPβ1	KPNB1	event('CYCLIC AMP',association,'KPNB1') PMID 19808100; synonyms.pl record KPNB1 lists 'IMPORTIN-BETA'	PubTator synonym + kBase doc uses importin-beta
+importin	KPNB1	event('CYCLIC AMP',association,'KPNB1') PMID 19808100; synonyms.pl record KPNB1 lists 'IMPORTIN-BETA'	Generic importin maps to canonical importin-beta main ID; kBase doc uses importin-beta
+MICA	1300017J02RIK	pretrained knowledge + synonyms.pl	Mouse ortholog of MICA; cross-listed in synonyms.pl records
+MICB	MILL2	pretrained knowledge + synonyms.pl	Mouse ortholog of MICB; cross-listed in synonyms.pl records

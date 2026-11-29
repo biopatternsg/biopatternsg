@@ -1,0 +1,13 @@
+Symbol	Documentation	Criterion
+JAK	event('IL2',association,'JAK3') PMID 16698439	Substituted by JAK3 (duplicate collapsed)
+MHC	event('COVID-19',association,'HLA-C') PMID 39173558	Substituted by HLA-C (duplicate collapsed)
+IMPα	event('KPNA1',association,'RUNX1T1') PMID 10951564	Substituted by KPNA1
+IMPβ1	event('CYCLIC AMP',association,'KPNB1') PMID 19808100	Substituted by KPNB1
+importin	event('CYCLIC AMP',association,'KPNB1') PMID 19808100	Substituted by KPNB1 (duplicate collapsed)
+STAT	event('HOP',association,'STAT92E') PMID 42118999	Substituted by STAT92E
+CD4 +	event('TETRADECANOYLPHORBOL ACETATE',positive_correlation,'CD4') PMID 16698439	Substituted by CD4 (duplicate collapsed)
+CD8 +	event('HLA-A',association,'CD8A') PMID 40469303	Substituted by CD8A
+CD8	event('HLA-A',association,'CD8A') PMID 40469303	Substituted by CD8A (duplicate collapsed)
+SARS-CoV-2	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted by COVID-19 (duplicate collapsed)
+SARS-CoV-1	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted by COVID-19 (duplicate collapsed)
+SARS-CoV	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted by COVID-19 (duplicate collapsed)

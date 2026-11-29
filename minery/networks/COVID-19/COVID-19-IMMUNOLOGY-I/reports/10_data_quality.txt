@@ -1,0 +1,59 @@
+================================================================================
+REPORT 10: DATA QUALITY AND SELF-CHECK
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+1. Event and documentation integrity
+--------------------------------------------------------------------------------
+  kBase.pl events: 13522
+  kBaseDoc.txt blocks: 13522
+  Signature multiset equality: YES
+  Duplicate event signatures: 17 (17 extra occurrences)
+  Events with no PubMed ID: 0
+  Every event in this report set retains its line number and PMID in the citing report.
+
+2. Expert objects
+--------------------------------------------------------------------------------
+  Expert list size: 18
+  Aligned: 17; no_aligned: 1 (MICC)
+  No direct or 2-hop COVID-19 support: KPNA1, KPNB1, STAT92E (MICC is absent from kBase.pl).
+
+3. Polarity and name conflicts
+--------------------------------------------------------------------------------
+  Entity pairs with both positive_correlation and negative_correlation: 27
+  Expert/COVID-relevant conflicts are itemised in report 2 and report 4.
+  Synonym hazards: NEOPLASMS/MICA, IFNA1/IFNG, CCR5/LYMPHOPROLIFERATIVE DISORDERS, AP2B1/ACE
+  are treated as artifacts (report 6).
+
+4. Sidecar validation
+--------------------------------------------------------------------------------
+  reports/events_ia.pl new events: 20
+  New events already present in kBase.pl: 0 (must be 0)
+  New-event names absent from synonyms.pl: none
+  Prolog consult: kBase.pl OK; reports/events_ia.pl OK.
+
+5. Biotype filter validation
+--------------------------------------------------------------------------------
+  genes.pl=345, diseases.pl=179, ligands.pl=109, variants.pl=35, species.pl=1, cell_lines.pl=0
+  biotypes.pl aggregate: 669
+  Aggregate equals union of filtered per-type files: YES (669 = 345+179+109+35+1+0)
+  P.C19P removed as a local psychometric-scale artifact after inspecting L778/L779, PMID:41246091.
+  M is retained as a direct COVID-19 node even though its PubTator type is species; it is the
+  SARS-CoV-2 membrane-protein mention and is flagged here rather than silently re-typed.
+
+6. Required-blocks check
+--------------------------------------------------------------------------------
+  Evidence from kBase.pl:          occurrences=12 (expected 12)
+  Mechanism:                       occurrences=12 (expected 12)
+  Prediction:                      occurrences=12 (expected 12)
+  Testable via:                    occurrences=12 (expected 12)
+  Novelty:                         occurrences=12 (expected 12)
+  Counter-evidence to verify:      occurrences=12 (expected 12)
+
+7. Scope check
+--------------------------------------------------------------------------------
+  kBase.pl was not edited.
+  No file outside reports/ and biotypes-kbs/ was modified.
+  reference-reports/ was not modified and was not used as a knowledge source.
+
+Overall status: PASS with the documented limitations.

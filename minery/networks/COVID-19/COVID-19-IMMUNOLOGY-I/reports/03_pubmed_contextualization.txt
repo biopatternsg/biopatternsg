@@ -1,0 +1,137 @@
+================================================================================
+REPORT 3: PubMed/PubTator CONTEXTUALIZATION
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Source policy
+--------------------------------------------------------------------------------
+  This report is local-only. All literature statements are grounded in:
+    - kBaseDoc.txt source sentences and their PUBMED_ID tokens;
+    - abstracts/abstracts_*.txt, objects_*.txt and relations_*.txt from PubTator.
+  No external PubMed/web search was used. Every event claim below includes the kBase.pl line
+  and the PubMed ID(s) carried by that event.
+
+PubMed coverage of the expert objects
+--------------------------------------------------------------------------------
+  JAK3         direct COVID-19 events= 1  distinct PMIDs=  1  example PMIDs=40410684
+  ORF6         direct COVID-19 events= 1  distinct PMIDs= 12  example PMIDs=33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908
+  ORF8         direct COVID-19 events= 1  distinct PMIDs= 12  example PMIDs=34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219
+  KPNA1        direct COVID-19 events= 0  distinct PMIDs=  0  no direct PMID
+  KPNB1        direct COVID-19 events= 0  distinct PMIDs=  0  no direct PMID
+  STAT92E      direct COVID-19 events= 0  distinct PMIDs=  0  no direct PMID
+  ACE2         direct COVID-19 events= 3  distinct PMIDs= 18  example PMIDs=33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104
+  CD4          direct COVID-19 events= 3  distinct PMIDs= 13  example PMIDs=19906920,38357647,39178263,40044048,41611759,41717445,41781826,41847859
+  CD8A         direct COVID-19 events= 3  distinct PMIDs= 21  example PMIDs=33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303
+  CCR5         direct COVID-19 events= 1  distinct PMIDs= 25  example PMIDs=32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810
+  CXCR4        direct COVID-19 events= 5  distinct PMIDs= 16  example PMIDs=33532792,34116286,34153417,34260965,34493195,34548411,34944610,35002537
+  MICA         direct COVID-19 events= 1  distinct PMIDs=  3  example PMIDs=35481955,35805975,41153412
+  MICB         direct COVID-19 events= 0  distinct PMIDs=  0  no direct PMID
+  MICC         direct COVID-19 events= 0  distinct PMIDs=  0  no direct PMID
+  HLA-A        direct COVID-19 events= 1  distinct PMIDs= 38  example PMIDs=32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810
+  HLA-B        direct COVID-19 events= 3  distinct PMIDs= 14  example PMIDs=33732261,34205992,34322810,35681490,35818892,36818472,39173558,39364548
+  HLA-C        direct COVID-19 events= 1  distinct PMIDs= 18  example PMIDs=33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472
+
+1. Viral entry and accessory-protein biology
+--------------------------------------------------------------------------------
+  event('COVID-19',association,'ACE2')  [kBase.pl:152; PMID:33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763]
+    source: Screening Biomarkers and Risk Factors for COVID-19 Progression in a Border Population Between Brazil-Bolivia. Background: The performance and genetic role in host response delineate investigative points of polymorphisms as potential biomarkers in viral infections. Methods: Thus, this research aimed to map biomarkers and risk factors in the severity of COVID-19 in individuals in Western Amazon (n = 243). Results:...
+  event('COVID-19',positive_correlation,'ACE2')  [kBase.pl:11461; PMID:42128157]
+  event('COVID-19',association,'ORF6')  [kBase.pl:2985; PMID:33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908,38084957,38265236,38507240,41005335]
+    source: Possible Role of Accessory Proteins in the Viral Replication for the 20I/501Y.V1 (B.1.1.7) SARS CoV-2 Variant. The emergence of new severe acute respiratory syndrome coronavirus-2 (SARS CoV-2) has been a global concern. The B.1.1.7 variant of SARS CoV-2 is reported to cause higher transmission. The study investigates the replication cycle and transcriptional pattern of the B.1.1.7 to hypothesis the possible role of...
+  event('ORF6',negative_correlation,'STAT1')  [kBase.pl:7397; PMID:37982908,38283360,38507240]
+    source: Our findings also corroborated previous reports that ORF6 blocks the nuclear import of IRF3 and STAT1 to inhibit IFN induction and signaling. PUBMED_ID: 37982908
+  event('KPNA2',association,'ORF6')  [kBase.pl:5596; PMID:32979938,38283360]
+  event('COVID-19',association,'ORF8')  [kBase.pl:2984; PMID:34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240]
+    source: Possible Role of Accessory Proteins in the Viral Replication for the 20I/501Y.V1 (B.1.1.7) SARS CoV-2 Variant. The emergence of new severe acute respiratory syndrome coronavirus-2 (SARS CoV-2) has been a global concern. The B.1.1.7 variant of SARS CoV-2 is reported to cause higher transmission. The study investigates the replication cycle and transcriptional pattern of the B.1.1.7 to hypothesis the possible role of...
+  event('ORF8',negative_correlation,'STAT1')  [kBase.pl:6009; PMID:36478862]
+  event('ORF8',positive_correlation,'IL6')  [kBase.pl:6255; PMID:38275971,39704167]
+    source: ORF8 treatment of RA-derived human osteoblasts (RA-hOBs) increased levels of inflammatory (TNF, IL6, CCL2) and bone resorption (RANKL/osteoprotegerin ratio) markers compared with healthy controls. PUBMED_ID: 39704167
+  event('HLA-A',association,'ORF8')  [kBase.pl:10961; PMID:35788229]
+    source: Here, we present an in silico study on the effects of the disulfide bonds in ORF8 on the aspects of the structural properties and binding properties with the human leukocyte antigen (HLA-A). PUBMED_ID: 35788229
+
+  Context: the local literature links ACE2 to viral entry, ORF6 to nuclear-import/STAT1 suppression,
+  and ORF8 to both STAT1 suppression and inflammatory cytokine induction. ORF8-HLA-A is a separate
+  association that may reflect MHC-I-directed immune evasion.
+
+2. Antigen presentation, NKG2D ligands and NK licensing
+--------------------------------------------------------------------------------
+  event('COVID-19',association,'HLA-A')  [kBase.pl:57; PMID:32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309]
+    source: On the other hand, HLA-A*24:02 and HLA-DRB1*09:01 alleles showed significantly lower frequencies specifically in the severe COVID-19 group. PUBMED_ID: 37777360
+  event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+  event('COVID-19',association,'HLA-C')  [kBase.pl:63; PMID:33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555]
+  event('COVID-19',association,'MICA')  [kBase.pl:768; PMID:35481955,35805975,41153412]
+    source: Genetic Variability in NKG2 Receptors and Their Ligands: Associations with SARS-CoV-2 Infection and COVID-19 Severity. BACKGROUND: The emergence of the COVID-19 pandemic has accelerated research into diverse immune response mechanisms. One key area of interest is the regulation of cytotoxic activity by Natural Killer (NK) cells. These cells rely on a dynamic interplay between activating and inhibitory surface...
+  event('MICA',bind,'KLRK1')  [kBase.pl:213; PMID:16698439,18754036,20419139,21179506,23235109,23527639,24962621,25078269,26041808,28379387,28500232,28578917,28684217,32112449,32518090,33599111,34394116,35481955,38035108,38091053,38378397,38511389,38598902,38742655,39470005,40563539,40726981]
+    source: MICA is a stress-regulated molecule recognized by the NK cell-activating receptor NKG2D. PUBMED_ID: 16698439
+  event('KLRK1',bind,'MICB')  [kBase.pl:616; PMID:18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618]
+    source: The NKG2D ligands MHC class I polypeptide-related sequence A and B (MICA, MICB) have been associated to CLE susceptibility. PUBMED_ID: 33687107
+  event('MICB',association,'CD8A')  [kBase.pl:9714; PMID:22184268,24556715,24962621,26569110]
+  event('CD8A',negative_correlation,'MICB')  [kBase.pl:9761; PMID:28578917]
+    source: Recombinant MICB induced a significant decrease in the levels of NKG2D receptor on effector NK and CD8+ T cells, which correlated with an impaired cytotoxic function. PUBMED_ID: 28578917
+
+  Context: HLA-A/B/C, MICA, MICB and KLRK1 form an integrated antigen-presentation/NKG2D module.
+  MICB is not directly linked to COVID-19 in kBase.pl, but it is embedded in this module via MICA
+  and KLRK1; the dual CD8A-MICB polarity is documented in the local source sentences.
+
+3. T-cell lymphopenia and JAK/STAT signaling
+--------------------------------------------------------------------------------
+  event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+    source: In vitro generation of COVID-19-specific T-cells from a subset of participants trended towards increased cytotoxic CD4+ and CD8+ T-cell activity in seroconverters and dysfunctional COVID-19-specific T-cell responses in non-seroconverters. PUBMED_ID: 41893738
+  event('CD4',negative_correlation,'COVID-19')  [kBase.pl:1510; PMID:41611759,42110410]
+    source: The numbers of CD4 + and CD8 + T cells were dramatically reduced in COVID-19 patients, especially in severe to critical patients, with an increase in the CD4 + :CD8 + ratio. PUBMED_ID: 41611759
+  event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+    source: Dynamics of Whole Transcriptome Analysis (WTA) and Surface markers expression (AbSeq) in Immune Cells of COVID-19 Patients and Recovered captured through Single Cell Genomics. Introduction: Single-cell multi-omics studies, such as multidimensional transcriptomics (whole transcriptomic analysis, WTA), and surface marker analysis (antibody sequencing, AbSeq), have turned out to be valuable techniques that offer...
+  event('CD8A',negative_correlation,'COVID-19')  [kBase.pl:1508; PMID:41611759,42110410]
+  event('CD8A',positive_correlation,'CD4')  [kBase.pl:558; PMID:41858408]
+  event('COVID-19',association,'JAK3')  [kBase.pl:332; PMID:40410684]
+    source: This review highlights the role of JAK3 in immune and epithelial cells, examines the adverse effects of oral JAK3 inhibitors in COVID-19 and other treatments, and discusses alternative therapeutic strategies for improving patient outcomes. PUBMED_ID: 40410684
+  event('JAK3',association,'CD8A')  [kBase.pl:3871; PMID:31494954,32215810,33584707,36100323]
+  event('JAK3',association,'CD4')  [kBase.pl:10647; PMID:36100323,37001436]
+  event('STAT3',positive_correlation,'COVID-19')  [kBase.pl:10777; PMID:39770330]
+    source: Equivocating and Deliberating on the Probability of COVID-19 Infection Serving as a Risk Factor for Lung Cancer and Common Molecular Pathways Serving as a Link. The COVID-19 infection caused by SARS-CoV-2 in late 2019 posed unprecedented global health challenges of massive proportions. The persistent effects of COVID-19 have become a subject of significant concern amongst the medical and scientific community. This...
+
+  Context: CD4/CD8 depletion and activation are both present in the local PubMed records; JAK3 and
+  STAT3 provide a signaling bridge. The same JAK3 node is a drug target for tofacitinib.
+
+4. Cytokine and chemokine amplification
+--------------------------------------------------------------------------------
+  event('COVID-19',association,'IFNG')  [kBase.pl:718; PMID:34493195,34543980,36214307,36506032,40803144,41847859,42023234]
+    source: Molecular docking suggested that active ingredients (including: licopyranocoumarin, Glycyrol and 3-3-Oxopropanoic acid) in LHQW played a role in treating COVID-19 by acting on CSF2, CXCL8, CCR5, NLRP3, IFNG and TNF. PUBMED_ID: 36506032
+  event('COVID-19',association,'TNF')  [kBase.pl:135; PMID:34322810,34483599,34493195,35714803,35987511,36214307,36506032,36702907,39390219,39928675,40121473,41359762,41588768,41847859,42023234]
+    source: Bronchoalveolar lavage single-cell transcriptomics reveals immune dysregulations driving COVID-19 severity. The continuous threats posed by Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2), the virus that causes COVID-19, including the emergence of potentially more infectious and deadly variants, necessitate ongoing studies to uncover novel and detailed mechanisms driving disease severity. Using...
+  event('COVID-19',association,'IL6')  [kBase.pl:139; PMID:34322810,34483599,34493195,35165525,40121473,40314039,40497942,41611759,41993206,42023234,42137841]
+    source: It has now been shown that the transmissibility and severity of COVID-19 infection can be affected by gene variants in both the human body (ACE2, HLA-B*4601, FcgammaRIIA, MBL, TMPRSS2, TNFA, IL6, blood group A antigen, etc.) PUBMED_ID: 34483599
+  event('IFNG',association,'CXCL9')  [kBase.pl:948; PMID:41066547,41711559]
+    source: LSD1 Inhibition Induces MHC-I and Dendritic Cell Activation to Promote Antitumor Immunity in Head and Neck Squamous Cell Carcinoma. Poor infiltration of CD8+ T cells and dysregulation of major histocompatibility complex 1 (MHC-I) confer resistance to anticancer immunotherapies. Inhibition of the epigenetic regulator lysine-specific demethylase 1 (LSD1) has been shown to increase CD8+ T cell infiltration in head and...
+  event('CCL2',positive_correlation,'COVID-19')  [kBase.pl:5326; PMID:34543980]
+  event('STAT3',positive_correlation,'COVID-19')  [kBase.pl:10777; PMID:39770330]
+
+  Context: IFNG/TNF/IL6 are directly associated with COVID-19; IFNG-CXCL9 links the cytokine
+  response to T-cell recruitment. STAT3 is positively correlated with COVID-19 and with several
+  cytokine/chemokine nodes.
+
+5. Drugs and perturbagens represented in the local PubMed records
+--------------------------------------------------------------------------------
+  event('JAK3',negative_correlation,'TOFACITINIB')  [kBase.pl:3421; PMID:32647892,32738245,39480504,40577521,42105147]
+    source: JAK/STAT signalling pathway is involved in the immune mechanism of Bullous pemphigoid. BACKGROUND: Bullous Pemphigoid (BP) is a common immune bullous disease, mainly affecting the elderly. However, the molecular pathogenesis of the JAK/STAT pathway in BP is not fully understood. OBJECTIVE: To characterize immune profiles and the key JAK/STAT pathway in BP patients. The clinical efficacy of the JAKi for BP patients...
+  event('COVID-19',negative_correlation,'TOFACITINIB')  [kBase.pl:276; PMID:35459733]
+  event('COVID-19',negative_correlation,'RUXOLITINIB')  [kBase.pl:278; PMID:35459733,40197709]
+  event('CCR5',negative_correlation,'MARAVIROC')  [kBase.pl:1484; PMID:26995879,28351707,28469959,31461746,32739404,34308790,35140134,36844201,38017505,40177773,40459692,40744845,40976299,41244297,41308987,41837138]
+    source: C-C chemokine receptor 5 is essential for conventional NK cell trafficking and liver injury in a murine hepatitis virus-induced fulminant hepatic failure model. BACKGROUND: Previous studies have demonstrated that natural killer (NK) cells migrated into the liver from peripheral organs and exerted cytotoxic effects on hepatocytes in virus-induced liver failure. AIM: This study aimed to investigate the potential...
+  event('CCR5',negative_correlation,'CENICRIVIROC')  [kBase.pl:477; PMID:32739404,35749425,36572146]
+  event('COVID-19',negative_correlation,'DEXAMETHASONE')  [kBase.pl:483; PMID:35007290,35749425,39319193]
+
+  Context: these are PubTator drug-target or treatment edges, not clinical outcome claims. They
+  identify perturbagens that can test the JAK/STAT and CCR5 hypotheses.
+
+6. Cross-source synthesis and limitations
+--------------------------------------------------------------------------------
+  The local PubMed/PubTator layer supports four robust themes: viral entry/accessory-protein
+  antagonism, MHC/NKG2D antigen presentation, T-cell depletion/activation, and cytokine
+  amplification. The most important local tensions are the dual CD4/CD8 signs, the dual
+  CD8A-MICB signs, the HLA-B association/negative-correlation conflict, and the ORF6/ORF8
+  divergence. These tensions are the basis of the hypotheses in report 5.
+
+  Limitations: kBaseDoc.txt is a modeled/annotated corpus, not a systematic review; the same
+  pair can be supported by different PMIDs with different cell types. Association edges do not
+  establish physical binding or causality. No external source was used to override local evidence.

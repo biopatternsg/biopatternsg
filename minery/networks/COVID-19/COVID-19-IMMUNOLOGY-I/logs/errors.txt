@@ -1,12 +1,296 @@
-Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/relations_1.txt, at line: 362
-No sentences for the event: COVID-19,association,HLA-A. PubMed: 33542445
-Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/objects_1.txt.
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 44
+No sentences for the event: #43740568#,association,P.S982A. PubMed: 38742159
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
 ----------------------------------------
-Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/relations_11.txt, at line: 764
-No sentences for the event: IFN1@,bind,IFNB1. PubMed: 34234281
-Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/objects_11.txt.
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 147
+No sentences for the event: COVID-19,association,IFNL4. PubMed: 40314039
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
 ----------------------------------------
-Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/relations_11.txt, at line: 770
-No sentences for the event: IFN1@,bind,IFNAR1. PubMed: 34234281
-Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-I/abstracts/objects_11.txt.
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 148
+No sentences for the event: DEATH,association,IFNL4. PubMed: 40314039
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 150
+No sentences for the event: INFECTIONS,association,IFNL4. PubMed: 40314039
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 152
+No sentences for the event: COVID-19,association,LRP1B. PubMed: 40314039
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 153
+No sentences for the event: COVID-19,association,FES. PubMed: 40314039
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 184
+No sentences for the event: COVID-19,negative_correlation,#3106#. PubMed: 41314220
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 338
+No sentences for the event: HIV INFECTIONS,association,ZNRD1ASP. PubMed: 28494720
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 414
+No sentences for the event: INFECTIONS,association,P.S653K,Q. PubMed: 33031103
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_1.txt, at line: 417
+No sentences for the event: INFECTIONS,association,P.S653A,T. PubMed: 33031103
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_1.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 276
+No sentences for the event: #3107#,positive_correlation,MYOTONIC DYSTROPHY. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 278
+No sentences for the event: HYPOPHYSITIS,positive_correlation,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 280
+No sentences for the event: THYROIDITIS,association,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 282
+No sentences for the event: COLITIS,positive_correlation,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 287
+No sentences for the event: ALOPECIA NEUROLOGIC DEFECTS AND ENDOCRINOPATHY SYNDROME,association,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 288
+No sentences for the event: HYPOTHYROIDISM,positive_correlation,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 289
+No sentences for the event: MYOTONIC DYSTROPHY,positive_correlation,#3107#. PubMed: 40935567
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 317
+No sentences for the event: NEOPLASMS,association,#925#. PubMed: 41098740
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 465
+No sentences for the event: #4297#,positive_correlation,VIRUS DISEASES. PubMed: 25475418
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 466
+No sentences for the event: #4297#,positive_correlation,CARCINOMA HEPATOCELLULAR. PubMed: 25475418
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 469
+No sentences for the event: CARCINOGENESIS,association,#4297#. PubMed: 25475418
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 477
+No sentences for the event: VIRUS DISEASES,positive_correlation,#4297#. PubMed: 25475418
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_10.txt, at line: 478
+No sentences for the event: CARCINOMA HEPATOCELLULAR,positive_correlation,#4297#. PubMed: 25475418
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_10.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_11.txt, at line: 176
+No sentences for the event: #7852#,association,WALDENSTROM MACROGLOBULINEMIA. PubMed: 42102951
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_11.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_11.txt, at line: 1042
+No sentences for the event: P.E1202Q,association,P.N764K. PubMed: 36755883
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_11.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_11.txt, at line: 1043
+No sentences for the event: P.N764K,association,P.N969K. PubMed: 36755883
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_11.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_12.txt, at line: 1023
+No sentences for the event: DRUG HYPERSENSITIVITY,association,TTC6. PubMed: 23817569
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_12.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_12.txt, at line: 1082
+No sentences for the event: CARCINOMA HEPATOCELLULAR,association,XPC. PubMed: 27057306
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_12.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_12.txt, at line: 1085
+No sentences for the event: CARCINOMA HEPATOCELLULAR,association,101929604. PubMed: 27057306
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_12.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_12.txt, at line: 1122
+No sentences for the event: GZMH,association,CD8A. PubMed: 31494954
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_12.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_12.txt, at line: 1130
+No sentences for the event: LEISHMANIASIS VISCERAL,association,GZMH. PubMed: 31494954
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_12.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 39
+No sentences for the event: #4277#,association,P.S102R. PubMed: 25990310
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 40
+No sentences for the event: #4277#,association,#4277#. PubMed: 25990310
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 159
+No sentences for the event: ENV,bind,CD4. PubMed: 40740680
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 162
+No sentences for the event: ENV,association,PANX1. PubMed: 40740680
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 166
+No sentences for the event: ADENOSINE TRIPHOSPHATE,association,ENV. PubMed: 40740680
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 167
+No sentences for the event: ENV,positive_correlation,CXCR4. PubMed: 40740680
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 171
+No sentences for the event: CCR5,positive_correlation,ENV. PubMed: 40740680
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 269
+No sentences for the event: ADAMANTANE,association,P.S31N. PubMed: 32786258
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 270
+No sentences for the event: INFECTIONS,association,P.S31N. PubMed: 32786258
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 271
+No sentences for the event: COVID-19,association,P.S31N. PubMed: 32786258
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_13.txt, at line: 566
+No sentences for the event: MYOSITIS,association,#3117#. PubMed: 41761579
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_13.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_2.txt, at line: 204
+No sentences for the event: COVID-19,association,CCR5AS. PubMed: 37499788
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_2.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_3.txt, at line: 762
+No sentences for the event: POLYSACCHARIDES,association,#43740568#. PubMed: 42018455
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_3.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_3.txt, at line: 810
+No sentences for the event: DEUTERIUM,association,#43740568#. PubMed: 42101997
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_3.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_3.txt, at line: 812
+No sentences for the event: HYDROGEN,association,#43740568#. PubMed: 42101997
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_3.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 60
+No sentences for the event: #7297#,association,ARTHRITIS PSORIATIC. PubMed: 42009010
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 65
+No sentences for the event: #7297#,association,MULTIPLE SCLEROSIS. PubMed: 42009010
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 80
+No sentences for the event: #7297#,association,LUPUS ERYTHEMATOSUS SYSTEMIC. PubMed: 42009010
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 82
+No sentences for the event: #7297#,association,AUTOIMMUNE DISEASES OF THE NERVOUS SYSTEM. PubMed: 42009010
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 99
+No sentences for the event: #7297#,association,SJOGREN\'S SYNDROME. PubMed: 42009010
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 746
+No sentences for the event: MUCOCUTANEOUS LYMPH NODE SYNDROME,association,LINC01149. PubMed: 28855716
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 757
+No sentences for the event: BEHCET SYNDROME,association,GIMAP2. PubMed: 30069262
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 804
+No sentences for the event: BEHCET SYNDROME,association,GIMAP4. PubMed: 30069262
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 860
+No sentences for the event: AGRANULOCYTOSIS,association,MICA-AS1. PubMed: 32519199
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 910
+No sentences for the event: ARTHRITIS RHEUMATOID,association,101929739. PubMed: 32831971
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 941
+No sentences for the event: BEHCET SYNDROME,association,PALLD. PubMed: 37271218
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 942
+No sentences for the event: MUSCULAR DYSTROPHY CONGENITAL WITH CENTRAL NERVOUS SYSTEM INVOLVEMENT,association,PALLD. PubMed: 37271218
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 971
+No sentences for the event: DISEASE,association,RARA. PubMed: 9643569
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_4.txt, at line: 972
+No sentences for the event: LEUKEMIA MYELOID ACUTE,association,RARA. PubMed: 9643569
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_4.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_5.txt, at line: 299
+No sentences for the event: #6441#,positive_correlation,COVID-19. PubMed: 42139264
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_5.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_5.txt, at line: 423
+No sentences for the event: LEUKEMIA MYELOMONOCYTIC ACUTE,positive_correlation,#861#. PubMed: 28513614
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_5.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_6.txt, at line: 42
+No sentences for the event: DORSOMORPHIN,negative_correlation,SMAD9. PubMed: 22144105
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_6.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_6.txt, at line: 49
+No sentences for the event: DORSOMORPHIN,negative_correlation,SMAD5. PubMed: 22144105
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_6.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_6.txt, at line: 1128
+No sentences for the event: BETA-THALASSEMIA,association,#3043#. PubMed: 37342325
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_6.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_6.txt, at line: 1133
+No sentences for the event: COVID-19,association,#3043#. PubMed: 37342325
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_6.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_7.txt, at line: 205
+No sentences for the event: PSORIASIS,association,MICA-AS1. PubMed: 22914738
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_7.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_7.txt, at line: 1006
+No sentences for the event: AUTOIMMUNE DISEASES,association,#8572#. PubMed: 42028851
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_7.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_7.txt, at line: 1007
+No sentences for the event: GRAVES DISEASE,association,#8572#. PubMed: 42028851
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_7.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_7.txt, at line: 1009
+No sentences for the event: ARTHRITIS RHEUMATOID,association,#8572#. PubMed: 42028851
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_7.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_8.txt, at line: 745
+No sentences for the event: LIVER FAILURE,positive_correlation,#3106#. PubMed: 42141720
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_8.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_9.txt, at line: 325
+No sentences for the event: GATA2,association,MIR206. PubMed: 27089330
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_9.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_9.txt, at line: 327
+No sentences for the event: HIV INFECTIONS,association,IGKV3-15. PubMed: 35911762
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_9.txt.
+----------------------------------------
+Error in file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/relations_9.txt, at line: 328
+No sentences for the event: IGKV3-15,negative_correlation,HLA-C. PubMed: 35911762
+Please check the objects' file minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50/abstracts/objects_9.txt.
 ----------------------------------------

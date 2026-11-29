@@ -1,0 +1,140 @@
+================================================================================
+REPORT 1: CROSS-CORRELATIVE ANALYSIS -- MAIN FINDINGS
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+1. LOGIC EXTRACTION SUMMARY
+--------------------------------------------------------------------------------
+
+Knowledge base (kBase.pl): 13,523 lines, ~6,750 bidirectional events
+6 relationship types: association, negative_correlation, positive_correlation,
+                       bind, cotreatment, comparison
+
+Expert objects (61 total, from aligned.pl):
+  Viral proteins:    ORF6, ORF8
+  Nuclear transport: KPNB1, IPO7, STAT92E
+  JAK/STAT pathway:  JAK3, STAT1, STAT2, STAT3, STAT4, STAT5A, TYK2
+  Viral entry:       ACE2, TMPRSS2, BSG, FURIN, AP2B1
+  Immune receptors:  CD4, CD8A, CCR5, CXCR4, CCR2, CXCR3, CXCR6
+  NKG2D pathway:     KLRK1, KLRC1, KLRC2, MICA, MICB, ULBP1/2/3
+  MHC/HLA:           HLA-A, HLA-B, HLA-C, HLA-E, HLA-DRB1, HLA-DQA1, HLA-DQB1, HLA-DPB1
+  KIR:               KIR3DL1, KIR3DL2, KIR3DL3, KIR2DL1, KIR2DL2, KIR2DL3, KIR2DL4, KIR2DS1, KIR2DS4
+  Immune checkpoints: PDCD1, CTLA4, CD274, HAVCR2, LAG3, TIGIT
+  Cytokines:         IFNG, IL6, TNF, IL15, IL1B, IFNA1, IFNB1, IL10, IL12B
+  Signaling regulators: SOCS3, NLRC5, EZH2, KDM1A, METTL14, PCSK9, STING1
+  Other:             CLEC4D, NLRP3, CXCL9, CXCL10, NLRP3
+  Disease:           COVID-19, POST-ACUTE COVID-19 SYNDROME
+  Drugs:             BARICITINIB, RUXOLITINIB, TOFACITINIB, PF-06651600, NEZULCITINIB, 
+                     MARAVIROC, LERONLIMAB, CENICRIVIROC, EVOLOCUMAB, ALIROCUMAB,
+                     GSK-2816126, DECITABINE, DEXAMETHASONE, SAIKOSAPONIN D,
+                     MOLNUPIRAVIR, NIRMATRELVIR, PAXLOVID, REMDESIVIR
+
+Supporting data files:
+  - synonyms.pl: 443 PubTator entity names and their synonyms
+  - aligned.pl: Maps expert objects to PubTator-aligned entity names (61 aligned)
+  - biotypes-kbs/: Entity type catalog (genes, diseases, variants, ligands, species) - COVID-19 filtered
+  - abstracts/: 13 batches of abstracts, objects, and relations from PubTator
+  - kBaseDoc.txt: Full documentation of each interaction with PubMed source sentences
+
+================================================================================
+
+2. COVID-19 INTERACTIONS IN KBASE (quantitative breakdown)
+--------------------------------------------------------------------------------
+
+Total COVID-19 events: 525 (380 unique entities)
+
+  association            299  (57%)
+  negative_correlation   144  (27%)  -- typically treatment/drug
+  positive_correlation    82  (16%)
+
+Drugs/compounds (negative_correlation = therapeutic):
+  48 distinct drugs including:
+  - Antivirals: REMDESIVIR, FAVIPIRAVIR, MOLNUPIRAVIR, PAXLOVID, ENSITRELVIR
+  - JAK inhibitors: BARICITINIB, TOFACITINIB, RUXOLITINIB, NEZULCITINIB, PF-06651600
+  - CCR5 antagonists: MARAVIROC, CENICRIVIROC, LERONLIMAB
+  - PCSK9 inhibitors: EVOLOCUMAB, ALIROCUMAB, INCLISIRAN
+  - Epigenetic modulators: GSK-2816126 (EZH2), DECITABINE
+  - Natural compounds: SAIKOSAPONIN D
+  - Monoclonal antibodies: NIVOLUMAB, PEMBROLIZUMAB, IPILIMUMAB, ATEZOLIZUMAB, etc.
+  - Corticosteroids: DEXAMETHASONE, METHYLPREDNISOLONE, PREDNISOLONE
+
+Genetic/protein variants associated with COVID-19 (39 total, curated):
+  27 genetic (RS): RS12979860 (IFNL4), RS2070788 (TMPRSS2), RS4702 (FURIN),
+    RS35803318, RS76635825, RS7301582 (KLRC1), RS1264457 (HLA-E),
+    RS1051792 (MICA), RS333 (CCR5 delta32), RS12252 (IFITM3),
+    RS1799752/RS4646994 (ACE1 I/D), RS2285666, RS2106809, RS2074192,
+    RS5186 (AGTR1), RS429358 (APOE), RS35044562 (LZTFL1),
+    RS11549407 (HBB), RS5743313 (TLR3), RS1870377 (KDR),
+    RS2228014 (CXCR4), RS73635825, RS721917 (SFTPD), RS76152249 (IL1RL1),
+    RS140473595, RS200180615 (ACE2)
+  12 protein: C.2518A>G (CCL2), C.1202T>C/P.L401P (JAK3),
+    C.138C>T (CXCR4), G.55029A>G (CCR5), P.V64I (CCR2),
+    P.G363S/P.M594I (TYK2/STAT2), P.S476F/P.V168L/P.W318C (IFNAR1),
+    P.C271Y (IFNAR2)
+  Full documentation: reports/variants-hc.txt (if created)
+
+Expert objects directly linked to COVID-19 (35/61):
+  LINKED: JAK3, ORF6, ORF8, STAT1, STAT2, STAT3, ACE2, CD4, CD8A, CCR5,
+          CXCR4, MICA, HLA-A, HLA-B, HLA-C, TYK2, TMPRSS2, CCR2,
+          IFNG, IL6, TNF, CD274, PDCD1, KLRK1, SOCS3, NLRC5, KIR3DL1,
+          KIR2DL1, HLA-E, IL15, IFNA1, KLRC1, KLRC2
+  NOT DIRECTLY LINKED (26): KPNB1, IPO7, STAT92E, STAT4, STAT5A, 
+          1300017J02RIK, MICB, MILL2, EZH2, KDM1A, PCSK9, METTL14,
+          STING1, HAVCR2, LAG3, TIGIT, CLEC4D, CTLA4, BSG, FURIN,
+          CXCL10, CXCL9, NLRP3, MARAVIROC, BARICITINIB, EVOLOCUMAB, GSK-2816126
+  (Note: Many NOT DIRECTLY LINKED have high-confidence inferred edges in events_ia.pl)
+
+================================================================================
+
+3. HLA/KIR -- COVID-19 RISK ALLELES
+--------------------------------------------------------------------------------
+
+Risk alleles (higher susceptibility/severity):
+  HLA-A*11:01, HLA-C*04:01, HLA-B*35, HLA-B*39, HLA-DRB1*07:01,
+  HLA-DRB1*11:01, HLA-DRB1*03:01, HLA-B*44:02, HLA-C*05:01,
+  HLA-B*50:01:01, HLA-C*06:02:01, HLA-DRB1*15:01:01
+
+Protective alleles (lower susceptibility/severity):
+  HLA-B*14:02, HLA-C*08:02, HLA-A*24:02, HLA-DRB1*09:01,
+  HLA-A*02:01, HLA-B*51:01, HLA-B*18, HLA-B*49, HLA-DQB1*04:02,
+  HLA-B*40:01, HLA-B*13:02, HLA-DRB1*08:01, HLA-C*07:04,
+  HLA-DQB1*03:03, HLA-A*31:01, HLA-B*44:03, HLA-B*57:01
+
+KIR/COVID-19 axis:
+  KIR3DL3*00802        -- high-risk allele for infection
+  KIR3DL1 + HLA-Bw4    -- protective combination
+  KIR2DL1              -- reduced frequency in COVID-19 (protective)
+  KIR2DS4              -- may increase risk (with HLA-C*04)
+  KIR3DL3              -- positive correlation with COVID-19 (risk)
+  KIR3DL1              -- association with COVID-19 (protective with Bw4)
+
+================================================================================
+
+4. NEW ENTITIES ADDED TO EXPERT OBJECTS
+--------------------------------------------------------------------------------
+
+Added 11 new objects of interest, all PubTator-aligned:
+
+  Viral entry:          BSG, FURIN
+  Chemokines:           CXCL10, CXCL9
+  Inflammasome:         NLRP3
+  Immune checkpoints:   CTLA4
+  Drugs:                MARAVIROC, BARICITINIB, EVOLOCUMAB, GSK-2816126
+
+Total expert objects: 61 (50 original unique + 11 new)
+================================================================================
+
+5. SYNONYMOUS INTERACTIONS DETECTED
+--------------------------------------------------------------------------------
+
+| Synonym Group           | Type           | Event Pairs | True/Artifact |
+|------------------------|----------------|-------------|---------------|
+| MICA = 1300017J02RIK   | Gene synonym   | ~10         | TRUE          |
+| MICB = MILL2            | Gene synonym   | ~5          | TRUE          |
+| STING1 = TMEM173       | Gene synonym   | 4           | TRUE          |
+| DRUG HYPERSENS = HYPERSENS | Term drift | 8           | TRUE          |
+| NEOPLASMS = MICA       | PubTator artifact | 12       | ARTIFACT      |
+| AP2B1 = ACE            | Cryptic        | 1           | UNCERTAIN     |
+
+All 61 aligned objects exist in synonyms.pl (PubTator-verified).
+================================================================================

@@ -1,0 +1,27 @@
+Symbol	Substitute	Documentation	Criterion
+JAK	JAK3	event('IL2',association,'JAK3') PMID 16698439	Substituted; PubTator synonym (JAK3 record lists JAK) + kBase evidence; duplicate JAK3 line collapsed
+JAK3	JAK3	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+MHC	HLA-C	event('COVID-19',association,'HLA-C') PMID 39173558	Substituted; MHC synonym of HLA-C + kBase doc; duplicate HLA-C line collapsed
+ORF6	ORF6	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+ORF8	ORF8	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+IMPα	KPNA1	event('KPNA1',association,'RUNX1T1') PMID 10951564	Substituted; IMPORTIN ALPHA synonym + kBase doc
+IMPβ1	KPNB1	event('CYCLIC AMP',association,'KPNB1') PMID 19808100	Substituted; IMPORTIN-BETA synonym + kBase doc
+importin	KPNB1	event('CYCLIC AMP',association,'KPNB1') PMID 19808100	Substituted; duplicate KPNB1 line collapsed
+STAT	STAT92E	event('HOP',association,'STAT92E') PMID 42118999	Substituted; STAT synonym of STAT92E + kBase text
+ACE2	ACE2	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+CD4 +	CD4	event('TETRADECANOYLPHORBOL ACETATE',positive_correlation,'CD4') PMID 16698439	Substituted; CD4 + synonym of CD4; duplicate CD4 line collapsed
+CD4	CD4	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+CD8 +	CD8A	event('HLA-A',association,'CD8A') PMID 40469303	Substituted; CD8 + synonym of CD8A
+CD8	CD8A	event('HLA-A',association,'CD8A') PMID 40469303	Substituted; duplicate CD8A line collapsed
+CCR5	CCR5	n/a - main identifier in synonyms.pl	Unchanged (Case A/B)
+CXCR4	CXCR4	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+SARS-CoV-2	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted; SARS-CoV-2 in COVID-19 synonym list; duplicate COVID-19 line collapsed
+SARS-CoV-1	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted; SARS-CoV-1 variants in COVID-19 synonym list; duplicate COVID-19 line collapsed
+SARS-CoV	COVID-19	event('CHLOROQUINE',negative_correlation,'COVID-19') PMID 32020029	Substituted; SARS-CoV in COVID-19 synonym list; duplicate COVID-19 line collapsed
+COVID-19	COVID-19	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+MICA	MICA	n/a - main identifier in synonyms.pl	Unchanged (Case A/B)
+MICB	MICB	n/a - main identifier in synonyms.pl	Unchanged (Case A/B)
+MICC	MICC	absent from synonyms.pl and kBase.pl	No valid main identifier (Case D); retained as no_aligned
+HLA-A	HLA-A	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+HLA-B	HLA-B	n/a - main identifier in synonyms.pl	Unchanged (Case A)
+HLA-C	HLA-C	n/a - main identifier in synonyms.pl	Unchanged (Case A)

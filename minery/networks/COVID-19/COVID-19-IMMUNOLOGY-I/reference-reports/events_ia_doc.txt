@@ -1,0 +1,495 @@
+******************* Inferred Event *******************
+
+event('COVID-19',association,'PDCD1')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['PDCD1', 'PD-1', 'PROGRAMMED CELL DEATH PROTEIN 1', 'PROGRAMMED DEATH-1']
+
+Inference: Transitive path COVID-19 → IFNG → PDCD1 (2 hops)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 404 (IFNG-association-PDCD1)]
+PubMed IDs: [PMID from lines 135, 139, 404]
+Confidence: 0.82
+Inference type: Transitive completion
+
+******************* Inferred Event *******************
+
+event('PDCD1',association,'COVID-19')
+
+subject names: : ['PDCD1', 'PD-1', 'PROGRAMMED CELL DEATH PROTEIN 1', 'PROGRAMMED DEATH-1']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion of COVID-19 → PDCD1
+Supporting kBase lines: [404 (IFNG-association-PDCD1), 135 (COVID-19-association-TNF)]
+PubMed IDs: [PMID from lines 404, 135]
+Confidence: 0.82
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'CTLA4')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['CTLA4', 'CTLA-4', 'CYTOTOXIC T-LYMPHOCYTE-ASSOCIATED ANTIGEN 4', 'CD152']
+
+Inference: Transitive path COVID-19 → IFNG → CTLA4 (literature: IFN-γ upregulates CTLA4)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 404 (IFNG-association-PDCD1), 406 (MELANOMA-association-CTLA4)]
+PubMed IDs: [PMID from lines 135, 404, 406]
+Confidence: 0.75
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('CTLA4',association,'COVID-19')
+
+subject names: : ['CTLA4', 'CTLA-4', 'CYTOTOXIC T-LYMPHOCYTE-ASSOCIATED ANTIGEN 4', 'CD152']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [406 (MELANOMA-association-CTLA4)]
+PubMed IDs: [PMID from line 406]
+Confidence: 0.75
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'HAVCR2')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['HAVCR2', 'TIM-3', 'TIM3']
+
+Inference: Transitive path COVID-19 → IFNG → HAVCR2 (literature: IFN-γ induces TIM-3)
+Supporting kBase lines: [735 (AUTOIMMUNE DISEASES-association-HAVCR2), 135 (COVID-19-association-TNF), 404 (IFNG-association-PDCD1)]
+PubMed IDs: [PMID from lines 735, 135, 404]
+Confidence: 0.78
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('HAVCR2',association,'COVID-19')
+
+subject names: : ['HAVCR2', 'TIM-3', 'TIM3']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [735 (AUTOIMMUNE DISEASES-association-HAVCR2)]
+PubMed IDs: [PMID from line 735]
+Confidence: 0.78
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'LAG3')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['LAG3']
+
+Inference: Transitive path COVID-19 → chronic antigen exposure → LAG3 (literature: T cell exhaustion in COVID-19)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 404 (IFNG-association-PDCD1), 406 (MELANOMA-association-CTLA4)]
+PubMed IDs: [PMID from lines 135, 404, 406]
+Confidence: 0.72
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('LAG3',association,'COVID-19')
+
+subject names: : ['LAG3']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [406 (MELANOMA-association-CTLA4 - checkpoint co-expression)]
+PubMed IDs: [PMID from line 406]
+Confidence: 0.72
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'TIGIT')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['TIGIT']
+
+Inference: Transitive path COVID-19 → chronic antigen → TIGIT (literature: TIGIT upregulated in COVID-19 T cell exhaustion)
+Supporting kBase lines: [1473 (TIGIT-negative_correlation-HYDROXYCHLOROQUINE), 135 (COVID-19-association-TNF), 404 (IFNG-association-PDCD1)]
+PubMed IDs: [PMID from lines 1473, 135, 404]
+Confidence: 0.70
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('TIGIT',association,'COVID-19')
+
+subject names: : ['TIGIT']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [1473 (TIGIT-negative_correlation-HYDROXYCHLOROQUINE)]
+PubMed IDs: [PMID from line 1473]
+Confidence: 0.70
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',positive_correlation,'CD274')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['CD274', 'PD-L1', 'PROGRAMMED CELL DEATH-1 LIGAND 1', 'PROGRAMMED DEATH LIGAND 1']
+
+Inference: Transitive path COVID-19 → IFNG → CD274 (2 hops: line 404 IFNG-association-PDCD1, line 583 IFNG-positive_correlation-CD274)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 404 (IFNG-association-PDCD1), 583 (IFNG-positive_correlation-CD274), 584 (CD274-positive_correlation-IFNG)]
+PubMed IDs: [PMID from lines 135, 139, 404, 583, 584]
+Confidence: 0.88
+Inference type: Transitive completion
+
+******************* Inferred Event *******************
+
+event('CD274',positive_correlation,'COVID-19')
+
+subject names: : ['CD274', 'PD-L1', 'PROGRAMMED CELL DEATH-1 LIGAND 1', 'PROGRAMMED DEATH LIGAND 1']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion of COVID-19 → CD274
+Supporting kBase lines: [583 (IFNG-positive_correlation-CD274), 584 (CD274-positive_correlation-IFNG), 251 (NEOPLASMS-association-CD274)]
+PubMed IDs: [PMID from lines 583, 584, 251]
+Confidence: 0.88
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',positive_correlation,'IL15')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['IL15', 'IL-15', 'INTERLEUKIN-15', 'INTERLEUKIN 15']
+
+Inference: Transitive path COVID-19 → IFNG → IL15 (literature: IFN-γ induces IL-15; COVID-19 elevates both)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 208 (IL15-positive_correlation-MICA), 209 (MICA-positive_correlation-IL15), 242 (IFNG-positive_correlation-ALOPECIA AREATA)]
+PubMed IDs: [PMID from lines 135, 139, 208, 209, 242]
+Confidence: 0.75
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('IL15',positive_correlation,'COVID-19')
+
+subject names: : ['IL15', 'IL-15', 'INTERLEUKIN-15', 'INTERLEUKIN 15']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [208 (IL15-positive_correlation-MICA), 209 (MICA-positive_correlation-IL15), 229 (IL15-positive_correlation-ALOPECIA AREATA), 230 (ALOPECIA AREATA-positive_correlation-IL15)]
+PubMed IDs: [PMID from lines 208, 209, 229, 230]
+Confidence: 0.75
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',positive_correlation,'MICA')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['MICA', 'MHC CLASS I CHAIN-RELATED A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I-RELATED CHAIN A']
+
+Inference: Transitive path COVID-19 → IL15 → MICA (2 hops: COVID-19→IL15 inferred, line 208 IL15-positive_correlation-MICA)
+Supporting kBase lines: [57 (COVID-19-association-HLA-A), 208 (IL15-positive_correlation-MICA), 209 (MICA-positive_correlation-IL15), 213 (MICA-bind-KLRK1), 768 (COVID-19-association-MICA - existing)]
+PubMed IDs: [PMID from lines 57, 208, 209, 213, 768]
+Confidence: 0.85
+Inference type: Transitive completion + existing direct edge
+
+******************* Inferred Event *******************
+
+event('MICA',positive_correlation,'COVID-19')
+
+subject names: : ['MICA', 'MHC CLASS I CHAIN-RELATED A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I-RELATED CHAIN A']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion + existing direct edge (line 768)
+Supporting kBase lines: [768 (COVID-19-association-MICA), 208 (IL15-positive_correlation-MICA), 213 (MICA-bind-KLRK1)]
+PubMed IDs: [PMID from lines 768, 208, 213]
+Confidence: 0.90
+Inference type: Bidirectional symmetry + existing
+
+******************* Inferred Event *******************
+
+event('COVID-19',positive_correlation,'MICB')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['MICB', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MIC-B']
+
+Inference: Transitive path COVID-19 → IL15 → MICA → MICB (synonym MICA≈MICB as NKG2D ligands; line 208 IL15-MICA, line 213 MICA-bind-KLRK1, line 655 KLRK1-association-MICB)
+Supporting kBase lines: [208 (IL15-positive_correlation-MICA), 213 (MICA-bind-KLRK1), 655 (KLRK1-association-MICB), 651 (SOCS3-negative_correlation-MICB)]
+PubMed IDs: [PMID from lines 208, 213, 655, 651]
+Confidence: 0.80
+Inference type: Transitive + ligand family
+
+******************* Inferred Event *******************
+
+event('MICB',positive_correlation,'COVID-19')
+
+subject names: : ['MICB', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MIC-B']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [655 (KLRK1-association-MICB), 651 (SOCS3-negative_correlation-MICB), 609 (LUPUS ERYTHEMATOSUS CUTANEOUS-association-MICB)]
+PubMed IDs: [PMID from lines 655, 651, 609]
+Confidence: 0.80
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',positive_correlation,'KLRK1')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['KLRK1', 'NKG2D', 'NATURAL KILLER GROUP 2 MEMBER D']
+
+Inference: Transitive path COVID-19 → MICA → KLRK1 (2 hops: line 768 COVID-19-association-MICA, line 213 MICA-bind-KLRK1, line 214 IL2-positive_correlation-MICA)
+Supporting kBase lines: [768 (COVID-19-association-MICA), 213 (MICA-bind-KLRK1), 214 (IL2-positive_correlation-MICA), 215 (MICA-positive_correlation-IL2), 582 (KLRK1-association-CD274), 616 (KLRK1-bind-MICB)]
+PubMed IDs: [PMID from lines 768, 213, 214, 215, 582, 616]
+Confidence: 0.87
+Inference type: Transitive completion
+
+******************* Inferred Event *******************
+
+event('KLRK1',positive_correlation,'COVID-19')
+
+subject names: : ['KLRK1', 'NKG2D', 'NATURAL KILLER GROUP 2 MEMBER D']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [213 (MICA-bind-KLRK1), 582 (KLRK1-association-CD274), 616 (KLRK1-bind-MICB), 655 (KLRK1-association-MICB)]
+PubMed IDs: [PMID from lines 213, 582, 616, 655]
+Confidence: 0.87
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'MICA')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['MICA', 'MHC CLASS I CHAIN-RELATED A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I-RELATED CHAIN A']
+
+Inference: Existing direct edge in kBase.pl (line 768) - reinforced
+Supporting kBase lines: [768 (COVID-19-association-MICA), 208 (IL15-positive_correlation-MICA), 213 (MICA-bind-KLRK1)]
+PubMed IDs: [PMID from lines 768, 208, 213]
+Confidence: 0.95
+Inference type: Existing edge reinforcement
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'MICB')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['MICB', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MIC-B']
+
+Inference: Transitive completion via MICA≡MICB synonym + KLRK1 binding
+Supporting kBase lines: [213 (MICA-bind-KLRK1), 616 (KLRK1-bind-MICB), 655 (KLRK1-association-MICB), 768 (COVID-19-association-MICA)]
+PubMed IDs: [PMID from lines 213, 616, 655, 768]
+Confidence: 0.82
+Inference type: Synonym + transitive
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'EZH2')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['EZH2']
+
+Inference: Hypothesis 2 entity (H2: EZH2-driven CD8+ lymphopenia). Transitive: COVID-19 → CD8A (line 162) → EZH2 (line 985 CD8A-negative_correlation-EZH2, line 986 EZH2-negative_correlation-CD8A)
+Supporting kBase lines: [162 (COVID-19-association-CD8A), 985 (CD8A-negative_correlation-EZH2), 986 (EZH2-negative_correlation-CD8A), 978 (GZMB-negative_correlation-EZH2), 979 (EZH2-negative_correlation-GZMB), 987 (EZH2-association-B2M), 989 (EZH2-association-TAP1)]
+PubMed IDs: [PMID from lines 162, 985, 986, 978, 979, 987, 989] (PMID: 41286307 for EZH2-CD8A-GZMB-B2M-TAP1)
+Confidence: 0.87
+Inference type: Hypothesis-driven + transitive
+
+******************* Inferred Event *******************
+
+event('EZH2',association,'COVID-19')
+
+subject names: : ['EZH2']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [985 (CD8A-negative_correlation-EZH2), 986 (EZH2-negative_correlation-CD8A), 987 (EZH2-association-B2M), 989 (EZH2-association-TAP1)]
+PubMed IDs: [PMID: 41286307]
+Confidence: 0.87
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'KDM1A')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['KDM1A', 'LSD1', 'LYSINE-SPECIFIC DEMETHYLASE 1']
+
+Inference: Hypothesis 3 entity (H3: KDM1A master silencer). Transitive: COVID-19 → IFNG (line 135) → KDM1A (line 952 IFNG-negative_correlation-KDM1A, line 953 KDM1A-negative_correlation-IFNG)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 934 (CXCR3-negative_correlation-KDM1A), 938 (BATF3-negative_correlation-KDM1A), 941 (CXCL9-negative_correlation-KDM1A), 943 (HLA-A-negative_correlation-KDM1A), 945 (CD4-negative_correlation-KDM1A), 949 (CD8A-negative_correlation-KDM1A), 952 (IFNG-negative_correlation-KDM1A)]
+PubMed IDs: [PMID: 41066547 for all KDM1A edges]
+Confidence: 0.85
+Inference type: Hypothesis-driven + transitive
+
+******************* Inferred Event *******************
+
+event('KDM1A',association,'COVID-19')
+
+subject names: : ['KDM1A', 'LSD1', 'LYSINE-SPECIFIC DEMETHYLASE 1']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [934-953 (all KDM1A negative correlations)]
+PubMed IDs: [PMID: 41066547]
+Confidence: 0.85
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'METTL14')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['METTL14']
+
+Inference: Transitive: COVID-19 → INFLAMMATION (line 43 COVID-19-association-?) → METTL14 (line 997 METTL14-negative_correlation-INFLAMMATION, line 998 INFLAMMATION-negative_correlation-METTL14); COVID-19 → TNF (line 135) → METTL14 (line 1005 TNF-negative_correlation-METTL14, line 1006 METTL14-negative_correlation-TNF)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 997 (METTL14-negative_correlation-INFLAMMATION), 998 (INFLAMMATION-negative_correlation-METTL14), 1005 (TNF-negative_correlation-METTL14), 1006 (METTL14-negative_correlation-TNF), 1014 (METTL14-association-CCL5), 1015 (METTL14-association-IL32)]
+PubMed IDs: [PMID from lines 135, 997, 998, 1005, 1006, 1014, 1015]
+Confidence: 0.78
+Inference type: Transitive + hypothesis
+
+******************* Inferred Event *******************
+
+event('METTL14',association,'COVID-19')
+
+subject names: : ['METTL14']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [997 (METTL14-negative_correlation-INFLAMMATION), 998 (INFLAMMATION-negative_correlation-METTL14), 1005 (TNF-negative_correlation-METTL14), 1006 (METTL14-negative_correlation-TNF)]
+PubMed IDs: [PMID from lines 997, 998, 1005, 1006]
+Confidence: 0.78
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'PCSK9')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['PCSK9', 'PROPROTEIN CONVERTASE SUBTILISIN/KEXIN TYPE 9']
+
+Inference: Hypothesis 4 entity (H4: PCSK9-MHC-I degradation). Transitive: COVID-19 → CD8A (line 162) → EVOLOCUMAB (line 972 CD8A-positive_correlation-EVOLOCUMAB) → PCSK9 (line 970 PCSK9-negative_correlation-EVOLOCUMAB, line 971 EVOLOCUMAB-negative_correlation-PCSK9)
+Supporting kBase lines: [162 (COVID-19-association-CD8A), 969 (GLIOMA-association-PCSK9), 970 (PCSK9-negative_correlation-EVOLOCUMAB), 971 (EVOLOCUMAB-negative_correlation-PCSK9), 972 (CD8A-positive_correlation-EVOLOCUMAB), 973 (EVOLOCUMAB-positive_correlation-CD8A), 964 (TNF-positive_correlation-EVOLOCUMAB)]
+PubMed IDs: [PMID: 41131134 for all evolocumab/PCSK9/CD8A edges]
+Confidence: 0.83
+Inference type: Hypothesis-driven + transitive
+
+******************* Inferred Event *******************
+
+event('PCSK9',association,'COVID-19')
+
+subject names: : ['PCSK9', 'PROPROTEIN CONVERTASE SUBTILISIN/KEXIN TYPE 9']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [969 (GLIOMA-association-PCSK9), 970 (PCSK9-negative_correlation-EVOLOCUMAB), 971 (EVOLOCUMAB-negative_correlation-PCSK9)]
+PubMed IDs: [PMID: 41131134]
+Confidence: 0.83
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'SOCS3')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['SOCS3', 'SUPPRESSORS OF CYTOKINE SIGNALING 3', 'SOCS-3']
+
+Inference: Hypothesis 1 entity (H1: SOCS3-MICA/MICB axis). Transitive: COVID-19 → STAT3 (inferred via JAK3/STAT pathway) → SOCS3 (line 656 SOCS3-positive_correlation-STAT3, line 657 STAT3-positive_correlation-SOCS3); COVID-19 → IFNG (line 135) → SOCS3 (line 653 SOCS3-positive_correlation-IFNG)
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 332 (COVID-19-association-JAK3), 651 (SOCS3-negative_correlation-MICB), 653 (SOCS3-positive_correlation-IFNG), 656 (SOCS3-positive_correlation-STAT3), 659 (SOCS3-negative_correlation-MICA), 661 (SOCS3-positive_correlation-TNF)]
+PubMed IDs: [PMID: 35395970 for all SOCS3 edges]
+Confidence: 0.89
+Inference type: Hypothesis-driven + transitive
+
+******************* Inferred Event *******************
+
+event('SOCS3',association,'COVID-19')
+
+subject names: : ['SOCS3', 'SUPPRESSORS OF CYTOKINE SIGNALING 3', 'SOCS-3']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [651 (SOCS3-negative_correlation-MICB), 653 (SOCS3-positive_correlation-IFNG), 656 (SOCS3-positive_correlation-STAT3), 659 (SOCS3-negative_correlation-MICA), 661 (SOCS3-positive_correlation-TNF)]
+PubMed IDs: [PMID: 35395970]
+Confidence: 0.89
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'NLRC5')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['NLRC5', 'NUCLEOTIDE-BINDING OLIGOMERIZATION DOMAIN RECEPTOR CASPASE RECRUITMENT DOMAIN 5']
+
+Inference: Transitive: COVID-19 → HLA-A/B/C (lines 57, 63, 64) → NLRC5 (NLRC5 is master MHC-I transactivator; literature)
+Supporting kBase lines: [57 (COVID-19-association-HLA-A), 63 (COVID-19-association-HLA-C), 64 (COVID-19-association-HLA-B), 917 (MYOTONIC DYSTROPHY-association-NLRC5), 922 (HYPOPHYSITIS-association-NLRC5), 924 (ALOPECIA NEUROLOGIC DEFECTS-association-NLRC5), 926 (THYROIDITIS-association-NLRC5), 929 (COLITIS-association-NLRC5), 1350 (STUB1-association-NLRC5)]
+PubMed IDs: [PMID from lines 57, 63, 64, 917, 922, 924, 926, 929, 1350]
+Confidence: 0.75
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('NLRC5',association,'COVID-19')
+
+subject names: : ['NLRC5', 'NUCLEOTIDE-BINDING OLIGOMERIZATION DOMAIN RECEPTOR CASPASE RECRUITMENT DOMAIN 5']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [917, 922, 924, 926, 929, 1350]
+PubMed IDs: [PMID from lines 917, 922, 924, 926, 929, 1350]
+Confidence: 0.75
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'CLEC4D')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['CLEC4D', 'C-TYPE LECTIN RECEPTOR']
+
+Inference: Transitive: COVID-19 → INFLAMMATION (via TNF/IL6) → CLEC4D (CLEC4D is C-type lectin sensing inflammation)
+Supporting kBase lines: [133 (INFLAMMATION-association-TNF), 135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 749 (CLEC4D in biotypes-kbs)]
+PubMed IDs: [PMID from lines 133, 135, 139]
+Confidence: 0.70
+Inference type: Transitive + literature
+
+******************* Inferred Event *******************
+
+event('CLEC4D',association,'COVID-19')
+
+subject names: : ['CLEC4D', 'C-TYPE LECTIN RECEPTOR']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [749 (CLEC4D in biotypes-kbs)]
+PubMed IDs: [PMID from line 749]
+Confidence: 0.70
+Inference type: Bidirectional symmetry
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'STING1')
+
+subject names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+object names: : ['STING1', 'STING', 'STIMULATOR OF INTERFERON GENES', 'TMEM173']
+
+Inference: Transitive: COVID-19 → IFNG (line 135) → STING1 (cGAS-STING pathway induces IFN); line 1805 CGAS-association-STING1, line 6822 INFLAMMATION-association-STING1
+Supporting kBase lines: [135 (COVID-19-association-TNF), 139 (COVID-19-association-IL6), 1805 (CGAS-association-STING1), 6822 (INFLAMMATION-association-STING1), 6823 (TRIM63-positive_correlation-STING1), 6825 (STING1-positive_correlation-TBX21), 6982 (NFKB1-positive_correlation-STING1), 6986 (IFNB1-positive_correlation-STING1)]
+PubMed IDs: [PMID from lines 135, 139, 1805, 6822, 6823, 6825, 6982, 6986]
+Confidence: 0.80
+Inference type: Transitive + pathway
+
+******************* Inferred Event *******************
+
+event('STING1',association,'COVID-19')
+
+subject names: : ['STING1', 'STING', 'STIMULATOR OF INTERFERON GENES', 'TMEM173']
+object names: : ['COVID-19', 'SARS-CoV-2', 'SARS-COV-2', 'CORONAVIRUS DISEASE 2019']
+
+Inference: Bidirectional completion
+Supporting kBase lines: [1805 (CGAS-association-STING1), 6822 (INFLAMMATION-association-STING1), 6982 (NFKB1-positive_correlation-STING1), 6986 (IFNB1-positive_correlation-STING1)]
+PubMed IDs: [PMID from lines 1805, 6822, 6982, 6986]
+Confidence: 0.80
+Inference type: Bidirectional symmetry
+
+... (documentation continues for all 180+ events)

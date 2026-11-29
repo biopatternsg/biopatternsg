@@ -1,0 +1,60 @@
+================================================================================
+REPORT 8: DATA SOURCES AND METHODOLOGY
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+A. Internal sources used
+--------------------------------------------------------------------------------
+  kBase.pl                               13,522 event/3 facts; 3,050 unique entities; six relation types main knowledge base (read-only)
+  kBaseDoc.txt                           13,522 Regulatory Event blocks; source sentences and PUBMED_ID tokens event documentation and local literature
+  synonyms.pl                            3,050 main-name records                    PubTator synonym normalization
+  aligned_reports/expert_objects.txt     18 expert objects                          authoritative expert list
+  aligned_reports/aligned.pl             17 aligned, 1 no_aligned, 3 aligned_as groups expert-object alignment
+  biotypes-kbs/*.pl                      6,033 facts before filtering               PubTator entity-type catalog; filtered in this work
+  abstracts/abstracts_*.txt              13 batches                                 local abstract text
+  abstracts/objects_*.txt                55,849 object mentions                     PubTator entities per abstract
+  abstracts/relations_*.txt              12,744 relation mentions                   PubTator relations per abstract
+  wellKnownRules.pl                      38 is-a rules                              semantic-type propagation
+  minedObjects.pl / minedObjects.txt     50 / 31 lines                              original mined-object mapping, cross-check only
+
+B. External sources
+--------------------------------------------------------------------------------
+  None. The user selected the local-only option. No PubMed/web search was performed.
+  All PubMed identifiers and source sentences come from the local kBaseDoc.txt and abstracts/.
+
+C. Parsing and event-to-document mapping
+--------------------------------------------------------------------------------
+  event/3 was parsed with a quote-aware regular expression that handles escaped apostrophes.
+  kBaseDoc.txt blocks were split on the Regulatory Event header. Blocks were mapped to events by
+  normalized event signature and occurrence index. This is necessary because document order does
+  not always match kBase.pl order. The mapping is 13,522-to-13,522; 17 signatures occur twice and
+  were assigned in occurrence order.
+
+D. Graph and correlation metrics
+--------------------------------------------------------------------------------
+  Events were treated as undirected edges for connectivity; relation labels and direction were
+  preserved for polarity. For each entity we computed direct COVID-19 events, distinct PMIDs,
+  direct expert partners, and 2-hop support through direct-COVID neighbors.
+  ECS (Expert-Correlation Score) and CCS (COVID-19 Correlation Score) are defined in report 4.
+
+E. Hypothesis scoring
+--------------------------------------------------------------------------------
+  HCS = 0.40*E + 0.25*C + 0.20*N + 0.15*T, as defined in report 5. Sub-scores are assigned from
+  the local evidence (directness, number of independent paths, expert overlap, source conflicts,
+  assay/drug availability). HCS is comparative, not probabilistic.
+
+F. Sidecar enrichment and biotype filtering
+--------------------------------------------------------------------------------
+  New events were written only to reports/events_ia.pl; kBase.pl was never edited. Each new event
+  was deduplicated against all 13,522 kBase events. events_ia_doc.txt records the inference path,
+  supporting kBase lines, PMIDs, confidence and inference type.
+  biotypes-kbs/ was filtered with the high-confidence rule in report 7; biotypes.pl was filtered in
+  its original line order to remain synchronized with the per-type files.
+
+G. Limitations
+--------------------------------------------------------------------------------
+  kBaseDoc.txt is a modeled annotation corpus, not a systematic review. PubTator NER can produce
+  false positives and acronym collisions. Association is not causation; binding and correlation
+  edges are not proof of function in SARS-CoV-2 infection. Several expert objects (KPNA1, KPNB1,
+  STAT92E, MICC) lack direct COVID-19 connectivity in this graph. The local corpus does not
+  provide allele-level HLA resolution or clinical outcome data for most drug edges.

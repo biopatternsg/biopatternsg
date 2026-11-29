@@ -1,0 +1,631 @@
+================================================================================
+REPORT 4: OBJECTS HIGHLY CORRELATED WITH THE EXPERT OBJECTS AND WITH COVID-19
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Metrics (all inputs are local kBase.pl/kBaseDoc.txt evidence)
+--------------------------------------------------------------------------------
+Expert-Correlation Score (ECS):
+  ECS = 0.45*min(1, expert_partners/2) + 0.25*min(1, shared_direct_COVID_neighbors/3)
+        + 0.20*min(1, direct_COVID_events/3) + 0.10*min(1, distinct_COVID_PMIDs/5)
+COVID-19 Correlation Score (CCS):
+  CCS = 0.50*min(1, direct_COVID_events/3) + 0.20*min(1, 2hop_paths/3)
+        + 0.20*min(1, expert_partners/3) + 0.10*(entity has a biotype assignment)
+Scores are comparative rankings, not probabilities. Every underlying event retains its line/PMID.
+Citation convention: every event line carries its kBase.pl line and PubMed ID(s).
+
+Top objects by ECS (expert-correlated)
+--------------------------------------------------------------------------------
+IFNG                                     ECS=1.000 experts=9 directCOVID=3 2hop=46
+  expert partners: CCR5, CD4, CD8A, CXCR4, HLA-A, HLA-C, JAK3, MICB, ORF6
+    event('IFNG',association,'CD4')  [kBase.pl:221; PMID:16698439,17109473,19200602,29107145,40613499,41918735,41941698,41999211,42025778,42102812]
+    event('HLA-A',association,'IFNG')  [kBase.pl:436; PMID:31511383,39864283]
+    event('CD8A',positive_correlation,'IFNG')  [kBase.pl:1528; PMID:31477625,31877315,41654469,41813671,42009357,42105873]
+    event('IFNG',positive_correlation,'CD8A')  [kBase.pl:1529; PMID:31477625,31877315,41654469,41813671,42009357,42105873]
+    event('IFNG',association,'JAK3')  [kBase.pl:4565; PMID:19104082,35492074,37403086]
+    event('IFNG',association,'CD8A')  [kBase.pl:5537; PMID:28500232,35659704,38214610,38940584,41918735,41932347,41972181,42025778]
+TNF                                      ECS=1.000 experts=8 directCOVID=3 2hop=42
+  expert partners: CD4, CD8A, HLA-A, HLA-B, HLA-C, MICB, ORF6, ORF8
+    event('TNF',association,'CD4')  [kBase.pl:567; PMID:17109473,41941698]
+    event('TNF',association,'CD8A')  [kBase.pl:717; PMID:40803144]
+    event('TNF',positive_correlation,'HLA-A')  [kBase.pl:4714; PMID:27480135]
+    event('HLA-A',positive_correlation,'TNF')  [kBase.pl:4715; PMID:27480135]
+    event('TNF',positive_correlation,'HLA-C')  [kBase.pl:4716; PMID:27480135]
+    event('HLA-C',positive_correlation,'TNF')  [kBase.pl:4717; PMID:27480135]
+IL6                                      ECS=1.000 experts=5 directCOVID=3 2hop=31
+  expert partners: CCR5, CD4, JAK3, ORF6, ORF8
+    event('ORF6',negative_correlation,'IL6')  [kBase.pl:5986; PMID:35746745]
+    event('IL6',negative_correlation,'ORF6')  [kBase.pl:5987; PMID:35746745]
+    event('IL6',association,'ORF8')  [kBase.pl:6151; PMID:38654668]
+    event('ORF8',positive_correlation,'IL6')  [kBase.pl:6255; PMID:38275971,39704167]
+    event('IL6',positive_correlation,'ORF8')  [kBase.pl:6256; PMID:38275971,39704167]
+    event('IL6',positive_correlation,'CCR5')  [kBase.pl:8907; PMID:40747422,41838743]
+IFNA1                                    ECS=1.000 experts=3 directCOVID=3 2hop=23
+  expert partners: CD4, CD8A, ORF6
+    event('ORF6',negative_correlation,'IFNA1')  [kBase.pl:5623; PMID:33097660,37982908,38084957,38265236,38283360,39480836]
+    event('IFNA1',negative_correlation,'ORF6')  [kBase.pl:5624; PMID:33097660,37982908,38084957,38265236,38283360,39480836]
+    event('IFNA1',association,'CD4')  [kBase.pl:6347; PMID:40635091]
+    event('IFNA1',association,'ORF6')  [kBase.pl:7389; PMID:37747932]
+    event('IFNA1',association,'CD8A')  [kBase.pl:9201; PMID:40553564]
+IL1B                                     ECS=1.000 experts=2 directCOVID=3 2hop=22
+  expert partners: CD4, ORF8
+    event('ORF8',positive_correlation,'IL1B')  [kBase.pl:6152; PMID:38654668]
+    event('IL1B',positive_correlation,'ORF8')  [kBase.pl:6153; PMID:38654668]
+    event('IL1B',negative_correlation,'CD4')  [kBase.pl:7382; PMID:42143505]
+    event('CD4',negative_correlation,'IL1B')  [kBase.pl:7383; PMID:42143505]
+CCL2                                     ECS=1.000 experts=2 directCOVID=3 2hop=13
+  expert partners: CCR5, ORF8
+    event('CCR5',association,'CCL2')  [kBase.pl:5690; PMID:38449806]
+    event('ORF8',association,'CCL2')  [kBase.pl:6150; PMID:38654668]
+    event('CCL2',positive_correlation,'ORF8')  [kBase.pl:6260; PMID:39704167]
+    event('ORF8',positive_correlation,'CCL2')  [kBase.pl:6261; PMID:39704167]
+STAT3                                    ECS=0.960 experts=6 directCOVID=3 2hop=35
+  expert partners: ACE2, CCR5, CD4, JAK3, MICA, MICB
+    event('STAT3',positive_correlation,'CCR5')  [kBase.pl:1779; PMID:11278738,28469959]
+    event('CCR5',positive_correlation,'STAT3')  [kBase.pl:1780; PMID:11278738,28469959]
+    event('STAT3',positive_correlation,'JAK3')  [kBase.pl:3397; PMID:40577521,41624848,42105147]
+    event('JAK3',positive_correlation,'STAT3')  [kBase.pl:3398; PMID:40577521,41624848,42105147]
+    event('JAK3',association,'STAT3')  [kBase.pl:3449; PMID:37001436,40744660,41388548]
+    event('STAT3',positive_correlation,'ACE2')  [kBase.pl:6640; PMID:42044812]
+TGFB1                                    ECS=0.960 experts=4 directCOVID=3 2hop=11
+  expert partners: CD4, CD8A, CXCR4, HLA-B
+    event('HLA-B',association,'TGFB1')  [kBase.pl:7587; PMID:39010233]
+    event('TGFB1',association,'CD4')  [kBase.pl:9006; PMID:19917773,42148108]
+    event('TGFB1',association,'CD8A')  [kBase.pl:11991; PMID:39379371,41257391]
+    event('CXCR4',positive_correlation,'TGFB1')  [kBase.pl:12663; PMID:41257391]
+    event('TGFB1',positive_correlation,'CXCR4')  [kBase.pl:12664; PMID:41257391]
+AGT                                      ECS=0.960 experts=2 directCOVID=3 2hop=4
+  expert partners: ACE2, MICA
+    event('ACE2',positive_correlation,'AGT')  [kBase.pl:2959; PMID:33980688]
+    event('AGT',positive_correlation,'ACE2')  [kBase.pl:2960; PMID:33980688]
+    event('AGT',negative_correlation,'MICA')  [kBase.pl:13240; PMID:33100902]
+    event('MICA',negative_correlation,'AGT')  [kBase.pl:13241; PMID:33100902]
+CENICRIVIROC                             ECS=0.893 experts=2 directCOVID=2 2hop=6
+  expert partners: CCR5, CXCR4
+    event('CCR5',negative_correlation,'CENICRIVIROC')  [kBase.pl:477; PMID:32739404,35749425,36572146]
+    event('CENICRIVIROC',negative_correlation,'CCR5')  [kBase.pl:478; PMID:32739404,35749425,36572146]
+    event('CXCR4',negative_correlation,'CENICRIVIROC')  [kBase.pl:4535; PMID:32739404]
+    event('CENICRIVIROC',negative_correlation,'CXCR4')  [kBase.pl:4536; PMID:32739404]
+RUXOLITINIB                              ECS=0.873 experts=3 directCOVID=2 2hop=14
+  expert partners: CCR5, CD8A, JAK3
+    event('RUXOLITINIB',association,'JAK3')  [kBase.pl:3462; PMID:40825469]
+    event('CD8A',negative_correlation,'RUXOLITINIB')  [kBase.pl:9944; PMID:38293201,41980031]
+    event('RUXOLITINIB',negative_correlation,'CD8A')  [kBase.pl:9945; PMID:38293201,41980031]
+    event('CCR5',negative_correlation,'RUXOLITINIB')  [kBase.pl:11736; PMID:26851503,38507500]
+    event('RUXOLITINIB',negative_correlation,'CCR5')  [kBase.pl:11737; PMID:26851503,38507500]
+MARAVIROC                                ECS=0.873 experts=3 directCOVID=2 2hop=12
+  expert partners: CCR5, CD4, CXCR4
+    event('CCR5',negative_correlation,'MARAVIROC')  [kBase.pl:1484; PMID:26995879,28351707,28469959,31461746,32739404,34308790,35140134,36844201,38017505,40177773,40459692,40744845,40976299,41244297,41308987,41837138]
+    event('MARAVIROC',negative_correlation,'CCR5')  [kBase.pl:1485; PMID:26995879,28351707,28469959,31461746,32739404,34308790,35140134,36844201,38017505,40177773,40459692,40744845,40976299,41244297,41308987,41837138]
+    event('MARAVIROC',association,'CCR5')  [kBase.pl:1820; PMID:39495239]
+    event('CXCR4',negative_correlation,'MARAVIROC')  [kBase.pl:2560; PMID:28351707]
+    event('MARAVIROC',negative_correlation,'CXCR4')  [kBase.pl:2561; PMID:28351707]
+    event('CD4',negative_correlation,'MARAVIROC')  [kBase.pl:12992; PMID:41837138]
+HYDROXYCHLOROQUINE                       ECS=0.873 experts=3 directCOVID=2 2hop=6
+  expert partners: CCR5, CD4, CD8A
+    event('CD8A',negative_correlation,'HYDROXYCHLOROQUINE')  [kBase.pl:1465; PMID:37531383]
+    event('HYDROXYCHLOROQUINE',negative_correlation,'CD8A')  [kBase.pl:1466; PMID:37531383]
+    event('CD4',negative_correlation,'HYDROXYCHLOROQUINE')  [kBase.pl:1467; PMID:37531383]
+    event('HYDROXYCHLOROQUINE',negative_correlation,'CD4')  [kBase.pl:1468; PMID:37531383]
+    event('CCR5',negative_correlation,'HYDROXYCHLOROQUINE')  [kBase.pl:1471; PMID:37531383]
+    event('HYDROXYCHLOROQUINE',negative_correlation,'CCR5')  [kBase.pl:1472; PMID:37531383]
+S                                        ECS=0.867 experts=4 directCOVID=1 2hop=14
+  expert partners: ACE2, CD4, CD8A, HLA-A
+    event('S',bind,'ACE2')  [kBase.pl:199; PMID:41910405,42146763]
+    event('S',association,'CD8A')  [kBase.pl:804; PMID:36408799,39456150,41280906,41510294,41767267]
+    event('S',bind,'CD8A')  [kBase.pl:1531; PMID:41759822]
+    event('S',association,'CD4')  [kBase.pl:1534; PMID:41759822,42095075,42107895]
+    event('CD8A',positive_correlation,'S')  [kBase.pl:1935; PMID:41525819,42107895]
+    event('S',positive_correlation,'CD8A')  [kBase.pl:1936; PMID:41525819,42107895]
+HLA-DRB1                                 ECS=0.867 experts=4 directCOVID=1 2hop=5
+  expert partners: CD4, CD8A, HLA-A, MICA
+    event('HLA-DRB1',association,'CD8A')  [kBase.pl:5550; PMID:39230170]
+    event('HLA-A',association,'HLA-DRB1')  [kBase.pl:7173; PMID:42009010]
+    event('HLA-DRB1',association,'CD4')  [kBase.pl:7184; PMID:42009010]
+    event('MICA',association,'HLA-DRB1')  [kBase.pl:12378; PMID:22100839]
+CCR2                                     ECS=0.867 experts=2 directCOVID=1 2hop=11
+  expert partners: CD4, CD8A
+    event('CCR2',association,'CD4')  [kBase.pl:9594; PMID:41446843]
+    event('CCR2',association,'CD8A')  [kBase.pl:12560; PMID:35407496]
+CCL5                                     ECS=0.853 experts=5 directCOVID=2 2hop=13
+  expert partners: ACE2, CCR5, CD8A, CXCR4, JAK3
+    event('CCR5',association,'CCL5')  [kBase.pl:1480; PMID:12495636,32549766,38017505,40177773,40459692,40595568,40842867,41066593,41145447,41592892]
+    event('CCR5',bind,'CCL5')  [kBase.pl:1750; PMID:10037796,25586117,38449806,39908288,40976299,41934610]
+    event('ACE2',negative_correlation,'CCL5')  [kBase.pl:1827; PMID:39495239]
+    event('CCL5',negative_correlation,'ACE2')  [kBase.pl:1828; PMID:39495239]
+    event('CCL5',positive_correlation,'CCR5')  [kBase.pl:5712; PMID:11278738,38889772]
+    event('CCR5',positive_correlation,'CCL5')  [kBase.pl:5713; PMID:11278738,38889772]
+TOFACITINIB                              ECS=0.853 experts=3 directCOVID=2 2hop=23
+  expert partners: CCR5, CD8A, JAK3
+    event('JAK3',negative_correlation,'TOFACITINIB')  [kBase.pl:3421; PMID:32647892,32738245,39480504,40577521,42105147]
+    event('TOFACITINIB',negative_correlation,'JAK3')  [kBase.pl:3422; PMID:32647892,32738245,39480504,40577521,42105147]
+    event('TOFACITINIB',bind,'JAK3')  [kBase.pl:3730; PMID:41763339]
+    event('CD8A',negative_correlation,'TOFACITINIB')  [kBase.pl:4533; PMID:32738245]
+    event('TOFACITINIB',negative_correlation,'CD8A')  [kBase.pl:4534; PMID:32738245]
+    event('TOFACITINIB',association,'JAK3')  [kBase.pl:8833; PMID:41656985]
+LIPOPOLYSACCHARIDES                      ECS=0.853 experts=3 directCOVID=2 2hop=17
+  expert partners: CCR5, CXCR4, JAK3
+    event('CCR5',positive_correlation,'LIPOPOLYSACCHARIDES')  [kBase.pl:1396; PMID:36404927]
+    event('LIPOPOLYSACCHARIDES',positive_correlation,'CCR5')  [kBase.pl:1397; PMID:36404927]
+    event('CXCR4',positive_correlation,'LIPOPOLYSACCHARIDES')  [kBase.pl:3200; PMID:40657324]
+    event('LIPOPOLYSACCHARIDES',positive_correlation,'CXCR4')  [kBase.pl:3201; PMID:40657324]
+    event('LIPOPOLYSACCHARIDES',association,'JAK3')  [kBase.pl:3766; PMID:41788896]
+CCL4                                     ECS=0.853 experts=3 directCOVID=2 2hop=8
+  expert partners: CCR5, CD8A, HLA-A
+    event('HLA-A',association,'CCL4')  [kBase.pl:446; PMID:31511383]
+    event('CCR5',association,'CCL4')  [kBase.pl:1483; PMID:25008924,38017505,42091690]
+    event('CCR5',bind,'CCL4')  [kBase.pl:5698; PMID:38449806]
+    event('CD8A',positive_correlation,'CCL4')  [kBase.pl:9509; PMID:40522146]
+    event('CCL4',positive_correlation,'CD8A')  [kBase.pl:9510; PMID:40522146]
+PF-06651600                              ECS=0.853 experts=2 directCOVID=2 2hop=8
+  expert partners: CD8A, JAK3
+    event('JAK3',negative_correlation,'PF-06651600')  [kBase.pl:308; PMID:31082193,37777018,38022501,38263353,40577521,40996476,41005700,41344610,41449716]
+    event('PF-06651600',negative_correlation,'JAK3')  [kBase.pl:309; PMID:31082193,37777018,38022501,38263353,40577521,40996476,41005700,41344610,41449716]
+    event('CD8A',negative_correlation,'PF-06651600')  [kBase.pl:4575; PMID:37777018]
+    event('PF-06651600',negative_correlation,'CD8A')  [kBase.pl:4576; PMID:37777018]
+SIROLIMUS                                ECS=0.853 experts=2 directCOVID=2 2hop=7
+  expert partners: CCR5, CD4
+    event('CCR5',negative_correlation,'SIROLIMUS')  [kBase.pl:9666; PMID:42024459]
+    event('SIROLIMUS',negative_correlation,'CCR5')  [kBase.pl:9667; PMID:42024459]
+    event('CD4',negative_correlation,'SIROLIMUS')  [kBase.pl:9668; PMID:42024459]
+    event('SIROLIMUS',negative_correlation,'CD4')  [kBase.pl:9669; PMID:42024459]
+FENOFIBRATE                              ECS=0.853 experts=2 directCOVID=2 2hop=6
+  expert partners: CCR5, CXCR4
+    event('CXCR4',positive_correlation,'FENOFIBRATE')  [kBase.pl:4918; PMID:41389758]
+    event('FENOFIBRATE',positive_correlation,'CXCR4')  [kBase.pl:4919; PMID:41389758]
+    event('CCR5',positive_correlation,'FENOFIBRATE')  [kBase.pl:4925; PMID:41389758]
+    event('FENOFIBRATE',positive_correlation,'CCR5')  [kBase.pl:4926; PMID:41389758]
+KIR2DL3                                  ECS=0.853 experts=2 directCOVID=2 2hop=6
+  expert partners: CD4, HLA-C
+    event('HLA-C',association,'KIR2DL3')  [kBase.pl:412; PMID:30520960]
+    event('KIR2DL3',positive_correlation,'HLA-C')  [kBase.pl:439; PMID:31511383]
+    event('HLA-C',positive_correlation,'KIR2DL3')  [kBase.pl:440; PMID:31511383]
+    event('KIR2DL3',association,'CD4')  [kBase.pl:454; PMID:32501836]
+    event('HLA-C',bind,'KIR2DL3')  [kBase.pl:10190; PMID:19234348,41325163]
+CCL3                                     ECS=0.853 experts=2 directCOVID=2 2hop=4
+  expert partners: CCR5, CD8A
+    event('CCR5',association,'CCL3')  [kBase.pl:2808; PMID:15251452,39988347,41246306]
+    event('CCR5',bind,'CCL3')  [kBase.pl:5693; PMID:38449806,42009357]
+    event('CD8A',positive_correlation,'CCL3')  [kBase.pl:9513; PMID:40522146]
+    event('CCL3',positive_correlation,'CD8A')  [kBase.pl:9514; PMID:40522146]
+    event('CCL3',association,'CD8A')  [kBase.pl:9665; PMID:42009357]
+SORAFENIB                                ECS=0.853 experts=2 directCOVID=2 2hop=4
+  expert partners: CD4, CXCR4
+    event('CXCR4',positive_correlation,'SORAFENIB')  [kBase.pl:1587; PMID:42052746]
+    event('SORAFENIB',positive_correlation,'CXCR4')  [kBase.pl:1588; PMID:42052746]
+    event('CD4',positive_correlation,'SORAFENIB')  [kBase.pl:5822; PMID:24197135]
+    event('SORAFENIB',positive_correlation,'CD4')  [kBase.pl:5823; PMID:24197135]
+IL17A                                    ECS=0.847 experts=5 directCOVID=1 2hop=19
+  expert partners: CD4, CD8A, CXCR4, JAK3, MICA
+    event('IL17A',association,'CD8A')  [kBase.pl:7138; PMID:41972181]
+    event('CD4',association,'IL17A')  [kBase.pl:9054; PMID:22551552]
+    event('IL17A',association,'CXCR4')  [kBase.pl:9445; PMID:36214307]
+    event('IL17A',association,'JAK3')  [kBase.pl:10592; PMID:35492074]
+    event('IL17A',negative_correlation,'MICA')  [kBase.pl:13224; PMID:33100902]
+    event('MICA',negative_correlation,'IL17A')  [kBase.pl:13225; PMID:33100902]
+TRBV20OR9-2                              ECS=0.847 experts=5 directCOVID=1 2hop=10
+  expert partners: CD4, CD8A, HLA-A, HLA-B, HLA-C
+    event('TRBV20OR9-2',association,'CD8A')  [kBase.pl:556; PMID:36408799,39684303,41858408]
+    event('TRBV20OR9-2',association,'CD4')  [kBase.pl:560; PMID:17109473,27233453,41858408]
+    event('HLA-A',association,'TRBV20OR9-2')  [kBase.pl:881; PMID:40242761,40777454,40820888,41509343,41544105,41980033]
+    event('HLA-C',bind,'TRBV20OR9-2')  [kBase.pl:1026; PMID:41415277]
+    event('HLA-C',association,'TRBV20OR9-2')  [kBase.pl:1027; PMID:41509343,41869329]
+    event('HLA-A',bind,'TRBV20OR9-2')  [kBase.pl:6476; PMID:39684303]
+CXCL8                                    ECS=0.847 experts=3 directCOVID=1 2hop=15
+  expert partners: CCR5, CD8A, ORF8
+    event('CCR5',association,'CXCL8')  [kBase.pl:4556; PMID:34262570]
+    event('CXCL8',association,'ORF8')  [kBase.pl:6149; PMID:38654668]
+    event('CXCL8',association,'CD8A')  [kBase.pl:6679; PMID:41510671]
+CD69                                     ECS=0.847 experts=2 directCOVID=1 2hop=8
+  expert partners: CD4, CD8A
+    event('CD69',positive_correlation,'CD8A')  [kBase.pl:1067; PMID:41811887]
+    event('CD8A',positive_correlation,'CD69')  [kBase.pl:1068; PMID:41811887]
+    event('CD8A',association,'CD69')  [kBase.pl:9895; PMID:41876467]
+    event('CD4',association,'CD69')  [kBase.pl:13153; PMID:41959409]
+KIR3DL1                                  ECS=0.847 experts=2 directCOVID=1 2hop=3
+  expert partners: HLA-A, HLA-B
+    event('HLA-A',association,'KIR3DL1')  [kBase.pl:400; PMID:29528943,30520960,36555106]
+    event('HLA-A',bind,'KIR3DL1')  [kBase.pl:12521; PMID:27499379]
+    event('HLA-B',association,'KIR3DL1')  [kBase.pl:12525; PMID:27499379]
+IL10                                     ECS=0.827 experts=4 directCOVID=1 2hop=17
+  expert partners: CCR5, CD4, CXCR4, MICA
+    event('IL10',association,'CXCR4')  [kBase.pl:2027; PMID:42112396]
+    event('CCR5',association,'IL10')  [kBase.pl:2543; PMID:28087520]
+    event('CD4',association,'IL10')  [kBase.pl:2559; PMID:28087520,41910261]
+    event('IL10',positive_correlation,'CCR5')  [kBase.pl:11588; PMID:12913253]
+    event('CCR5',positive_correlation,'IL10')  [kBase.pl:11589; PMID:12913253]
+    event('IL10',positive_correlation,'MICA')  [kBase.pl:13226; PMID:33100902]
+CD74                                     ECS=0.827 experts=3 directCOVID=1 2hop=7
+  expert partners: CD4, CD8A, CXCR4
+    event('CXCR4',association,'CD74')  [kBase.pl:9496; PMID:37946732,41490945]
+    event('CD74',positive_correlation,'CD8A')  [kBase.pl:9500; PMID:37946732,38992165]
+    event('CD8A',positive_correlation,'CD74')  [kBase.pl:9501; PMID:37946732,38992165]
+    event('CXCR4',bind,'CD74')  [kBase.pl:9505; PMID:38992165]
+    event('CD4',association,'CD74')  [kBase.pl:9506; PMID:38992165]
+MIF                                      ECS=0.827 experts=3 directCOVID=1 2hop=7
+  expert partners: CD4, CD8A, CXCR4
+    event('MIF',association,'CD4')  [kBase.pl:8292; PMID:38992165,41331613,42129120]
+    event('MIF',association,'CXCR4')  [kBase.pl:8295; PMID:38992165,40796616,40932351,41102194,41436686,41490945,42129120]
+    event('MIF',bind,'CXCR4')  [kBase.pl:9502; PMID:37946732]
+    event('MIF',association,'CD8A')  [kBase.pl:11994; PMID:39379371]
+IL2                                      ECS=0.807 experts=6 directCOVID=1 2hop=29
+  expert partners: CCR5, CD4, CD8A, CXCR4, JAK3, MICA
+    event('IL2',association,'JAK3')  [kBase.pl:210; PMID:16698439,33584707,35492074]
+    event('IL2',positive_correlation,'MICA')  [kBase.pl:214; PMID:16698439]
+    event('MICA',positive_correlation,'IL2')  [kBase.pl:215; PMID:16698439]
+    event('IL2',association,'CD4')  [kBase.pl:1525; PMID:27868339,35474089,41619069,41654469,42025778,42144883]
+    event('CD8A',positive_correlation,'IL2')  [kBase.pl:1526; PMID:28294381,33584707,41654469]
+    event('IL2',positive_correlation,'CD8A')  [kBase.pl:1527; PMID:28294381,33584707,41654469]
+STAT1                                    ECS=0.807 experts=5 directCOVID=1 2hop=27
+  expert partners: CCR5, CD4, CD8A, ORF6, ORF8
+    event('STAT1',association,'CD8A')  [kBase.pl:4508; PMID:31494954]
+    event('ORF6',association,'STAT1')  [kBase.pl:6007; PMID:36478862]
+    event('STAT1',negative_correlation,'ORF8')  [kBase.pl:6008; PMID:36478862]
+    event('ORF8',negative_correlation,'STAT1')  [kBase.pl:6009; PMID:36478862]
+    event('CD4',association,'STAT1')  [kBase.pl:6833; PMID:41910261]
+    event('STAT1',negative_correlation,'ORF6')  [kBase.pl:7396; PMID:37982908,38283360,38507240]
+KIR2DL4                                  ECS=0.807 experts=5 directCOVID=1 2hop=4
+  expert partners: HLA-A, HLA-B, HLA-C, MICA, MICB
+    event('HLA-C',association,'KIR2DL4')  [kBase.pl:391; PMID:23630526,28704647,41325163]
+    event('HLA-A',association,'KIR2DL4')  [kBase.pl:464; PMID:26244383,33815410,41732890]
+    event('MICA',bind,'KIR2DL4')  [kBase.pl:8111; PMID:33599111]
+    event('KIR2DL4',bind,'MICB')  [kBase.pl:8112; PMID:33599111]
+    event('HLA-C',bind,'KIR2DL4')  [kBase.pl:10194; PMID:19234348]
+    event('HLA-B',association,'KIR2DL4')  [kBase.pl:12522; PMID:27499379]
+KRT18                                    ECS=0.807 experts=3 directCOVID=1 2hop=7
+  expert partners: ACE2, CD4, CD8A
+    event('KRT18',association,'ACE2')  [kBase.pl:6968; PMID:41857361]
+    event('CD8A',negative_correlation,'KRT18')  [kBase.pl:10365; PMID:42147369]
+    event('KRT18',negative_correlation,'CD8A')  [kBase.pl:10366; PMID:42147369]
+    event('CD4',negative_correlation,'KRT18')  [kBase.pl:10370; PMID:42147369]
+    event('KRT18',negative_correlation,'CD4')  [kBase.pl:10371; PMID:42147369]
+IL7                                      ECS=0.807 experts=3 directCOVID=1 2hop=5
+  expert partners: CD4, CD8A, JAK3
+    event('CD4',positive_correlation,'IL7')  [kBase.pl:1500; PMID:41550947]
+    event('IL7',positive_correlation,'CD4')  [kBase.pl:1501; PMID:41550947]
+    event('CD8A',positive_correlation,'IL7')  [kBase.pl:1502; PMID:41550947]
+    event('IL7',positive_correlation,'CD8A')  [kBase.pl:1503; PMID:41550947]
+    event('IL7',association,'CD8A')  [kBase.pl:3872; PMID:32215810]
+    event('IL7',association,'JAK3')  [kBase.pl:3876; PMID:32215810]
+BSG                                      ECS=0.807 experts=3 directCOVID=1 2hop=4
+  expert partners: HLA-A, HLA-B, HLA-C
+    event('HLA-A',association,'BSG')  [kBase.pl:10049; PMID:36574092]
+    event('HLA-C',association,'BSG')  [kBase.pl:10050; PMID:36574092]
+    event('HLA-B',association,'BSG')  [kBase.pl:10054; PMID:36574092]
+PIK3CB                                   ECS=0.807 experts=2 directCOVID=1 2hop=12
+  expert partners: CCR5, CXCR4
+    event('CCR5',association,'PIK3CB')  [kBase.pl:12139; PMID:40921355]
+    event('PIK3CB',association,'CXCR4')  [kBase.pl:13053; PMID:42082463]
+HIF1A                                    ECS=0.807 experts=2 directCOVID=1 2hop=7
+  expert partners: CD8A, CXCR4
+    event('HIF1A',association,'CXCR4')  [kBase.pl:3070; PMID:33345622]
+    event('HIF1A',association,'CD8A')  [kBase.pl:5807; PMID:42107895]
+TYK2                                     ECS=0.807 experts=2 directCOVID=1 2hop=7
+  expert partners: CD4, HLA-A
+    event('HLA-A',association,'TYK2')  [kBase.pl:7193; PMID:42009010]
+    event('TYK2',association,'CD4')  [kBase.pl:7216; PMID:33852776,42009010]
+VEGFA                                    ECS=0.807 experts=2 directCOVID=1 2hop=7
+  expert partners: ACE2, CXCR4
+    event('ACE2',negative_correlation,'VEGFA')  [kBase.pl:1818; PMID:39495239]
+    event('VEGFA',negative_correlation,'ACE2')  [kBase.pl:1819; PMID:39495239]
+    event('CXCR4',positive_correlation,'VEGFA')  [kBase.pl:11567; PMID:11553854]
+    event('VEGFA',positive_correlation,'CXCR4')  [kBase.pl:11568; PMID:11553854]
+FCGR3A                                   ECS=0.807 experts=2 directCOVID=1 2hop=6
+  expert partners: CCR5, HLA-B
+    event('CCR5',association,'FCGR3A')  [kBase.pl:5659; PMID:36844201,40018777]
+    event('HLA-B',negative_correlation,'FCGR3A')  [kBase.pl:7691; PMID:41373788]
+    event('FCGR3A',negative_correlation,'HLA-B')  [kBase.pl:7692; PMID:41373788]
+CD14                                     ECS=0.807 experts=2 directCOVID=1 2hop=4
+  expert partners: CCR5, HLA-C
+    event('HLA-C',association,'CD14')  [kBase.pl:4701; PMID:22242197]
+    event('CCR5',association,'CD14')  [kBase.pl:9173; PMID:40018777]
+LERONLIMAB                               ECS=0.790 experts=2 directCOVID=2 2hop=2
+  expert partners: CCR5, CXCR4
+    event('CCR5',negative_correlation,'LERONLIMAB')  [kBase.pl:1382; PMID:33186704,35452519,38889772,42054491]
+    event('LERONLIMAB',negative_correlation,'CCR5')  [kBase.pl:1383; PMID:33186704,35452519,38889772,42054491]
+    event('LERONLIMAB',association,'CCR5')  [kBase.pl:5725; PMID:39353749,40787669]
+    event('LERONLIMAB',association,'CXCR4')  [kBase.pl:9208; PMID:40787669]
+NFKB1                                    ECS=0.787 experts=6 directCOVID=1 2hop=27
+  expert partners: ACE2, CCR5, CD4, CD8A, CXCR4, ORF6
+    event('ACE2',negative_correlation,'NFKB1')  [kBase.pl:1831; PMID:39495239]
+    event('NFKB1',negative_correlation,'ACE2')  [kBase.pl:1832; PMID:39495239]
+    event('ORF6',association,'NFKB1')  [kBase.pl:5993; PMID:35746745]
+    event('NFKB1',negative_correlation,'ORF6')  [kBase.pl:6001; PMID:36478862,38514841,41757964]
+    event('ORF6',negative_correlation,'NFKB1')  [kBase.pl:6002; PMID:36478862,38514841,41757964]
+    event('NFKB1',association,'CD4')  [kBase.pl:6790; PMID:41836445]
+IL15                                     ECS=0.787 experts=5 directCOVID=1 2hop=13
+  expert partners: CD4, CD8A, JAK3, MICA, MICB
+    event('IL15',positive_correlation,'MICA')  [kBase.pl:208; PMID:16698439,24556715]
+    event('MICA',positive_correlation,'IL15')  [kBase.pl:209; PMID:16698439,24556715]
+    event('CD8A',positive_correlation,'IL15')  [kBase.pl:1211; PMID:26646698,36590594,41940356]
+    event('IL15',positive_correlation,'CD8A')  [kBase.pl:1212; PMID:26646698,36590594,41940356]
+    event('IL15',association,'CD8A')  [kBase.pl:4522; PMID:22486624,32738245,41918735]
+    event('JAK3',association,'IL15')  [kBase.pl:4527; PMID:32738245]
+KLRK1                                    ECS=0.787 experts=4 directCOVID=1 2hop=28
+  expert partners: CD4, CD8A, MICA, MICB
+    event('MICA',bind,'KLRK1')  [kBase.pl:213; PMID:16698439,18754036,20419139,21179506,23235109,23527639,24962621,25078269,26041808,28379387,28500232,28578917,28684217,32112449,32518090,33599111,34394116,35481955,38035108,38091053,38378397,38511389,38598902,38742655,39470005,40563539,40726981]
+    event('MICA',association,'KLRK1')  [kBase.pl:613; PMID:17109473,18809410,19124832,25386052,26646698,27549307,27868339,28944101,30177859,31877315,33039243,33457075,33687107,34489964,35395970,36446137,38731936,39571451,40458406,40538407,41594588,41756291]
+    event('KLRK1',bind,'MICB')  [kBase.pl:616; PMID:18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618]
+    event('KLRK1',association,'MICB')  [kBase.pl:655; PMID:17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862]
+    event('KLRK1',positive_correlation,'MICA')  [kBase.pl:1195; PMID:18490724,29295563,36227341,37741520,40421025]
+    event('MICA',positive_correlation,'KLRK1')  [kBase.pl:1196; PMID:18490724,29295563,36227341,37741520,40421025]
+
+Top objects by CCS (COVID-19-correlated)
+--------------------------------------------------------------------------------
+IFNG                                     CCS=1.000 directCT=3 PMIDs=9 experts=9 2hop=46
+    event('COVID-19',association,'IFNG')  [kBase.pl:718; PMID:34493195,34543980,36214307,36506032,40803144,41847859,42023234]
+    event('IFNG',positive_correlation,'COVID-19')  [kBase.pl:5808; PMID:41993206,42108004]
+    event('COVID-19',positive_correlation,'IFNG')  [kBase.pl:5809; PMID:41993206,42108004]
+TNF                                      CCS=1.000 directCT=3 PMIDs=20 experts=8 2hop=42
+    event('COVID-19',association,'TNF')  [kBase.pl:135; PMID:34322810,34483599,34493195,35714803,35987511,36214307,36506032,36702907,39390219,39928675,40121473,41359762,41588768,41847859,42023234]
+    event('TNF',positive_correlation,'COVID-19')  [kBase.pl:2961; PMID:33980688,34543980,36478862,41993206,42108004]
+    event('COVID-19',positive_correlation,'TNF')  [kBase.pl:2962; PMID:33980688,34543980,36478862,41993206,42108004]
+STAT3                                    CCS=1.000 directCT=3 PMIDs=3 experts=6 2hop=35
+    event('COVID-19',association,'STAT3')  [kBase.pl:5312; PMID:33037393,34322810]
+    event('STAT3',positive_correlation,'COVID-19')  [kBase.pl:10777; PMID:39770330]
+    event('COVID-19',positive_correlation,'STAT3')  [kBase.pl:10778; PMID:39770330]
+IL6                                      CCS=1.000 directCT=3 PMIDs=13 experts=5 2hop=31
+    event('COVID-19',association,'IL6')  [kBase.pl:139; PMID:34322810,34483599,34493195,35165525,40121473,40314039,40497942,41611759,41993206,42023234,42137841]
+    event('IL6',positive_correlation,'COVID-19')  [kBase.pl:2953; PMID:33980688,34543980]
+    event('COVID-19',positive_correlation,'IL6')  [kBase.pl:2954; PMID:33980688,34543980]
+IFNA1                                    CCS=1.000 directCT=3 PMIDs=6 experts=3 2hop=23
+    event('COVID-19',association,'IFNA1')  [kBase.pl:725; PMID:33980688,34786565,37850268,37982908,40980495]
+    event('IFNA1',negative_correlation,'COVID-19')  [kBase.pl:6010; PMID:36478862]
+    event('COVID-19',negative_correlation,'IFNA1')  [kBase.pl:6011; PMID:36478862]
+TGFB1                                    CCS=1.000 directCT=3 PMIDs=3 experts=4 2hop=11
+    event('TGFB1',positive_correlation,'COVID-19')  [kBase.pl:5336; PMID:34543980]
+    event('COVID-19',positive_correlation,'TGFB1')  [kBase.pl:5337; PMID:34543980]
+    event('COVID-19',association,'TGFB1')  [kBase.pl:8123; PMID:33732254,42104510]
+IL1B                                     CCS=0.933 directCT=3 PMIDs=7 experts=2 2hop=22
+    event('COVID-19',association,'IL1B')  [kBase.pl:130; PMID:34493195,35085577,36214307,39434905,39928675,41611759]
+    event('IL1B',positive_correlation,'COVID-19')  [kBase.pl:2955; PMID:33980688]
+    event('COVID-19',positive_correlation,'IL1B')  [kBase.pl:2956; PMID:33980688]
+CCL2                                     CCS=0.933 directCT=3 PMIDs=5 experts=2 2hop=13
+    event('COVID-19',association,'CCL2')  [kBase.pl:542; PMID:32497778,33980688,34493195,35763308]
+    event('CCL2',positive_correlation,'COVID-19')  [kBase.pl:5326; PMID:34543980]
+    event('COVID-19',positive_correlation,'CCL2')  [kBase.pl:5327; PMID:34543980]
+AGT                                      CCS=0.933 directCT=3 PMIDs=3 experts=2 2hop=4
+    event('AGT',positive_correlation,'COVID-19')  [kBase.pl:2970; PMID:33980688]
+    event('COVID-19',positive_correlation,'AGT')  [kBase.pl:2971; PMID:33980688]
+    event('COVID-19',association,'AGT')  [kBase.pl:5373; PMID:35165525,42074217]
+QUERCETIN                                CCS=0.867 directCT=3 PMIDs=2 experts=1 2hop=12
+    event('QUERCETIN',association,'COVID-19')  [kBase.pl:1530; PMID:41759822]
+    event('COVID-19',negative_correlation,'QUERCETIN')  [kBase.pl:9395; PMID:34493195]
+    event('QUERCETIN',negative_correlation,'COVID-19')  [kBase.pl:9396; PMID:34493195]
+VITAMIN D                                CCS=0.867 directCT=3 PMIDs=3 experts=1 2hop=7
+    event('COVID-19',negative_correlation,'VITAMIN D')  [kBase.pl:5371; PMID:35165525,41922045]
+    event('VITAMIN D',negative_correlation,'COVID-19')  [kBase.pl:5372; PMID:35165525,41922045]
+    event('VITAMIN D',association,'COVID-19')  [kBase.pl:6390; PMID:41064641]
+AGTR1                                    CCS=0.867 directCT=3 PMIDs=2 experts=1 2hop=6
+    event('AGTR1',positive_correlation,'COVID-19')  [kBase.pl:2968; PMID:33980688]
+    event('COVID-19',positive_correlation,'AGTR1')  [kBase.pl:2969; PMID:33980688]
+    event('COVID-19',association,'AGTR1')  [kBase.pl:5424; PMID:35987511]
+DEXAMETHASONE                            CCS=0.867 directCT=3 PMIDs=4 experts=1 2hop=5
+    event('COVID-19',negative_correlation,'DEXAMETHASONE')  [kBase.pl:483; PMID:35007290,35749425,39319193]
+    event('DEXAMETHASONE',negative_correlation,'COVID-19')  [kBase.pl:484; PMID:35007290,35749425,39319193]
+    event('DEXAMETHASONE',association,'COVID-19')  [kBase.pl:6293; PMID:40378861]
+KIR2DL2                                  CCS=0.867 directCT=3 PMIDs=2 experts=1 2hop=4
+    event('KIR2DL2',positive_correlation,'COVID-19')  [kBase.pl:10024; PMID:35874712]
+    event('COVID-19',positive_correlation,'KIR2DL2')  [kBase.pl:10025; PMID:35874712]
+    event('COVID-19',association,'KIR2DL2')  [kBase.pl:10203; PMID:36338940]
+TOFACITINIB                              CCS=0.833 directCT=2 PMIDs=1 experts=3 2hop=23
+    event('COVID-19',negative_correlation,'TOFACITINIB')  [kBase.pl:276; PMID:35459733]
+    event('TOFACITINIB',negative_correlation,'COVID-19')  [kBase.pl:277; PMID:35459733]
+LIPOPOLYSACCHARIDES                      CCS=0.833 directCT=2 PMIDs=1 experts=3 2hop=17
+    event('COVID-19',positive_correlation,'LIPOPOLYSACCHARIDES')  [kBase.pl:5330; PMID:34543980]
+    event('LIPOPOLYSACCHARIDES',positive_correlation,'COVID-19')  [kBase.pl:5331; PMID:34543980]
+RUXOLITINIB                              CCS=0.833 directCT=2 PMIDs=2 experts=3 2hop=14
+    event('COVID-19',negative_correlation,'RUXOLITINIB')  [kBase.pl:278; PMID:35459733,40197709]
+    event('RUXOLITINIB',negative_correlation,'COVID-19')  [kBase.pl:279; PMID:35459733,40197709]
+CCL5                                     CCS=0.833 directCT=2 PMIDs=1 experts=5 2hop=13
+    event('CCL5',positive_correlation,'COVID-19')  [kBase.pl:5334; PMID:34543980]
+    event('COVID-19',positive_correlation,'CCL5')  [kBase.pl:5335; PMID:34543980]
+MARAVIROC                                CCS=0.833 directCT=2 PMIDs=2 experts=3 2hop=12
+    event('COVID-19',negative_correlation,'MARAVIROC')  [kBase.pl:5286; PMID:34308790,40744845]
+    event('MARAVIROC',negative_correlation,'COVID-19')  [kBase.pl:5287; PMID:34308790,40744845]
+CCL4                                     CCS=0.833 directCT=2 PMIDs=1 experts=3 2hop=8
+    event('CCL4',positive_correlation,'COVID-19')  [kBase.pl:5332; PMID:34543980]
+    event('COVID-19',positive_correlation,'CCL4')  [kBase.pl:5333; PMID:34543980]
+HYDROXYCHLOROQUINE                       CCS=0.833 directCT=2 PMIDs=2 experts=3 2hop=6
+    event('COVID-19',negative_correlation,'HYDROXYCHLOROQUINE')  [kBase.pl:1458; PMID:32656310,37531383]
+    event('HYDROXYCHLOROQUINE',negative_correlation,'COVID-19')  [kBase.pl:1459; PMID:32656310,37531383]
+CXCR4                                    CCS=0.800 directCT=5 PMIDs=16 experts=0 2hop=34
+    event('COVID-19',association,'CXCR4')  [kBase.pl:1799; PMID:33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616]
+    event('CXCR4',positive_correlation,'COVID-19')  [kBase.pl:3075; PMID:34260965,37946732]
+    event('COVID-19',positive_correlation,'CXCR4')  [kBase.pl:3076; PMID:34260965,37946732]
+    event('CXCR4',negative_correlation,'COVID-19')  [kBase.pl:3077; PMID:34944610]
+CD8A                                     CCS=0.800 directCT=3 PMIDs=21 experts=0 2hop=57
+    event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+    event('CD8A',negative_correlation,'COVID-19')  [kBase.pl:1508; PMID:41611759,42110410]
+    event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+CD4                                      CCS=0.800 directCT=3 PMIDs=13 experts=0 2hop=56
+    event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+    event('CD4',negative_correlation,'COVID-19')  [kBase.pl:1510; PMID:41611759,42110410]
+    event('COVID-19',negative_correlation,'CD4')  [kBase.pl:1511; PMID:41611759,42110410]
+ACE2                                     CCS=0.800 directCT=3 PMIDs=18 experts=0 2hop=19
+    event('COVID-19',association,'ACE2')  [kBase.pl:152; PMID:33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763]
+    event('ACE2',positive_correlation,'COVID-19')  [kBase.pl:11460; PMID:42128157]
+    event('COVID-19',positive_correlation,'ACE2')  [kBase.pl:11461; PMID:42128157]
+HLA-B                                    CCS=0.800 directCT=3 PMIDs=14 experts=0 2hop=14
+    event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+    event('HLA-B',negative_correlation,'COVID-19')  [kBase.pl:10022; PMID:35681490]
+    event('COVID-19',negative_correlation,'HLA-B')  [kBase.pl:10023; PMID:35681490]
+ORF1AB                                   CCS=0.800 directCT=3 PMIDs=5 experts=0 2hop=6
+    event('COVID-19',association,'ORF1AB')  [kBase.pl:3034; PMID:32979938,36803516,37243278,39589869]
+    event('ORF1AB',positive_correlation,'COVID-19')  [kBase.pl:7409; PMID:38090439]
+    event('COVID-19',positive_correlation,'ORF1AB')  [kBase.pl:7410; PMID:38090439]
+CD19                                     CCS=0.800 directCT=3 PMIDs=2 experts=0 2hop=5
+    event('COVID-19',association,'CD19')  [kBase.pl:1535; PMID:41847859]
+    event('CD19',negative_correlation,'COVID-19')  [kBase.pl:7472; PMID:41948324]
+    event('COVID-19',negative_correlation,'CD19')  [kBase.pl:7473; PMID:41948324]
+CXCR2                                    CCS=0.800 directCT=3 PMIDs=2 experts=0 2hop=4
+    event('COVID-19',association,'CXCR2')  [kBase.pl:5714; PMID:39260938]
+    event('CXCR2',positive_correlation,'COVID-19')  [kBase.pl:9498; PMID:37946732]
+    event('COVID-19',positive_correlation,'CXCR2')  [kBase.pl:9499; PMID:37946732]
+PF-06651600                              CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=8
+    event('COVID-19',negative_correlation,'PF-06651600')  [kBase.pl:6535; PMID:41852927]
+    event('PF-06651600',negative_correlation,'COVID-19')  [kBase.pl:6536; PMID:41852927]
+SIROLIMUS                                CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=7
+    event('COVID-19',negative_correlation,'SIROLIMUS')  [kBase.pl:9461; PMID:36949176]
+    event('SIROLIMUS',negative_correlation,'COVID-19')  [kBase.pl:9462; PMID:36949176]
+CENICRIVIROC                             CCS=0.767 directCT=2 PMIDs=3 experts=2 2hop=6
+    event('COVID-19',negative_correlation,'CENICRIVIROC')  [kBase.pl:499; PMID:32739404,35749425,36572146]
+    event('CENICRIVIROC',negative_correlation,'COVID-19')  [kBase.pl:500; PMID:32739404,35749425,36572146]
+FENOFIBRATE                              CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=6
+    event('COVID-19',negative_correlation,'FENOFIBRATE')  [kBase.pl:5367; PMID:35165525]
+    event('FENOFIBRATE',negative_correlation,'COVID-19')  [kBase.pl:5368; PMID:35165525]
+KIR2DL3                                  CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=6
+    event('KIR2DL3',negative_correlation,'COVID-19')  [kBase.pl:10027; PMID:35874712]
+    event('COVID-19',negative_correlation,'KIR2DL3')  [kBase.pl:10028; PMID:35874712]
+CCL3                                     CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=4
+    event('CCL3',positive_correlation,'COVID-19')  [kBase.pl:2965; PMID:33980688]
+    event('COVID-19',positive_correlation,'CCL3')  [kBase.pl:2966; PMID:33980688]
+SORAFENIB                                CCS=0.767 directCT=2 PMIDs=1 experts=2 2hop=4
+    event('COVID-19',negative_correlation,'SORAFENIB')  [kBase.pl:9479; PMID:36949176]
+    event('SORAFENIB',negative_correlation,'COVID-19')  [kBase.pl:9480; PMID:36949176]
+HEPARIN                                  CCS=0.733 directCT=3 PMIDs=2 experts=1 2hop=1
+    event('COVID-19',negative_correlation,'HEPARIN')  [kBase.pl:374; PMID:42148826]
+    event('HEPARIN',negative_correlation,'COVID-19')  [kBase.pl:375; PMID:42148826]
+    event('HEPARIN',association,'COVID-19')  [kBase.pl:11450; PMID:42106139]
+BERBERINE                                CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=10
+    event('COVID-19',negative_correlation,'BERBERINE')  [kBase.pl:9312; PMID:34493195]
+    event('BERBERINE',negative_correlation,'COVID-19')  [kBase.pl:9313; PMID:34493195]
+HEDERAGENIN                              CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=10
+    event('COVID-19',negative_correlation,'HEDERAGENIN')  [kBase.pl:9298; PMID:34493195]
+    event('HEDERAGENIN',negative_correlation,'COVID-19')  [kBase.pl:9299; PMID:34493195]
+KAEMPFEROL                               CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=10
+    event('COVID-19',negative_correlation,'KAEMPFEROL')  [kBase.pl:9330; PMID:34493195]
+    event('KAEMPFEROL',negative_correlation,'COVID-19')  [kBase.pl:9331; PMID:34493195]
+SHIONONE                                 CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=10
+    event('COVID-19',negative_correlation,'SHIONONE')  [kBase.pl:9403; PMID:34493195]
+    event('SHIONONE',negative_correlation,'COVID-19')  [kBase.pl:9404; PMID:34493195]
+IGFBP2                                   CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=8
+    event('IGFBP2',negative_correlation,'COVID-19')  [kBase.pl:5728; PMID:40121473]
+    event('COVID-19',negative_correlation,'IGFBP2')  [kBase.pl:5729; PMID:40121473]
+AHR                                      CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=6
+    event('AHR',positive_correlation,'COVID-19')  [kBase.pl:1518; PMID:41629286]
+    event('COVID-19',positive_correlation,'AHR')  [kBase.pl:1519; PMID:41629286]
+GLYCYROL                                 CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=6
+    event('COVID-19',negative_correlation,'GLYCYROL')  [kBase.pl:1426; PMID:36506032]
+    event('GLYCYROL',negative_correlation,'COVID-19')  [kBase.pl:1427; PMID:36506032]
+LICOPYRANOCOUMARIN                       CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=6
+    event('COVID-19',negative_correlation,'LICOPYRANOCOUMARIN')  [kBase.pl:1431; PMID:36506032]
+    event('LICOPYRANOCOUMARIN',negative_correlation,'COVID-19')  [kBase.pl:1432; PMID:36506032]
+NIRMATRELVIR                             CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=6
+    event('COVID-19',negative_correlation,'NIRMATRELVIR')  [kBase.pl:8314; PMID:42138923]
+    event('NIRMATRELVIR',negative_correlation,'COVID-19')  [kBase.pl:8315; PMID:42138923]
+SAIKOSAPONIN D                           CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=4
+    event('COVID-19',negative_correlation,'SAIKOSAPONIN D')  [kBase.pl:266; PMID:33492566]
+    event('SAIKOSAPONIN D',negative_correlation,'COVID-19')  [kBase.pl:267; PMID:33492566]
+4-OCTYL ITACONATE                        CCS=0.700 directCT=2 PMIDs=1 experts=1 2hop=3
+    event('COVID-19',negative_correlation,'4-OCTYL ITACONATE')  [kBase.pl:6633; PMID:42044812]
+    event('4-OCTYL ITACONATE',negative_correlation,'COVID-19')  [kBase.pl:6634; PMID:42044812]
+LERONLIMAB                               CCS=0.700 directCT=2 PMIDs=2 experts=2 2hop=2
+    event('COVID-19',negative_correlation,'LERONLIMAB')  [kBase.pl:4539; PMID:33186704,39353749]
+    event('LERONLIMAB',negative_correlation,'COVID-19')  [kBase.pl:4540; PMID:33186704,39353749]
+SH2D3A                                   CCS=0.667 directCT=3 PMIDs=3 experts=0 2hop=1
+    event('COVID-19',association,'SH2D3A')  [kBase.pl:2938; PMID:32979938,33655259]
+    event('SH2D3A',positive_correlation,'COVID-19')  [kBase.pl:5604; PMID:33037393]
+    event('COVID-19',positive_correlation,'SH2D3A')  [kBase.pl:5605; PMID:33037393]
+IL2                                      CCS=0.667 directCT=1 PMIDs=2 experts=6 2hop=29
+    event('COVID-19',association,'IL2')  [kBase.pl:9371; PMID:34493195,40796616]
+KLRK1                                    CCS=0.667 directCT=1 PMIDs=1 experts=4 2hop=28
+    event('COVID-19',association,'KLRK1')  [kBase.pl:2372; PMID:41717438]
+NFKB1                                    CCS=0.667 directCT=1 PMIDs=1 experts=6 2hop=27
+    event('COVID-19',association,'NFKB1')  [kBase.pl:9374; PMID:34493195]
+STAT1                                    CCS=0.667 directCT=1 PMIDs=2 experts=5 2hop=27
+    event('COVID-19',association,'STAT1')  [kBase.pl:5606; PMID:33037393,40299133]
+CD274                                    CCS=0.667 directCT=1 PMIDs=1 experts=4 2hop=25
+    event('COVID-19',association,'CD274')  [kBase.pl:10029; PMID:36130991]
+AKT1                                     CCS=0.667 directCT=1 PMIDs=1 experts=3 2hop=20
+    event('COVID-19',association,'AKT1')  [kBase.pl:6610; PMID:41967451]
+IL17A                                    CCS=0.667 directCT=1 PMIDs=4 experts=5 2hop=19
+    event('COVID-19',association,'IL17A')  [kBase.pl:5325; PMID:34322810,34493195,36214307,42023234]
+IL10                                     CCS=0.667 directCT=1 PMIDs=3 experts=4 2hop=17
+    event('COVID-19',association,'IL10')  [kBase.pl:720; PMID:34322810,40803144,42023234]
+CXCL8                                    CCS=0.667 directCT=1 PMIDs=4 experts=3 2hop=15
+    event('COVID-19',association,'CXCL8')  [kBase.pl:1415; PMID:34262570,34493195,36506032,41359762]
+S                                        CCS=0.667 directCT=1 PMIDs=8 experts=4 2hop=14
+    event('COVID-19',association,'S')  [kBase.pl:801; PMID:36408799,39589869,40044048,40608562,40613499,41280906,41746934,41847859]
+
+Per-expert top partners
+--------------------------------------------------------------------------------
+JAK3: TOFACITINIB, SKIN DISEASES, STAT3, NEOPLASMS, CARCINOMA RENAL CELL, DELGOCITINIB, STAT5A, PF-06651600, MIR155HG, UPADACITINIB
+ORF6: IFNB1, IFNA1, IRF3, DDX58, NFKB1, STAT1, IFIH1, IL6, MAVS, TNF
+ORF8: CCL2, IL6, INFLAMMATION, IFNB1, STAT1, IL1B, PIGR, ARTEMISININ, REMDESIVIR, CYTIDINE TRIPHOSPHATE
+KPNA1: RUNX1T1
+KPNB1: CYCLIC AMP, SRY
+STAT92E: CARCINOGENESIS, HOP
+ACE2: HYPERTENSION, COVID-19, INFLAMMATION, HNF1A, S, VEGFA, CCL5, NFKB1, CD274, AGT
+CD4: CSF2, RUNX1, CD8A, ITIH4, MORPHINE, IFNG, MYELODYSPLASTIC SYNDROMES, VPU, HIV INFECTIONS, VIRUS DISEASES
+CD8A: HIV INFECTIONS, MICB, CD4, HLA-C, S, KLRK1, LYMPHOMA NON-HODGKIN, COVID-19, ALOPECIA AREATA, HLA-B
+CCR5: CCL5, FIBROSIS, LERONLIMAB, INFECTIONS, MARAVIROC, JAK2, STAT3, NEOPLASMS, IL10, DIABETES MELLITUS TYPE 1
+CXCR4: COVID-19, CXCL12, RUNX1, ITIH4, LIPIDS, DOXORUBICIN, INFECTIONS, PANX1, CD8A, PLERIXAFOR
+MICA: KLRK1, INFECTIONS, CD8A, HIV INFECTIONS, SPONDYLITIS ANKYLOSING, BRONCHIOLITIS OBLITERANS SYNDROME, IL15, IL2, IONOMYCIN, TETRADECANOYLPHORBOL ACETATE
+MICB: CD8A, KLRK1, INFECTIONS, CD4, HIV INFECTIONS, IL15, SOCS3, SESAMIN, PITAVASTATIN, TRICHOSTATIN A
+MICC: 
+HLA-A: NEF, KIR3DL1, TRBV20OR9-2, KDM1A, TNF, TAPBP, ADENOCARCINOMA OF LUNG, LICHEN PLANUS ORAL, COVID-19, INFLAMMATION
+HLA-B: COVID-19, CD8A, ACQUIRED IMMUNODEFICIENCY SYNDROME, NEOPLASMS, IL23A, STEVENS-JOHNSON SYNDROME, LUNG NEOPLASMS, MICA, MICB, TNF
+HLA-C: CD8A, KIR2DL3, VPU, KIR2DL2, KIR2DL1, NEOPLASMS, PSORIASIS, CD4, BEHCET SYNDROME, KIR2DL4
+
+Conflicting polarity among expert-object pairs
+--------------------------------------------------------------------------------
+ACE2 -- HYPERTENSION:
+  event('ACE2',positive_correlation,'HYPERTENSION')  [kBase.pl:13251; PMID:34051791]
+  event('HYPERTENSION',positive_correlation,'ACE2')  [kBase.pl:13252; PMID:34051791]
+  event('ACE2',negative_correlation,'HYPERTENSION')  [kBase.pl:3260; PMID:42093349]
+  event('HYPERTENSION',negative_correlation,'ACE2')  [kBase.pl:3261; PMID:42093349]
+  event('HYPERTENSION',association,'ACE2')  [kBase.pl:6970; PMID:41870123]
+CD4 -- MORPHINE:
+  event('CD4',positive_correlation,'MORPHINE')  [kBase.pl:8687; PMID:42149386]
+  event('MORPHINE',positive_correlation,'CD4')  [kBase.pl:8688; PMID:42149386]
+  event('CD4',negative_correlation,'MORPHINE')  [kBase.pl:10560; PMID:35492074]
+  event('MORPHINE',negative_correlation,'CD4')  [kBase.pl:10561; PMID:35492074]
+CD4 -- RUNX1:
+  event('CD4',positive_correlation,'RUNX1')  [kBase.pl:8020; PMID:12946863,14630789,33353065]
+  event('RUNX1',positive_correlation,'CD4')  [kBase.pl:8021; PMID:12946863,14630789,33353065]
+  event('CD4',negative_correlation,'RUNX1')  [kBase.pl:8035; PMID:15749889,16314494,22551552]
+  event('RUNX1',negative_correlation,'CD4')  [kBase.pl:8036; PMID:15749889,16314494,22551552]
+  event('RUNX1',association,'CD4')  [kBase.pl:8017; PMID:10488742,11120804,21292764,24651404,26010396]
+CD8A -- HIV INFECTIONS:
+  event('CD8A',positive_correlation,'HIV INFECTIONS')  [kBase.pl:8515; PMID:41148820]
+  event('HIV INFECTIONS',positive_correlation,'CD8A')  [kBase.pl:8516; PMID:41148820]
+  event('CD8A',negative_correlation,'HIV INFECTIONS')  [kBase.pl:3345; PMID:42140386]
+  event('HIV INFECTIONS',negative_correlation,'CD8A')  [kBase.pl:3346; PMID:42140386]
+  event('HIV INFECTIONS',association,'CD8A')  [kBase.pl:777; PMID:40070827,41212052,41676665,42051541,42143223]
+CD8A -- LYMPHOMA NON-HODGKIN:
+  event('CD8A',positive_correlation,'LYMPHOMA NON-HODGKIN')  [kBase.pl:8524; PMID:41148820]
+  event('LYMPHOMA NON-HODGKIN',positive_correlation,'CD8A')  [kBase.pl:8525; PMID:41148820]
+  event('CD8A',negative_correlation,'LYMPHOMA NON-HODGKIN')  [kBase.pl:6145; PMID:38091053]
+  event('LYMPHOMA NON-HODGKIN',negative_correlation,'CD8A')  [kBase.pl:6146; PMID:38091053]
+CD8A -- MICB:
+  event('CD8A',positive_correlation,'MICB')  [kBase.pl:9717; PMID:22246985]
+  event('MICB',positive_correlation,'CD8A')  [kBase.pl:9718; PMID:22246985]
+  event('CD8A',negative_correlation,'MICB')  [kBase.pl:9761; PMID:28578917]
+  event('MICB',negative_correlation,'CD8A')  [kBase.pl:9762; PMID:28578917]
+  event('MICB',association,'CD8A')  [kBase.pl:9714; PMID:22184268,24556715,24962621,26569110]
+COVID-19 -- CXCR4:
+  event('CXCR4',positive_correlation,'COVID-19')  [kBase.pl:3075; PMID:34260965,37946732]
+  event('COVID-19',positive_correlation,'CXCR4')  [kBase.pl:3076; PMID:34260965,37946732]
+  event('CXCR4',negative_correlation,'COVID-19')  [kBase.pl:3077; PMID:34944610]
+  event('COVID-19',negative_correlation,'CXCR4')  [kBase.pl:3078; PMID:34944610]
+  event('COVID-19',association,'CXCR4')  [kBase.pl:1799; PMID:33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616]
+COVID-19 -- RS2285666:
+  event('RS2285666',positive_correlation,'COVID-19')  [kBase.pl:5445; PMID:35987511]
+  event('COVID-19',positive_correlation,'RS2285666')  [kBase.pl:5446; PMID:35987511]
+  event('RS2285666',negative_correlation,'COVID-19')  [kBase.pl:7027; PMID:41993206]
+  event('COVID-19',negative_correlation,'RS2285666')  [kBase.pl:7028; PMID:41993206]
+  event('COVID-19',association,'RS2285666')  [kBase.pl:5758; PMID:40563839]
+CXCR4 -- RUNX1:
+  event('CXCR4',positive_correlation,'RUNX1')  [kBase.pl:3028; PMID:36473282]
+  event('RUNX1',positive_correlation,'CXCR4')  [kBase.pl:3029; PMID:36473282]
+  event('CXCR4',negative_correlation,'RUNX1')  [kBase.pl:2901; PMID:25061103]
+  event('RUNX1',negative_correlation,'CXCR4')  [kBase.pl:2902; PMID:25061103]
+
+High-confidence COVID-19 network used for biotypes-kbs/ filtering
+--------------------------------------------------------------------------------
+  Direct COVID-19 neighbors: 380
+  Expert objects with direct or 2-hop COVID-19 support: 13 (ACE2, CCR5, CD4, CD8A, CXCR4, HLA-A, HLA-B, HLA-C, JAK3, MICA, MICB, ORF6, ORF8)
+  Additional entities with >=2 shared direct-COVID neighbors and >=2 expert partners: 290
+  Total high-confidence set: 671; with biotype assignment: 669
+  Expert objects not retained by the COVID-19 filter: KPNA1, KPNB1, MICC, STAT92E

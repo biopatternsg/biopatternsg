@@ -1,0 +1,615 @@
+================================================================================
+REPORT 5: HYPOTHESIS GENERATION
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+12 hypotheses sorted by the Hypothesis Confidence Score (HCS)
+
+HCS definition
+--------------------------------------------------------------------------------
+  HCS = 0.40*E + 0.25*C + 0.20*N + 0.15*T
+  E = evidence strength (number, directness and consistency of local kBase.pl edges and PMIDs)
+  C = cross-source corroboration (expert-object overlap, multiple independent paths, abstract support)
+  N = novelty (how far the inference is from a generic COVID-19 cytokine/entry narrative)
+  T = testability/actionability (available assays, drugs or genetic perturbations)
+  Each sub-score is 0-1; HCS is a comparative prioritization score, not a probability.
+
+Citation convention: every event in the Evidence block carries its kBase.pl line and PubMed
+ID(s). Shorthand references such as (L4692) in Mechanism/Prediction point back to that fully
+cited event; they are not independent claims.
+
+Summary table
+--------------------------------------------------------------------------------
+Rank  HCS   E    C    N    T    Hypothesis
+ 1    0.880 0.90 0.85 0.90 0.85  MICB Is the Missing NKG2D-Ligand Link in COVID-19
+ 2    0.851 0.92 0.80 0.85 0.75  ORF6 and ORF8 Diverge: Interferon Suppression versus Inflammatory Amplification
+ 3    0.835 0.85 0.80 0.80 0.90  JAK3 as a Lymphopenia Hub and the JAK-Inhibitor Paradox
+ 4    0.798 0.80 0.75 0.85 0.80  CD8A-MICB Dual Polarity: Activation versus NKG2D-Ligand Immunoediting
+ 5    0.784 0.78 0.72 0.82 0.85  HLA-B Negative Correlation with COVID-19 Is Likely Allele-Specific
+ 6    0.772 0.80 0.75 0.72 0.80  CD4/CD8 Polarity Reversal Tracks Lymphopenia versus Activation
+ 7    0.766 0.76 0.70 0.82 0.82  STAT3 Differentially Regulates MICA and MICB and Couples to PD-L1
+ 8    0.744 0.74 0.70 0.80 0.75  MICA/MICB Crosstalk with HLA Class I Shapes NK Licensing in COVID-19
+ 9    0.738 0.78 0.65 0.68 0.85  CCR5-CD8A Positive Axis and the Double-Edged CCR5 Antagonist Strategy
+10    0.725 0.70 0.65 0.85 0.75  ACE2-MICA Positive Correlation Links Viral Entry to NKG2D Surveillance
+11    0.707 0.72 0.65 0.72 0.75  ORF8-HLA-A Association Suggests MHC-I Evasion beyond STAT1
+12    0.703 0.76 0.65 0.62 0.75  CXCR4 Polarity Switch as a Stage-Specific Co-Receptor and Trafficking Marker
+
+================================================================================
+HYPOTHESIS 1: MICB Is the Missing NKG2D-Ligand Link in COVID-19
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'MICA')  [kBase.pl:768; PMID:35481955,35805975,41153412]
+  event('MICA',association,'MICB')  [kBase.pl:4692; PMID:21554252,27028549]
+  event('MICA',bind,'MICB')  [kBase.pl:8225; PMID:31877315,39571451,9694358]
+  event('KLRK1',bind,'MICB')  [kBase.pl:616; PMID:18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618]
+  event('KLRK1',association,'MICB')  [kBase.pl:655; PMID:17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862]
+  event('MICB',association,'CD8A')  [kBase.pl:9714; PMID:22184268,24556715,24962621,26569110]
+  event('CD8A',positive_correlation,'MICB')  [kBase.pl:9717; PMID:22246985]
+  event('CD8A',negative_correlation,'MICB')  [kBase.pl:9761; PMID:28578917]
+  event('MICB',positive_correlation,'IL15')  [kBase.pl:9749; PMID:24556715]
+  event('MICB',positive_correlation,'TNF')  [kBase.pl:9858; PMID:41516373]
+  event('MICB',positive_correlation,'IFNG')  [kBase.pl:9860; PMID:41516373]
+  event('SOCS3',negative_correlation,'MICB')  [kBase.pl:651; PMID:35395970]
+  event('STAT3',positive_correlation,'MICB')  [kBase.pl:9763; PMID:28578917]
+  event('STAT3',negative_correlation,'MICA')  [kBase.pl:9767; PMID:28578917]
+
+Mechanism:
+  MICB is an expert object and an NKG2D (KLRK1) ligand, yet it has no direct
+  COVID-19 edge in kBase.pl. The local graph places MICB immediately downstream
+  of MICA (L4692, L8225), which is directly associated with COVID-19 (L768);
+  MICB is also linked to KLRK1 (L616, L655), CD8A (L9714) and the cytokines
+  IL15/TNF/IFNG (L9749, L9858, L9860). The same graph contains a ligand-specific
+  STAT3 split: STAT3 is positive with MICB (L9763) but negative with MICA
+  (L9767), from the same PubMed record. A parsimonious inference is that
+  COVID-19 engages the MICA/MICB-NKG2D axis, with STAT3 and SOCS3 (L651)
+  shifting the ligand balance and possibly generating soluble MICB that
+  desensitizes NKG2D.
+
+Prediction:
+  COVID-19 severity should track soluble MICB and NKG2D surface levels more
+  closely than total MICA. STAT3 inhibition or SOCS3 modulation should shift the
+  MICA/MICB ratio and restore NKG2D-dependent CD8/NK cytotoxicity. The MICB-
+  negative-CD8A and MICB-positive-CD8A records should separate into acute
+  activation versus chronic exhaustion time points.
+
+Testable via:
+  ELISA of soluble MICA/MICB in longitudinal COVID-19 sera; flow cytometry of
+  NKG2D on NK and CD8+ T cells; STAT3 inhibitors or SOCS3 knockdown in primary
+  NK/CD8 co-cultures; ADAM17 inhibition to block MICB shedding.
+
+Novelty:
+  MICB is an expert object but is absent as a direct COVID-19 node; the explicit
+  STAT3-MICA-negative / STAT3-MICB-positive split is an unexpected ligand-level
+  asymmetry not captured by a generic NKG2D narrative.
+
+Counter-evidence to verify:
+  The MICB-COVID-19 link is inferred, not direct; MICA-MICB binding may reflect
+  family cross-reactivity rather than a COVID-19-specific mechanism. The MICB-
+  CD8A records are from different PMIDs and may reflect different cell systems.
+  Soluble MICB was not measured in the local abstracts.
+
+HCS breakdown: E=0.90, C=0.85, N=0.90, T=0.85 -> HCS=0.880
+
+================================================================================
+HYPOTHESIS 2: ORF6 and ORF8 Diverge: Interferon Suppression versus Inflammatory Amplification
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'ORF6')  [kBase.pl:2985; PMID:33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908,38084957,38265236,38507240,41005335]
+  event('COVID-19',association,'ORF8')  [kBase.pl:2984; PMID:34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240]
+  event('KPNA2',association,'ORF6')  [kBase.pl:5596; PMID:32979938,38283360]
+  event('ORF6',association,'RAE1')  [kBase.pl:5625; PMID:33097660,37511350,37738983,38396843,38507240,39724814]
+  event('ORF6',association,'NUP98')  [kBase.pl:5627; PMID:33097660,37738983,38507240,39724814]
+  event('ORF6',negative_correlation,'STAT1')  [kBase.pl:7397; PMID:37982908,38283360,38507240]
+  event('ORF6',negative_correlation,'IFNB1')  [kBase.pl:5983; PMID:35746745,36478862]
+  event('ORF6',negative_correlation,'IFNG')  [kBase.pl:7432; PMID:38396843]
+  event('ORF6',negative_correlation,'IL6')  [kBase.pl:5986; PMID:35746745]
+  event('ORF6',negative_correlation,'TNF')  [kBase.pl:6013; PMID:36478862]
+  event('ORF6',negative_correlation,'NFKB1')  [kBase.pl:6002; PMID:36478862,38514841,41757964]
+  event('ORF8',negative_correlation,'STAT1')  [kBase.pl:6009; PMID:36478862]
+  event('ORF8',association,'STAT2')  [kBase.pl:6016; PMID:36478862]
+  event('ORF8',positive_correlation,'IL6')  [kBase.pl:6255; PMID:38275971,39704167]
+  event('ORF8',positive_correlation,'TNF')  [kBase.pl:6264; PMID:39704167]
+  event('ORF8',positive_correlation,'CCL2')  [kBase.pl:6261; PMID:39704167]
+  event('ORF8',positive_correlation,'INFLAMMATION')  [kBase.pl:6179; PMID:39390219,39704167]
+  event('HLA-A',association,'ORF8')  [kBase.pl:10961; PMID:35788229]
+
+Mechanism:
+  Both accessory proteins suppress STAT1 in this knowledge base, but their
+  downstream profiles diverge. ORF6 is linked to nuclear-import machinery
+  (KPNA2, RAE1, NUP98; L5596, L5625, L5627) and negatively to IFNB1, IFNG, IL6,
+  TNF and NFKB1 (L5983, L7432, L5986, L6013, L6002). ORF8 suppresses STAT1
+  (L6009) and associates with STAT2 (L6016), but is positively linked to IL6,
+  TNF, CCL2 and INFLAMMATION (L6255, L6264, L6261, L6179). This is consistent
+  with a division of labor: ORF6 dampens both antiviral and inflammatory
+  signaling, while ORF8 uncouples STAT1 suppression from inflammatory
+  amplification.
+
+Prediction:
+  ORF6 deletion should preferentially restore type-I IFN and NF-kB-dependent
+  cytokines; ORF8 deletion should reduce IL6/TNF/CCL2 while leaving or
+  increasing IFN responses. Dual ORF6/ORF8 perturbation should produce a non-
+  additive inflammatory phenotype.
+
+Testable via:
+  Recombinant SARS-CoV-2 with ORF6 or ORF8 deletions; cytokine/chemokine
+  profiling; nuclear import and STAT1/STAT2 localization; NF-kB reporter assays.
+
+Novelty:
+  The direct ORF6-versus-ORF8 inflammatory split is explicit in this dataset and
+  is not usually framed as a single comparative axis.
+
+Counter-evidence to verify:
+  The two proteins are supported by different PMIDs and cell systems;
+  association edges are not proof of direct physical interaction. ORF6 also has
+  an NFKB1 association edge (L5993), and ORF8 has an inflammation association
+  edge (L6189), so the split is quantitative rather than absolute.
+
+HCS breakdown: E=0.92, C=0.80, N=0.85, T=0.75 -> HCS=0.851
+
+================================================================================
+HYPOTHESIS 3: JAK3 as a Lymphopenia Hub and the JAK-Inhibitor Paradox
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'JAK3')  [kBase.pl:332; PMID:40410684]
+  event('JAK3',association,'CD4')  [kBase.pl:10647; PMID:36100323,37001436]
+  event('CD4',association,'JAK3')  [kBase.pl:10879; PMID:33584707]
+  event('JAK3',association,'CD8A')  [kBase.pl:3871; PMID:31494954,32215810,33584707,36100323]
+  event('JAK3',positive_correlation,'STAT3')  [kBase.pl:3398; PMID:40577521,41624848,42105147]
+  event('JAK3',association,'STAT5A')  [kBase.pl:3868; PMID:32215810,35052377,41577662]
+  event('JAK3',positive_correlation,'STAT5A')  [kBase.pl:11292; PMID:42105147]
+  event('JAK3',negative_correlation,'TOFACITINIB')  [kBase.pl:3421; PMID:32647892,32738245,39480504,40577521,42105147]
+  event('TOFACITINIB',bind,'JAK3')  [kBase.pl:3730; PMID:41763339]
+  event('TOFACITINIB',association,'JAK3')  [kBase.pl:8833; PMID:41656985]
+  event('CD274',negative_correlation,'TOFACITINIB')  [kBase.pl:592; PMID:31173242]
+  event('IFNG',negative_correlation,'TOFACITINIB')  [kBase.pl:597; PMID:31173242,42109542]
+  event('TOFACITINIB',association,'IFNG')  [kBase.pl:3726; PMID:41763339]
+  event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+  event('COVID-19',negative_correlation,'CD4')  [kBase.pl:1511; PMID:41611759,42110410]
+  event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+  event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+
+Mechanism:
+  JAK3 is directly associated with COVID-19 (L332) and is linked to both CD4 and
+  CD8A (L10647, L10879, L3871), the same T-cell markers that show depletion in
+  the negative-correlation records (L1511, L1509). JAK3 also couples to STAT3
+  and STAT5A (L3398, L3868, L11292), providing a mechanism by which cytokine
+  signaling could drive activation, exhaustion or lymphopenia. Tofacitinib binds
+  JAK3 (L3730) and is negatively linked to JAK3, CD274 and IFNG (L3421, L592,
+  L597), but also has an association edge with IFNG (L3726), suggesting context-
+  dependent pharmacology.
+
+Prediction:
+  JAK3/STAT5A phosphorylation should correlate with CD8 activation in mild
+  disease and with exhaustion or depletion in severe disease. JAK3 inhibition
+  should reduce CD8 effector markers but may preserve peripheral T-cell numbers;
+  the net effect on viral control depends on timing.
+
+Testable via:
+  Phospho-STAT3/STAT5 flow in COVID-19 PBMCs; JAK3 inhibitors in T-cell
+  activation assays; longitudinal CD4/CD8 counts and effector markers;
+  tofacitinib exposure-response analysis.
+
+Novelty:
+  JAK3 is a direct COVID-19 node, but the local graph connects it simultaneously
+  to T-cell markers and to a drug with opposing IFNG records; this dual role is
+  a testable paradox.
+
+Counter-evidence to verify:
+  Tofacitinib is not JAK3-specific; the IFNG association edge (L3726) conflicts
+  with the negative-correlation edge (L597). JAK3-CD4/CD8 association does not
+  establish causality or direction.
+
+HCS breakdown: E=0.85, C=0.80, N=0.80, T=0.90 -> HCS=0.835
+
+================================================================================
+HYPOTHESIS 4: CD8A-MICB Dual Polarity: Activation versus NKG2D-Ligand Immunoediting
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('MICB',association,'CD8A')  [kBase.pl:9714; PMID:22184268,24556715,24962621,26569110]
+  event('CD8A',positive_correlation,'MICB')  [kBase.pl:9717; PMID:22246985]
+  event('CD8A',negative_correlation,'MICB')  [kBase.pl:9761; PMID:28578917]
+  event('KLRK1',bind,'MICB')  [kBase.pl:616; PMID:18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618]
+  event('KLRK1',association,'MICB')  [kBase.pl:655; PMID:17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862]
+  event('MICB',negative_correlation,'KLRK1')  [kBase.pl:6130; PMID:28578917,37741520]
+  event('MICB',positive_correlation,'IFNG')  [kBase.pl:9860; PMID:41516373]
+  event('MICB',positive_correlation,'TNF')  [kBase.pl:9858; PMID:41516373]
+  event('MICB',positive_correlation,'GZMB')  [kBase.pl:9867; PMID:41516373]
+
+Mechanism:
+  MICB can engage the activating NKG2D receptor (KLRK1) and is associated with
+  CD8A, but the same local graph contains both positive and negative CD8A-MICB
+  records (L9717 vs L9761) and a negative MICB-KLRK1 record (L6130). A plausible
+  interpretation is biphasic biology: acute MICB presentation activates NKG2D+
+  CD8/NK cells, whereas sustained or soluble MICB downregulates NKG2D and
+  suppresses effector function. The positive MICB-IFNG/TNF/GZMB records (L9860,
+  L9858, L9867) support an activation arm.
+
+Prediction:
+  Soluble MICB should be higher in severe COVID-19 and should inversely
+  correlate with NKG2D surface expression and CD8 effector function. Blocking
+  MICB shedding or NKG2D desensitization should restore CD8 cytotoxicity in
+  severe disease.
+
+Testable via:
+  Soluble MICB and NKG2D flow cytometry; CD8/NK killing assays with recombinant
+  MICB; ADAM17/ADAM10 inhibition; GZMB/IFNG intracellular staining.
+
+Novelty:
+  The dataset contains both polarities for the same pair, which is usually
+  collapsed in pathway summaries; treating them as a time/state axis is novel.
+
+Counter-evidence to verify:
+  The positive and negative records come from different PMIDs and may not be
+  directly comparable. MICB is not directly linked to COVID-19 in kBase.pl, so
+  the COVID-19 relevance is inferred through MICA.
+
+HCS breakdown: E=0.80, C=0.75, N=0.85, T=0.80 -> HCS=0.798
+
+================================================================================
+HYPOTHESIS 5: HLA-B Negative Correlation with COVID-19 Is Likely Allele-Specific
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+  event('HLA-B',negative_correlation,'COVID-19')  [kBase.pl:10022; PMID:35681490]
+  event('HLA-B',association,'CD8A')  [kBase.pl:394; PMID:28735348,37179751,38758119,40915448,42001553,42035896]
+  event('CD8A',positive_correlation,'HLA-B')  [kBase.pl:7654; PMID:39623156,40542889]
+  event('HLA-B',association,'MICB')  [kBase.pl:4705; PMID:22609444,23549730,27028549,30498034,35525711]
+  event('HLA-B',bind,'MICB')  [kBase.pl:12032; PMID:11929593]
+  event('HLA-B',association,'CD4')  [kBase.pl:7652; PMID:26169178,39623156]
+  event('HLA-B',association,'CXCR4')  [kBase.pl:12562; PMID:36090591]
+
+Mechanism:
+  HLA-B is overwhelmingly associated with COVID-19 in the local graph (L64), but
+  one PMID contributes a negative-correlation edge (L10022). Because HLA-B is
+  highly polymorphic, an aggregate HLA-B event can mix protective and risk
+  alleles. HLA-B also interacts with CD8A (L394, L7654), MICB (L4705, L12032),
+  CD4 (L7652) and CXCR4 (L12562), so allele-specific peptide presentation and NK
+  licensing could reverse the aggregate sign.
+
+Prediction:
+  Allele-level HLA-B typing should resolve the sign: some HLA-B alleles will be
+  protective and others risk-associated. The HLA-B-MICB and HLA-B-CD8A axes
+  should stratify with the same alleles.
+
+Testable via:
+  High-resolution HLA-B typing with COVID-19 severity; peptide-binding and CD8
+  tetramer assays; KIR3DL1/Bw4 licensing analysis; replication of PMID:35681490.
+
+Novelty:
+  The local graph contains an explicit sign conflict for HLA-B; an allele-
+  specific resolution is more informative than reporting HLA-B as uniformly
+  protective or risky.
+
+Counter-evidence to verify:
+  The negative-correlation edge rests on a single PMID; the association edge is
+  much larger. The HLA-B-MICB association may be genetic linkage rather than a
+  functional interaction. Alleles are not specified in the event labels.
+
+HCS breakdown: E=0.78, C=0.72, N=0.82, T=0.85 -> HCS=0.784
+
+================================================================================
+HYPOTHESIS 6: CD4/CD8 Polarity Reversal Tracks Lymphopenia versus Activation
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+  event('COVID-19',negative_correlation,'CD4')  [kBase.pl:1511; PMID:41611759,42110410]
+  event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+  event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+  event('CD8A',positive_correlation,'CD4')  [kBase.pl:558; PMID:41858408]
+  event('CD4',bind,'CD8A')  [kBase.pl:392; PMID:28735348]
+  event('CD4',association,'CD8A')  [kBase.pl:5943; PMID:31477625,36712661,40553564,41836445,41997994,42025778,42125790]
+  event('CD8A',positive_correlation,'MICA')  [kBase.pl:1236; PMID:22246985,36765808]
+  event('CD8A',positive_correlation,'CXCR4')  [kBase.pl:13056; PMID:42082463]
+  event('CD8A',negative_correlation,'HLA-C')  [kBase.pl:5782; PMID:41194668]
+
+Mechanism:
+  CD4 and CD8A each carry both an association and a negative-correlation edge
+  with COVID-19, while CD4-CD8A is positively correlated (L558) and physically
+  associated/bound (L392, L5943). A plausible resolution is that peripheral
+  counts fall (negative correlation) while activation/effector phenotypes rise
+  (association and positive ligand correlations), so the same marker can move in
+  opposite directions depending on whether the readout is abundance or
+  activation.
+
+Prediction:
+  Longitudinal studies should show a negative correlation of CD4/CD8 counts with
+  severity but a positive correlation of activation markers (e.g., CD69, GZMB,
+  MICA, CXCR4) with severity. The CD4/CD8 ratio should be more predictive than
+  either count alone.
+
+Testable via:
+  Longitudinal flow cytometry with absolute counts and activation markers;
+  CD4/CD8 ratio modeling; soluble MICA/CXCL9; checkpoint markers.
+
+Novelty:
+  The graph explicitly encodes both signs for both T-cell markers; treating this
+  as a compartment/readout problem is more parsimonious than choosing one sign.
+
+Counter-evidence to verify:
+  The negative and positive records come from different cohorts/PMIDs. The event
+  labels do not distinguish blood, tissue, or time point. CD4/CD8 association
+  could be co-mention rather than co-regulation.
+
+HCS breakdown: E=0.80, C=0.75, N=0.72, T=0.80 -> HCS=0.772
+
+================================================================================
+HYPOTHESIS 7: STAT3 Differentially Regulates MICA and MICB and Couples to PD-L1
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('STAT3',positive_correlation,'MICB')  [kBase.pl:9763; PMID:28578917]
+  event('STAT3',negative_correlation,'MICA')  [kBase.pl:9767; PMID:28578917]
+  event('COVID-19',association,'STAT3')  [kBase.pl:5312; PMID:33037393,34322810]
+  event('STAT3',positive_correlation,'COVID-19')  [kBase.pl:10777; PMID:39770330]
+  event('STAT3',positive_correlation,'CD274')  [kBase.pl:13504; PMID:29693186]
+  event('CD274',association,'STAT3')  [kBase.pl:683; PMID:40369131,41861828]
+  event('STAT3',association,'TNF')  [kBase.pl:692; PMID:40369131]
+  event('STAT3',positive_correlation,'TNF')  [kBase.pl:8787; PMID:41459483]
+  event('STAT3',positive_correlation,'CCR5')  [kBase.pl:1779; PMID:11278738,28469959]
+  event('JAK3',positive_correlation,'STAT3')  [kBase.pl:3398; PMID:40577521,41624848,42105147]
+  event('STAT3',positive_correlation,'ACE2')  [kBase.pl:6640; PMID:42044812]
+
+Mechanism:
+  STAT3 is directly associated with COVID-19 and positively correlated with
+  COVID-19 (L5312, L10777). In the same knowledge base, STAT3 is positive with
+  MICB and negative with MICA (L9763, L9767), both from PMID:28578917. STAT3
+  also drives CD274/PD-L1 (L13504, L683), TNF (L692, L8787), CCR5 (L1779) and
+  ACE2 (L6640). A ligand-specific STAT3 effect could reshape the NKG2D ligand
+  repertoire and simultaneously increase checkpoint ligand expression.
+
+Prediction:
+  STAT3 activation in COVID-19 should increase MICB and PD-L1 while decreasing
+  MICA. STAT3 inhibition should reverse this ratio and improve NK/CD8
+  recognition, but may also reduce inflammatory cytokines.
+
+Testable via:
+  STAT3 inhibitors or knockdown in primary cells; MICA/MICB/PD-L1 flow;
+  NKG2D-dependent killing; correlation of phospho-STAT3 with soluble ligands in
+  patient samples.
+
+Novelty:
+  The MICA-versus-MICB split is explicit in the local graph and is more specific
+  than a generic STAT3-inflammatory hypothesis.
+
+Counter-evidence to verify:
+  Both ligand edges come from a single PMID and may be cell-type-specific. STAT3
+  also has a negative-correlation edge with INFLAMMATION (L4204-L4205), showing
+  context dependence. STAT3 inhibitors are not uniformly immunosuppressive.
+
+HCS breakdown: E=0.76, C=0.70, N=0.82, T=0.82 -> HCS=0.766
+
+================================================================================
+HYPOTHESIS 8: MICA/MICB Crosstalk with HLA Class I Shapes NK Licensing in COVID-19
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'HLA-A')  [kBase.pl:57; PMID:32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309]
+  event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+  event('COVID-19',association,'HLA-C')  [kBase.pl:63; PMID:33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555]
+  event('MICA',association,'HLA-B')  [kBase.pl:4413; PMID:10369917,19654407,22100839,23396137,24152261,27549307,28419176,32112449,32791162,33599111,35525711,38035108,41109057]
+  event('MICA',bind,'HLA-B')  [kBase.pl:10388; PMID:10795827]
+  event('MICA',association,'HLA-C')  [kBase.pl:4684; PMID:19654407]
+  event('MICA',bind,'HLA-C')  [kBase.pl:4689; PMID:21179506]
+  event('MICA',association,'HLA-A')  [kBase.pl:5907; PMID:22100839,28294381]
+  event('HLA-A',association,'MICB')  [kBase.pl:4693; PMID:11929593,21554252]
+  event('HLA-B',association,'MICB')  [kBase.pl:4705; PMID:22609444,23549730,27028549,30498034,35525711]
+  event('HLA-C',association,'MICB')  [kBase.pl:8240; PMID:41135092]
+  event('HLA-B',bind,'MICB')  [kBase.pl:12032; PMID:11929593]
+
+Mechanism:
+  MICA and MICB are MHC-I-like NKG2D ligands, and the local graph contains both
+  association and binding edges with HLA-A, HLA-B and HLA-C (MICA-HLA-B/C/A;
+  HLA-A/B/C-MICB). All three classical HLA class I loci are also directly
+  associated with COVID-19. This raises the possibility that HLA class I
+  genotype or expression modifies MIC ligand display, peptide loading and NK
+  licensing, rather than acting only through CD8 peptide presentation.
+
+Prediction:
+  HLA-B/C genotype should modify soluble MICA/MICB levels and NKG2D-dependent NK
+  function. HLA-B-MICB and HLA-C-MICA combinations should stratify with COVID-19
+  severity more strongly than either locus alone.
+
+Testable via:
+  HLA typing with soluble MICA/MICB; NK licensing assays with KIR/HLA
+  combinations; surface MIC/HLA co-staining; peptide-loading assays.
+
+Novelty:
+  MICA/MICB-HLA class I binding is present in the local graph but is rarely
+  integrated into COVID-19 NK-licensing models.
+
+Counter-evidence to verify:
+  Association and binding records come from oncology/transplant studies and may
+  not transfer to SARS-CoV-2 infection. Genetic linkage can create association
+  without physical interaction. The graph does not specify which HLA alleles.
+
+HCS breakdown: E=0.74, C=0.70, N=0.80, T=0.75 -> HCS=0.744
+
+================================================================================
+HYPOTHESIS 9: CCR5-CD8A Positive Axis and the Double-Edged CCR5 Antagonist Strategy
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'CCR5')  [kBase.pl:467; PMID:32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276]
+  event('CD8A',positive_correlation,'CCR5')  [kBase.pl:4541; PMID:33186704,40522146,42143018]
+  event('CCR5',association,'CD8A')  [kBase.pl:9578; PMID:41308233,41415437,41432877,42001553]
+  event('CCR5',association,'CD4')  [kBase.pl:2567; PMID:18781860,23301078,24266436,28405623,31461746,38507500,40936207,41198533,41244297,41394806,41446843,41540109]
+  event('CCR5',positive_correlation,'STAT3')  [kBase.pl:1780; PMID:11278738,28469959]
+  event('CCR5',association,'STAT3')  [kBase.pl:11600; PMID:12913253,14674010]
+  event('MARAVIROC',negative_correlation,'CCR5')  [kBase.pl:1485; PMID:26995879,28351707,28469959,31461746,32739404,34308790,35140134,36844201,38017505,40177773,40459692,40744845,40976299,41244297,41308987,41837138]
+  event('MARAVIROC',negative_correlation,'STAT3')  [kBase.pl:1770; PMID:28469959]
+  event('CENICRIVIROC',negative_correlation,'CCR5')  [kBase.pl:478; PMID:32739404,35749425,36572146]
+  event('CENICRIVIROC',negative_correlation,'CCR2')  [kBase.pl:496; PMID:32739404,35749425,36572146,38580334]
+  event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+
+Mechanism:
+  CCR5 is directly associated with COVID-19 (L467) and positively correlated
+  with CD8A (L4541), while CD8A is negatively correlated with COVID-19 (L1509).
+  CCR5 is also linked to CD4 and STAT3 (L2567, L1780, L11600). Maraviroc and
+  cenicriviroc block CCR5 (L1485, L478), and maraviroc is negatively linked to
+  STAT3 (L1770). A plausible tension is that CCR5 blockade may reduce
+  inflammatory STAT3 signaling but also impair CD8 trafficking/retention,
+  potentially worsening lymphopenia or viral control.
+
+Prediction:
+  CCR5 antagonist exposure should reduce CCR5+CD8 T-cell migration and STAT3
+  phosphorylation, with a net effect on peripheral CD8 counts that depends on
+  disease stage. Dual CCR5/CCR2 blockade (cenicriviroc) may have a different CD8
+  profile than CCR5-only blockade.
+
+Testable via:
+  Chemotaxis assays with maraviroc/cenicriviroc; CD8 CCR5/STAT3 flow;
+  longitudinal counts in treated patients; tissue-homing markers.
+
+Novelty:
+  The graph contains a positive CCR5-CD8A axis alongside CD8 depletion and CCR5
+  antagonist edges; this double-edged possibility is not captured by simple
+  antiviral/anti-inflammatory framing.
+
+Counter-evidence to verify:
+  CCR5-CD8A association may reflect co-expression rather than dependence.
+  Antagonist edges are drug-target annotations, not outcome data. The local
+  dataset does not contain clinical trial results for these drugs.
+
+HCS breakdown: E=0.78, C=0.65, N=0.68, T=0.85 -> HCS=0.738
+
+================================================================================
+HYPOTHESIS 10: ACE2-MICA Positive Correlation Links Viral Entry to NKG2D Surveillance
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'ACE2')  [kBase.pl:152; PMID:33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763]
+  event('ACE2',positive_correlation,'COVID-19')  [kBase.pl:11460; PMID:42128157]
+  event('ACE2',positive_correlation,'MICA')  [kBase.pl:13221; PMID:33100902]
+  event('MICA',positive_correlation,'ACE2')  [kBase.pl:13222; PMID:33100902]
+  event('COVID-19',association,'MICA')  [kBase.pl:768; PMID:35481955,35805975,41153412]
+  event('ACE2',positive_correlation,'AGT')  [kBase.pl:2959; PMID:33980688]
+  event('AGT',negative_correlation,'MICA')  [kBase.pl:13240; PMID:33100902]
+  event('ACE2',positive_correlation,'STAT3')  [kBase.pl:6641; PMID:42044812]
+
+Mechanism:
+  ACE2 is the canonical SARS-CoV-2 entry receptor and is directly associated
+  with COVID-19 (L152). The same local graph contains a positive ACE2-MICA
+  correlation (L13221, PMID:33100902), while AGT is positively correlated with
+  ACE2 (L2959) and negatively with MICA (L13240). A plausible inference is that
+  ACE2-high tissue states are accompanied by MICA stress-ligand expression and
+  that the ACE2/AGT balance modulates NKG2D surveillance.
+
+Prediction:
+  ACE2-high lung or epithelial samples should show higher MICA and NKG2D ligand
+  load. The ACE2/AGT ratio should correlate with soluble MICA and NK activation.
+  ACE2 inhibitors or angiotensin-pathway modulators should shift MICA
+  expression.
+
+Testable via:
+  Co-staining ACE2/MICA in COVID-19 tissues; soluble MICA ELISA; ACE2/AGT ratio;
+  NKG2D reporter assays.
+
+Novelty:
+  ACE2-MICA is an unexpected direct correlation in the local graph and is not
+  part of the canonical entry narrative.
+
+Counter-evidence to verify:
+  The ACE2-MICA edge is supported by a single PMID and may be tissue-specific.
+  Correlation is not causation; ACE2 and MICA could both be induced by
+  interferon/inflammation. The AGT-MICA edge is from the same PMID.
+
+HCS breakdown: E=0.70, C=0.65, N=0.85, T=0.75 -> HCS=0.725
+
+================================================================================
+HYPOTHESIS 11: ORF8-HLA-A Association Suggests MHC-I Evasion beyond STAT1
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'ORF8')  [kBase.pl:2984; PMID:34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240]
+  event('HLA-A',association,'ORF8')  [kBase.pl:10961; PMID:35788229]
+  event('COVID-19',association,'HLA-A')  [kBase.pl:57; PMID:32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309]
+  event('ORF8',negative_correlation,'STAT1')  [kBase.pl:6009; PMID:36478862]
+  event('ORF8',association,'STAT2')  [kBase.pl:6016; PMID:36478862]
+  event('HLA-A',association,'CD8A')  [kBase.pl:156; PMID:28294381,40469303,41220617,41583498,42035896]
+  event('HLA-A',association,'MICB')  [kBase.pl:4693; PMID:11929593,21554252]
+  event('TAPBP',positive_correlation,'HLA-A')  [kBase.pl:11985; PMID:38992170]
+
+Mechanism:
+  ORF8 is directly associated with COVID-19 (L2984) and has a direct association
+  with HLA-A (L10961, PMID:35788229), while also suppressing STAT1 (L6009) and
+  associating with STAT2 (L6016). Because HLA-A presents viral peptides to CD8 T
+  cells and is directly associated with COVID-19 (L57), an ORF8-HLA-A
+  interaction could impair antigen presentation independently of STAT1. HLA-A
+  also links to CD8A and TAPBP (L156, L11985), providing a peptide-loading
+  context.
+
+Prediction:
+  ORF8 expression should reduce surface HLA-A and CD8 recognition; ORF8 mutants
+  that lose HLA-A binding should restore antigen presentation. The effect should
+  be independent of STAT1 suppression.
+
+Testable via:
+  HLA-A surface staining with ORF8 mutants; peptide presentation and CD8
+  killing; co-immunoprecipitation; TAPBP/peptide-loading assays.
+
+Novelty:
+  The ORF8-HLA-A association is a direct local edge but is not mechanistically
+  resolved; separating it from STAT1 is a focused hypothesis.
+
+Counter-evidence to verify:
+  Association does not prove downregulation or physical binding. ORF8 also has
+  inflammatory edges (L6255, L6264), so the net effect on CD8 immunity may be
+  context-dependent. HLA-A is highly polymorphic.
+
+HCS breakdown: E=0.72, C=0.65, N=0.72, T=0.75 -> HCS=0.707
+
+================================================================================
+HYPOTHESIS 12: CXCR4 Polarity Switch as a Stage-Specific Co-Receptor and Trafficking Marker
+--------------------------------------------------------------------------------
+
+Evidence from kBase.pl:
+  event('COVID-19',association,'CXCR4')  [kBase.pl:1799; PMID:33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616]
+  event('CXCR4',positive_correlation,'COVID-19')  [kBase.pl:3075; PMID:34260965,37946732]
+  event('CXCR4',negative_correlation,'COVID-19')  [kBase.pl:3077; PMID:34944610]
+  event('CXCR4',association,'CD8A')  [kBase.pl:8484; PMID:39483478,40787669,41061119,41257391,41674942,41793512,41921137,41923247]
+  event('CD8A',positive_correlation,'CXCR4')  [kBase.pl:13056; PMID:42082463]
+  event('CXCR4',bind,'CD4')  [kBase.pl:8527; PMID:41192098]
+  event('CXCR4',association,'CD4')  [kBase.pl:8544; PMID:41198533]
+  event('CXCR4',negative_correlation,'CENICRIVIROC')  [kBase.pl:4535; PMID:32739404]
+  event('CXCR4',negative_correlation,'MARAVIROC')  [kBase.pl:2560; PMID:28351707]
+  event('COVID-19',association,'CCR5')  [kBase.pl:467; PMID:32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276]
+  event('CD8A',positive_correlation,'CCR5')  [kBase.pl:4541; PMID:33186704,40522146,42143018]
+
+Mechanism:
+  CXCR4 has three COVID-19 polarities in the local graph: association (L1799),
+  positive correlation (L3075) and negative correlation (L3077). CXCR4 is also
+  linked to CD8A and CD4 (L8484, L13056, L8527, L8544) and is blocked by
+  cenicriviroc and maraviroc (L4535, L2560). A stage-specific interpretation is
+  that CXCR4 supports early T-cell recruitment/activation but marks exhaustion
+  or altered trafficking later; the aggregate sign depends on timing and cell
+  type.
+
+Prediction:
+  CXCR4 surface levels on CD8 T cells should rise early and fall late, or differ
+  between blood and tissue. Dual CCR5/CXCR4 blockade should alter CD8
+  trafficking and activation more than CCR5 blockade alone.
+
+Testable via:
+  Longitudinal CXCR4 flow on CD8 subsets; chemotaxis to CXCL12;
+  maraviroc/cenicriviroc perturbation; paired blood/tissue samples.
+
+Novelty:
+  The dataset explicitly encodes three polarities for CXCR4-COVID-19; a
+  stage/cell-type resolution is more informative than picking one edge.
+
+Counter-evidence to verify:
+  The three edges come from different PMIDs and may not be comparable.
+  Association dominates by evidence count. CXCR4 is also a co-receptor for other
+  viruses, so specificity to SARS-CoV-2 is uncertain.
+
+HCS breakdown: E=0.76, C=0.65, N=0.62, T=0.75 -> HCS=0.703
+
+================================================================================
+END OF HYPOTHESES
+================================================================================

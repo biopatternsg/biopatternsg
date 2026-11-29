@@ -1,0 +1,270 @@
+================================================================================
+REPORT 4: GENE-DISEASE & CHEMICAL-PROTEIN INTERACTIONS
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50) - COVID-19 FILTERED
+================================================================================
+
+================================================================================
+A. GENE-DISEASE: COVID-19 ASSOCIATED GENES (by functional category)
+================================================================================
+
+---- Viral Entry & Processing ----
+  ACE2         -- Receptor; binds S protein [line 152, 199]
+  TMPRSS2      -- Host protease; also associated with DEATH [line 147, 153, 154]
+  FURIN        -- Proprotein convertase, S1/S2 cleavage [line 471]
+  BSG          -- Alternative receptor (CD147) [inferred events_ia.pl]
+  CCR5         -- Chemokine receptor, possible coreceptor [line 467]
+  CCR2         -- Chemokine receptor [line 487]
+  CXCR4        -- Associated with coronavirus infections, death [lines 539, 544]
+  CXCR3        -- T cell homing receptor [line 465]
+  CXCR6        -- T cell homing receptor [line 466]
+  AP2B1        -- Adaptor protein, viral entry [line 472]
+  FURIN        -- S protein priming [line 471]
+
+---- SARS-CoV-2 Proteins (associated with COVID-19) ----
+  ORF6         -- Binds karyopherin alpha 2, blocks STAT1 nuclear import [expert object]
+  ORF8         -- Downregulates MHC-I via autophagy-lysosomal pathway [expert object]
+  ORF1AB       -- Polyprotein (nsp1-11) [biotypes-kbs]
+  S (Spike)    -- Binds ACE2, major antigen [line 199, biotypes-kbs]
+  N (Nucleocapsid)
+  E (Envelope)
+  M (Membrane)
+  ORF3A, ORF7A, ORF7B, ORF10 -- Accessory proteins
+
+---- JAK/STAT Signaling ----
+  JAK1         -- Tyrosine kinase [inferred events_ia.pl]
+  JAK2         -- Tyrosine kinase [inferred events_ia.pl]
+  JAK3         -- Tyrosine kinase [lines 210, 265, 305, 319, 327, 330, 331, 332]
+  TYK2         -- Associated with COVID-19 and autoimmune diseases [line 271]
+  STAT1        -- Nuclear import blocked by ORF6 [expert object, inferred]
+  STAT2        -- Associated with COVID-19 [expert object]
+  STAT3        -- Bidirectional positive correlation with COVID-19 [lines 656, 657, 678, 683]
+  STAT4        -- Expert object (no direct COVID-19 edge)
+  STAT5A       -- Expert object (IL2 association [line 216])
+  STAT92E      -- Expert object (Drosophila STAT ortholog)
+
+---- MHC/HLA Class I & Antigen Presentation ----
+  HLA-A        -- Risk/protective alleles identified [line 57, 123, 156, 171, 252]
+  HLA-B        -- Bw4 epitope + KIR3DL1 = protection [lines 64, 118, 157, 394]
+  HLA-C        -- KIR ligand, risk alleles [lines 63, 391, 395, 410, 415]
+  HLA-E        -- NKG2A ligand, immune evasion marker [expert object, line 157]
+  HLA-G        -- Immune tolerance molecule [biotypes-kbs]
+  B2M          -- Beta-2-microglobulin, MHC-I component [inferred]
+  TAP1/TAPBP   -- Peptide transporters [inferred]
+  CIITA        -- MHC-II transactivator [inferred]
+  NLRC5        -- Master MHC-I transactivator [expert object, lines 917, 922, 924, 926, 929]
+
+---- MHC/HLA Class II ----
+  HLA-DRB1     -- Multiple risk/protective alleles [line 59]
+  HLA-DQA1     -- [line 72]
+  HLA-DQB1     -- [line 124]
+  HLA-DPB1     -- [line 174]
+  HLA-DRA      -- [biotypes-kbs]
+  HLA-DRB5     -- [biotypes-kbs]
+
+---- KIR (Killer Immunoglobulin-like Receptors) ----
+  KIR3DL1      -- Inhibitory, protective with HLA-Bw4 [lines 61, 65, 393, 400, 403]
+  KIR3DL2      -- Associated with virus diseases [line 75]
+  KIR3DL3      -- Positive correlation with COVID-19 (risk) [lines 67, 68]
+  KIR2DL1      -- Inhibitory, protective [lines 58, 443, 444, 445]
+  KIR2DL2      -- Associated with HIV, HLA-C [lines 429, 438]
+  KIR2DL3      -- [lines 439, 440]
+  KIR2DL4      -- Associated with HLA-A, HLA-C [lines 391, 464]
+  KIR2DS1      -- Activating receptor [biotypes-kbs]
+  KIR2DS4      -- Activating receptor [line 62]
+
+---- NK Cell Receptors ----
+  KLRK1 (NKG2D)-- Activating receptor, associated with COVID-19 [expert object, lines 213, 232, 235, 239, 582, 594, 613]
+  KLRC1 (NKG2A)-- Inhibitory receptor, associated with COVID-19 [expert object, lines 244, 606]
+  KLRC2 (NKG2C)-- Activating receptor, associated with COVID-19 [expert object]
+  KLRG1        -- Inhibitory receptor [biotypes-kbs]
+  KLRD1 (CD94) -- [biotypes-kbs]
+
+---- NKG2D Ligands (MICA/MICB/ULBP family) ----
+  MICA         -- Associated with COVID-19, many cancers [line 768, expert object]
+  MICB         -- Associated with COVID-19 [expert object, line 651]
+  ULBP1/ULBP2/ULBP3 -- Various disease associations [biotypes-kbs]
+
+---- Pro-inflammatory Cytokines ----
+  IL1A/IL1B    -- IL-1 family, associated with COVID-19, INFLAMMATION [line 130]
+  IL6          -- Central cytokine storm mediator [line 139]
+  TNF          -- Associated with COVID-19, SOFT TISSUE INJURIES [line 135]
+  IFNG         -- Type II interferon, CD4/CD8 effector cytokine [line 126]
+  IL15         -- NK/CD8+ T cell survival [expert object, lines 208, 209]
+  IL17A/IL17F  -- Th17 cytokines [biotypes-kbs]
+  IL2          -- T cell growth [line 210]
+  IL4          -- Th2 cytokine [lines 225, 226]
+  IL10         -- Anti-inflammatory [biotypes-kbs]
+  IL12B        -- Th1 polarization [line 273]
+  IL12RB2      -- [line 165]
+  IFNA1        -- Type I interferon [expert object, line 272]
+  IFNB1        -- Type I interferon [biotypes-kbs]
+
+---- Anti-inflammatory / Regulatory ----
+  SOCS3        -- Suppressor of cytokine signaling 3 [Hypothesis 1, lines 651, 653, 656, 659, 661]
+  TGFB1        -- Negative correlation with INFLAMMATION [biotypes-kbs]
+
+---- Chemokines ----
+  CCL2 (MCP-1) -- Associated with COVID-19, DEATH, CORONAVIRUS INFECTIONS [biotypes-kbs]
+  CCL3 (MIP-1A) -- CCR5 ligand [biotypes-kbs]
+  CCL4 (MIP-1B) -- CCR5 ligand [line 446]
+  CCL5 (RANTES) -- CCR5 ligand [line 1014]
+  CXCL8 (IL-8)  -- Associated with COVID-19, INFLAMMATION [biotypes-kbs]
+  CXCL9 (MIG)   -- CXCR3 ligand, KDM1A target [lines 933, 941, 948]
+  CXCL10 (IP-10)-- Associated with COVID-19 [inferred, line 721]
+  CXCL11 (I-TAC) -- CXCR3 ligand [biotypes-kbs]
+  CXCL12 (SDF-1) -- Associated with CORONAVIRUS INFECTIONS [biotypes-kbs]
+  CXCL13        -- Associated with COVID-19, CD4, B cell follicles [biotypes-kbs]
+
+---- Immune Checkpoints ----
+  CD274 (PD-L1) -- Associated with COVID-19, positive correlation [expert object, lines 251, 583]
+  PDCD1 (PD-1)  -- Associated with COVID-19 [expert object, line 404]
+  CTLA4         -- Associated with COVID-19 [inferred, line 406]
+  HAVCR2 (TIM3) -- Associated with COVID-19 [expert object, line 735]
+  LAG3          -- Associated with COVID-19 [inferred]
+  TIGIT         -- Associated with COVID-19 [expert object, line 1473]
+  CD27          -- [biotypes-kbs]
+  CD28          -- T cell costimulation [biotypes-kbs]
+
+---- T Cell Markers ----
+  CD4           -- Associated and negative correlation with COVID-19 [lines 162, 211, 219, 221, 397, 558, 565, 567]
+  CD8A          -- Associated and negative correlation with COVID-19 [lines 162, 156, 161, 231, 246, 545, 548, 558]
+  CD28/CD69     -- T cell activation markers [biotypes-kbs]
+  FOXP3         -- Treg marker [biotypes-kbs]
+  TBX21 (T-bet) -- Th1 transcription factor [biotypes-kbs]
+  GATA3         -- Th2 transcription factor [biotypes-kbs]
+  RORC          -- Th17 transcription factor [biotypes-kbs]
+
+---- B Cell Markers ----
+  CD19          -- Associated with COVID-19 [biotypes-kbs]
+  CD27          -- Memory B cell marker [biotypes-kbs]
+  CD38          -- Plasmablast marker [biotypes-kbs]
+
+---- Other Notable Genes ----
+  TLR3/4/7/9    -- Viral RNA/DNA sensors [biotypes-kbs]
+  MYD88         -- TLR adapter [biotypes-kbs]
+  TRIF          -- TLR3 adapter [biotypes-kbs]
+  TBK1          -- IRF3 kinase [biotypes-kbs]
+  IRF3/7        -- Interferon transcription factors [biotypes-kbs]
+  NFKB1         -- NF-κB subunit [biotypes-kbs, line 6982]
+  RELA          -- NF-κB subunit [biotypes-kbs]
+  NLRP3         -- Inflammasome sensor [expert object, biotypes-kbs]
+  AIM2          -- DNA sensor [biotypes-kbs]
+  DDX58 (RIG-I) -- RNA sensor, interferon induction [biotypes-kbs]
+  IFIH1 (MDA5)  -- RNA sensor [biotypes-kbs]
+  CGAS          -- DNA sensor, cGAS-STING [line 1805]
+  STING1/TMEM173-- cGAS-STING pathway [expert object, lines 1805, 4232, 6691, 6698, 6822]
+  CLEC4D        -- C-type lectin, inflammation sensor [expert object, biotypes-kbs]
+  MPO           -- Myeloperoxidase, NETosis marker [line 77]
+  AGER (RAGE)   -- Associated with COVID-19 [biotypes-kbs]
+  EZH2          -- H3K27 methyltransferase, CD8A suppressor [Hypothesis 2, lines 978-989]
+  KDM1A (LSD1)  -- Histone demethylase, immune gene silencer [Hypothesis 3, lines 934-953]
+  PCSK9         -- LDL receptor regulator, MHC-I degradation [Hypothesis 4, lines 969-974]
+  METTL14       -- m6A writer, negative_correlation with INFLAMMATION [lines 997, 1005]
+  TNFRSF12A     -- [line 1008]
+  TNFSF15       -- [line 1016]
+
+================================================================================
+B. CHEMICAL-PROTEIN INTERACTIONS: KEY MECHANISMS
+================================================================================
+
+---- JAK Inhibitor Binding ----
+  TOFACITINIB  --> JAK1, JAK3, STAT3, CD274, KLRK1, IFNG (negative) [inferred events_ia.pl]
+  BARICITINIB  --> JAK1, JAK2 [lines 280, 281]
+  RUXOLITINIB  --> JAK1, JAK2, IFNG, GLB1 (negative) [lines 278, 279]
+  PF-06651600  --> JAK3, TEC (negative) [lines 308, 309]
+  NEZULCITINIB --> TYK2/JAK (negative) [lines 274, 275]
+  SAIKOSAPONIN D --> JAK3 (association) [line 265]
+
+---- CCR5 Antagonist Binding ----
+  MARAVIROC    --> CCR5 (negative), CD274 (negative), STAT3 (negative) [inferred]
+                    JAK1 (negative), JAK2 (negative) [inferred]
+  CENICRIVIROC --> CCR2 (negative), CCR5 (negative) [lines 477, 478, 495, 496]
+  LERONLIMAB   --> CCR5 (negative) [inferred]
+
+---- Epigenetic Modulator Interactions ----
+  DECITABINE   --> JAK2 (negative), JAK1 (negative) [inferred]
+                    ULBP1/ULBP3, SOCS1/3, KLRK1 (positive) [inferred]
+                    STAT3 (association) [inferred]
+  GSK-2816126  --> EZH2 (negative) [lines 982, 983]
+  TRICHOSTATIN A --> HDAC9 (negative) [biotypes-kbs]
+
+---- Natural Compound Interactions ----
+  SAIKOSAPONIN D --> COVID-19 (negative), CAT (association) [lines 266, 267, 261]
+                      IL6 (association), CHEK1 (association), NOX5 (association)
+                      JAK3 (association) [line 265]
+  GLYCYROL       --> COVID-19 (negative), CSF2 (positive) [inferred]
+                      CXCL8 (positive), IFNG (positive), CCR5 (positive) [inferred]
+  SESAMIN        --> MICA (positive), KLRK1 (positive), MICB (positive) [inferred]
+                      ULBP1 (positive), H3P16 (positive) [inferred]
+                      OSTEOSARCOMA (negative) [inferred]
+  CAPSAICIN      --> KLRK1 (positive), HYALURONIC ACID (association) [inferred]
+
+---- Immune Checkpoint Regulators ----
+  TOFACITINIB  --> CD274 (negative), KLRK1 (negative), IFNG (negative) [inferred]
+  HYDROXYCHLOROQUINE --> CD8A (negative), CD4 (negative), IFNG (negative) [inferred]
+                          ITGB1 (negative), FAS (negative) [inferred]
+
+---- PCSK9 Inhibitor (Evolocumab) ----
+  EVOLOCUMAB   --> PCSK9 (negative) [lines 970, 971]
+                 CD8A (positive) [lines 972, 973]
+                 TNF (positive) [lines 964, 965]
+                 FASLG (positive) [line 968]
+                 GZMA (positive) [inferred]
+                 NEOPLASMS (association) [line 967]
+                 GLIOMA (negative) [lines 974, 975]
+  Mechanism: PCSK9 promotes MHC-I lysosomal degradation; Evolocumab blocks PCSK9 → restores MHC-I → enhances CD8+ T cell infiltration and TNF/FASLG/GZMA expression
+  Trial: PesKE (NCT04937413), glioma window-of-opportunity
+  PubMed: 41131134
+
+---- Antiviral Mechanisms ----
+  REMDESIVIR   --> RNA-dependent RNA polymerase (negative) [lines 32, 33]
+  MOLNUPIRAVIR --> RNA-dependent RNA polymerase (negative) [inferred]
+  PAXLOVID     --> Mpro (3CLpro) (negative) [inferred]
+  FAVIPIRAVIR  --> RNA-dependent RNA polymerase (negative) [lines 53, 54]
+  UMIFENOVIR   --> Viral fusion (negative) [lines 55, 56]
+  ENSITRELVIR  --> Mpro (negative) [inferred]
+
+================================================================================
+C. COVID-19 SPECIFIC PATHWAYS (from filtered biotypes-kbs)
+================================================================================
+
+1. VIRAL ENTRY PATHWAY
+   SARS-CoV-2 S protein → ACE2 (bind) [line 199]
+   → TMPRSS2 (proteolytic priming) [line 147]
+   → FURIN (S1/S2 cleavage)
+   → BSG/CD147 (alternative entry) [inferred]
+   → AP2B1 (endocytosis) [line 472]
+   → Endosomal entry (cathepsins)
+
+2. INNATE IMMUNE SENSING
+   Viral RNA → TLR3/7/8/9 → MYD88/TRIF → IRF3/7/NFKB1 → IFN-I/III
+   Viral RNA → RIG-I/MDA5 → MAVS → TBK1 → IRF3 → IFN-I/III
+   Viral DNA → cGAS → STING1 → TBK1 → IRF3 → IFN-I/III
+   NLRP3 inflammasome → IL1B/IL18 → pyroptosis
+
+3. JAK/STAT SIGNALING
+   IFN-I/II/III → IFNAR/IFNGR/IFNLR → JAK1/TYK2/JAK2 → STAT1/2/3/4/5/6 → ISGs
+   ORF6 blocks STAT1 nuclear import via KPNA2/KPNB1
+   SOCS1/3 negative feedback
+
+4. ADAPTIVE IMMUNE ACTIVATION
+   MHC-I (HLA-A/B/C) + peptide → CD8+ T cells (TCR + CD8A)
+   MHC-II (HLA-DR/DQ/DP) + peptide → CD4+ T cells (TCR + CD4)
+   Costimulation: CD28-CD80/86, ICOS-ICOSL
+   Checkpoints: PD1-PDL1, CTLA4-CD80/86, LAG3-MHC-II, TIGIT-PVR, TIM3-GAL9
+
+5. CYTOKINE STORM AMPLIFICATION
+   IL6 → STAT3 → acute phase response
+   TNF → NFKB1 → inflammatory genes
+   IFNG → STAT1 → CXCL9/10/11 → CXCR3+ T cell recruitment
+   IL1B → IL1R → MYD88 → NFKB1
+   SOCS3 negative feedback on IL6/IFNG signaling
+
+6. NK CELL ACTIVATION
+   NKG2D (KLRK1) + MICA/MICB/ULBP1-6 → NK activation
+   NKG2A (KLRC1) + HLA-E → NK inhibition
+   KIR3DL1 + HLA-Bw4 → NK inhibition
+   KIR2DL1/2/3 + HLA-C → NK inhibition
+   ADCC via CD16 (FCGR3A)
+
+================================================================================

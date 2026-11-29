@@ -1,0 +1,71 @@
+================================================================================
+REPORT 7: FILTERING biotypes-kbs/ TO HIGH-CONFIDENCE COVID-19 OBJECTS
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Chosen filter (user-confirmed high-confidence network)
+--------------------------------------------------------------------------------
+An object is retained if it satisfies at least one of:
+  1. It has a direct event with COVID-19 in kBase.pl; or
+  2. It is an expert object with a direct edge to COVID-19 or a 2-hop path to COVID-19; or
+  3. It has >=2 shared direct-COVID-19 neighbors AND >=2 direct expert-object partners.
+The rule is applied to existing PubTator names; no new names are introduced.
+
+Local artifact exclusion
+--------------------------------------------------------------------------------
+  P.C19P was removed from variants.pl and biotypes.pl. The local source sentence for
+  kBase.pl L778/L779 (PMID: 41246091) shows that C19P-S is the "COVID-19 Phobia Scale",
+  a psychometric instrument, not a biological gene/protein variant. It was the only such
+  spelling-level artifact detected in the retained high-confidence set.
+
+Counts before and after
+--------------------------------------------------------------------------------
+  genes.pl           before= 2758  after=  345  removed= 2413
+  diseases.pl        before= 1354  after=  179  removed= 1175
+  ligands.pl         before= 1351  after=  109  removed= 1242
+  variants.pl        before=  397  after=   35  removed=  362
+  species.pl         before=  166  after=    1  removed=  165
+  cell_lines.pl      before=    7  after=    0  removed=    7
+  biotypes.pl        before= 6033  after=  669  removed= 5364
+
+Network components
+--------------------------------------------------------------------------------
+  Direct COVID-19 neighbors: 380
+  Expert objects with direct/2-hop COVID-19 support: 13 (ACE2, CCR5, CD4, CD8A, CXCR4, HLA-A, HLA-B, HLA-C, JAK3, MICA, MICB, ORF6, ORF8)
+  Additional high-confidence entities: 290
+  Total high-confidence names: 671
+  High-confidence names retained in biotypes-kbs/: 669
+  Retained names after artifact removal: 669
+
+Expert objects not retained
+--------------------------------------------------------------------------------
+  KPNA1: no direct or 2-hop COVID-19 support in the current graph.
+  KPNB1: no direct or 2-hop COVID-19 support in the current graph.
+  MICC: no direct or 2-hop COVID-19 support in the current graph.
+  STAT92E: no direct or 2-hop COVID-19 support in the current graph.
+
+Consistency verification
+--------------------------------------------------------------------------------
+  Aggregate biotypes.pl facts: 669
+  Union of filtered per-type files: 669
+  Identical sets: True
+  Every retained line uses the original PubTator predicate/name spelling.
+
+Examples of retained objects by type
+--------------------------------------------------------------------------------
+  protein: ACE, ACE2, ACRBP, ACTN1, ADAM17, ADGRL3, AGT, AGTR1, AHR, AKR1B1, AKT1, ANXA1, AP2B1, APOB, APOE, ARSA, BA1, BACH2, BCL2, BRD2, BSG, BW4, C1QA, C3, C5AR1 ...
+  disease: ACQUIRED IMMUNODEFICIENCY SYNDROME, ADDISON DISEASE, ADENOCARCINOMA, ADENOCARCINOMA MUCINOUS, ADENOCARCINOMA OF LUNG, ALOPECIA AREATA, ALOPECIA NEUROLOGIC DEFECTS AND ENDOCRINOPATHY SYNDROME, ALOPECIA UNIVERSALIS, ALZHEIMER DISEASE, ANEMIA APLASTIC, ANEMIA SICKLE CELL, ANTHROPOPHOBIA, APHASIA BROCA, ARTHRITIS JUVENILE, ARTHRITIS PSORIATIC, ARTHRITIS RHEUMATOID, ASTHMA, ATAXIA TELANGIECTASIA, ATHEROSCLEROSIS, AUTISM SPECTRUM DISORDER, AUTOIMMUNE DISEASES, AUTOIMMUNE DISEASES OF THE NERVOUS SYSTEM, AXIAL SPONDYLOARTHRITIS, BEHCET SYNDROME, BILIARY TRACT NEOPLASMS ...
+  ligand: 4-OCTYL ITACONATE, 4-OXIME URIDINE, 6-METHYLADENINE, ABACAVIR, ACETYLCYSTEINE, ADAMANTANE, ADENOSINE, ADENOSINE TRIPHOSPHATE, ALCOHOLS, ARSENIC, ARSENIC TRIOXIDE, AZATHIOPRINE, AZITHROMYCIN, AZVUDINE, BARICITINIB, BERBERINE, BEVACIZUMAB, BLOOD GLUCOSE, CALCIUM, CAMP, CARBAMAZEPINE, CENICRIVIROC, CHLOROQUINE, CHOLESTEROL, COENZYME Q10 ...
+  variant: C.2518A>G, G.8790G>A, P.C271Y, P.G363S, P.M594I, P.S476F, P.V168L, P.W318C, RS1051792, RS11549407, RS12252, RS1264457, RS12979860, RS140473595, RS1799752, RS1870377, RS200180615, RS2070788, RS2074192, RS2106809, RS2228014, RS2285666, RS333, RS35044562, RS35803318 ...
+  species: M (the SARS-CoV-2 membrane-protein mention; PubTator type retained and flagged in report 10)
+  cellline: 
+
+Interpretation
+--------------------------------------------------------------------------------
+  The filter is network-based rather than keyword-based. It keeps every direct COVID-19 partner,
+  expert objects with COVID-19 connectivity, and entities supported by both a direct-COVID
+  neighborhood and the expert-object neighborhood. Objects with only a single weak path (for
+  example TAP1) remain in the exploratory sidecar but not in the high-confidence catalog.
+
+  The aggregate biotypes.pl was regenerated from the filtered per-type files (grouped by predicate),
+  and its set of facts was verified to be identical to the union of those files.

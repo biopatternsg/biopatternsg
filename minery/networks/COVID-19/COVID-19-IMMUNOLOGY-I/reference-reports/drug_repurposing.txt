@@ -1,0 +1,207 @@
+================================================================================
+REPORT 3: DRUG REPURPOSING CANDIDATES
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Drugs with negative_correlation to COVID-19 in kBase.pl (therapeutic candidates)
+ranked by evidence strength and clinical readiness.
+
+================================================================================
+TIER 1: APPROVED DRUGS WITH STRONG MECHANISTIC EVIDENCE
+================================================================================
+
+1. BARICITINIB (JAK1/JAK2 inhibitor)
+   kBase events: COVID-19 negative_correlation BARICITINIB [lines 280, 281]
+   Mechanism: Inhibits JAK1/JAK2 → blocks IFN-γ/IL-6 signaling → reduces cytokine storm
+   MoA: Negative correlation with JAK1, JAK2, STAT3, CD274, KLRK1, IFNG
+   Status: FDA EUA for COVID-19 (with remdesivir), approved for rheumatoid arthritis
+   Trial: ACTT-2 (NCT04401579), COV-BARRIER (NCT04421027)
+   PubMed: 34382325, 34614327
+
+2. DEXAMETHASONE (Corticosteroid)
+   kBase events: COVID-19 negative_correlation DEXAMETHASONE [lines 483, 484]
+   Mechanism: Broad immunosuppression via GR → reduces inflammatory gene transcription
+   Status: Standard of care for severe COVID-19 (RECOVERY trial)
+   Trial: RECOVERY (NCT04381936)
+   PubMed: 32678530
+
+3. REMDESIVIR (RdRp inhibitor)
+   kBase events: COVID-19 negative_correlation REMDESIVIR [lines 32, 33, 266, 267]
+   Mechanism: Nucleotide analog → chain termination → inhibits viral replication
+   MoA: Negative correlation with COVID-19, CORONAVIRUS INFECTIONS, VIRUS DISEASES
+   Status: FDA approved for COVID-19
+   Trial: ACTT-1 (NCT04280705), SIMPLE (NCT04292899)
+   PubMed: 32445440, 32822127
+
+4. TOFACITINIB (JAK1/JAK3 inhibitor)
+   kBase events: COVID-19 negative_correlation TOFACITINIB [lines 276, 277]
+   Mechanism: JAK1/JAK3 inhibition → blocks γc cytokine signaling
+   MoA: Negative correlation with JAK1, JAK3, STAT3, CD274, KLRK1, IFNG
+   Status: Approved for RA, UC; COVID-19 trials ongoing
+   Trial: STOP-COVID (NCT04469114)
+   PubMed: 34347971
+
+5. RUXOLITINIB (JAK1/JAK2 inhibitor)
+   kBase events: COVID-19 negative_correlation RUXOLITINIB [lines 278, 279]
+   Mechanism: JAK1/JAK2 inhibition → reduces IFN-γ/IL-6 signaling
+   MoA: Negative correlation with JAK1, JAK2, IFNG, GLB1
+   Status: Approved for MF, PV; COVID-19 trials
+   Trial: RUXCOVID (NCT04334089), NCT04377620
+   PubMed: 34637312
+
+6. EVOLOCUMAB (PCSK9 inhibitor, mAb)
+   kBase events: PCSK9 negative_correlation EVOLOCUMAB [lines 970, 971]
+                CD8A positive_correlation EVOLOCUMAB [lines 972, 973]
+                TNF positive_correlation EVOLOCUMAB [lines 964, 965]
+                GLIOMA negative_correlation EVOLOCUMAB [lines 974, 975]
+   Mechanism: PCSK9 inhibition → restores MHC-I → enhances CD8+ T cell immunity
+   MoA: COVID-19 positive_correlation PCSK9 (Hypothesis 4)
+   Status: Approved for hypercholesterolemia; window-of-opportunity trial in glioma
+   Trial: PesKE (NCT04937413)
+   PubMed: 41131134
+
+================================================================================
+TIER 2: CLINICAL TRIAL DRUGS WITH MECHANISTIC RATIONALE
+================================================================================
+
+7. CENICRIVIROC (CCR2/CCR5 dual antagonist)
+   kBase events: CCR5 negative_correlation CENICRIVIROC [lines 477, 478]
+                CCR2 negative_correlation CENICRIVIROC [lines 495, 496]
+                COVID-19 association CCR2 [line 487]
+                COVID-19 association CCR5 [line 467]
+   Mechanism: Blocks CCR2/CCR5 → reduces monocyte/macrophage recruitment → reduces fibrosis/inflammation
+   Status: Phase 2b for NASH (CENTAUR); COVID-19 trials
+   Trial: NCT04642652, NCT04542098
+
+8. MARAVIROC (CCR5 antagonist)
+   kBase events: CCR5 negative_correlation MARAVIROC (inferred in events_ia.pl)
+                STAT3 negative_correlation MARAVIROC [lines 1769, 1770]
+                JAK1 negative_correlation MARAVIROC (inferred)
+                JAK2 negative_correlation MARAVIROC (inferred)
+   Mechanism: CCR5 blockade → reduces T cell/monocyte migration to inflammation sites
+   Status: Approved for HIV; COVID-19 trials
+   Trial: NCT04454278
+
+9. LERONLIMAB (CCR5 mAb)
+   kBase events: CCR5 negative_correlation LERONLIMAB (inferred in events_ia.pl)
+   Mechanism: CCR5 blockade via mAb
+   Status: HIV trials; COVID-19 trials
+   Trial: NCT04343651, NCT04347239
+
+10. FAVIPIRAVIR (RdRp inhibitor)
+    kBase events: COVID-19 negative_correlation FAVIPIRAVIR [lines 53, 54]
+    Mechanism: Purine analog → inhibits viral RNA polymerase
+    Status: Approved in Japan/Russia; COVID-19 trials mixed results
+    Trial: NCT04336904, NCT04358549
+
+11. UMIFENOVIR (Arbidol, fusion inhibitor)
+    kBase events: COVID-19 negative_correlation UMIFENOVIR [lines 55, 56]
+    Mechanism: Blocks viral fusion/entry
+    Status: Approved in Russia/China; limited COVID-19 evidence
+
+12. MOLNUPIRAVIR (RdRp inhibitor, mutagenic)
+    kBase events: COVID-19 negative_correlation MOLNUPIRAVIR (inferred in events_ia.pl)
+    Mechanism: Nucleotide analog → viral error catastrophe
+    Status: FDA EUA for mild-moderate COVID-19
+    Trial: MOVe-OUT (NCT04575597)
+    PubMed: 34914868
+
+13. NIRMATRELVIR/RITONAVIR (PAXLOVID, Mpro inhibitor)
+    kBase events: COVID-19 negative_correlation NIRMATRELVIR AND RITONAVIR DRUG COMBINATION (inferred)
+    Mechanism: Mpro inhibition → blocks viral polyprotein processing
+    Status: FDA EUA for high-risk mild-moderate COVID-19
+    Trial: EPIC-HR (NCT04960202)
+    PubMed: 35171862
+
+================================================================================
+TIER 3: EXPERIMENTAL / MECHANISTICALLY PLAUSIBLE
+================================================================================
+
+14. GSK-2816126 (EZH2 inhibitor)
+    kBase events: EZH2 negative_correlation GSK-2816126 [lines 982, 983]
+    Mechanism: EZH2 inhibition → restores MHC-I/CD8A/GZMB → reverses lymphopenia (Hypothesis 2)
+    Status: Phase 1/2 for lymphoma (NCT02082977)
+    Trial: NCT02082977
+    PubMed: 41286307
+
+15. DECITABINE (DNMT inhibitor, hypomethylating agent)
+    kBase events: DECITABINE negative_correlation JAK2, JAK1 [inferred]
+                 DECITABINE positive_correlation ULBP1, ULBP3, SOCS1/3, KLRK1 [inferred]
+                 DECITABINE association STAT3 [inferred]
+    Mechanism: DNA demethylation → upregulates NKG2D ligands (ULBP1/3) and immune genes
+    Status: Approved for MDS/AML; immunotherapy combination trials
+    PubMed: 34637312 (decitabine + anti-PD1)
+
+16. SAIKOSAPONIN D (Natural triterpenoid)
+    kBase events: COVID-19 negative_correlation SAIKOSAPONIN D [lines 266, 267]
+                 SAIKOSAPONIN D association CAT, IL6, CHEK1, NOX5, JAK3 [lines 261-265]
+    Mechanism: Multi-target: JAK3 binding, CAT induction, NOX5 inhibition
+    Status: Preclinical; traditional medicine compound
+
+17. NEZULCITINIB (TYK2/JAK inhibitor, TD-0903)
+    kBase events: COVID-19 negative_correlation NEZULCITINIB [lines 274, 275]
+    Mechanism: Selective TYK2/JAK inhibition (inhaled formulation for lung delivery)
+    Status: Phase 2 for COVID-19 (NCT04716285)
+
+18. PF-06651600 (Ritlecitinib, JAK3/TEC inhibitor)
+    kBase events: JAK3 negative_correlation PF-06651600 [lines 308, 309]
+                 COVID-19 negative_correlation PF-06651600 (inferred)
+    Mechanism: JAK3/TEC inhibition → blocks γc cytokine signaling
+    Status: Phase 3 for alopecia areata; COVID-19 rationale
+
+19. TOFACITINIB + BARICITINIB combination rationale
+    kBase events: Both negative_correlation COVID-19
+    Mechanism: Complementary JAK inhibition (JAK1/3 + JAK1/2)
+    Status: Not recommended (overlapping toxicity)
+
+================================================================================
+TIER 4: NATURAL COMPOUNDS / PRECLINICAL
+================================================================================
+
+20. IVERMECTIN (Anti-parasitic, disputed antiviral)
+    kBase events: Multiple negative_correlation with parasitic diseases
+                 No direct COVID-19 edge in kBase (only negative_correlation with CHLOROQUINE via VIRUS DISEASES)
+    Status: Not recommended for COVID-19 (insufficient evidence)
+
+21. CHLOROQUINE / HYDROXYCHLOROQUINE
+    kBase events: COVID-19 negative_correlation CHLOROQUINE [lines 30, 31, 266]
+    Status: Initially promising, later trials showed no benefit/harm
+    Trial: RECOVERY, SOLIDARITY
+
+================================================================================
+MECHANISM-BASED DRUG-TARGET MATRIX
+================================================================================
+
+| Target         | Drug(s)                    | kBase Evidence                          | COVID-19 Relevance |
+|----------------|---------------------------|-----------------------------------------|-------------------|
+| JAK1/JAK2      | Baricitinib, Ruxolitinib  | neg_corr COVID-19, STAT3, IFNG          | Cytokine storm    |
+| JAK1/JAK3      | Tofacitinib               | neg_corr COVID-19, STAT3, CD274         | Cytokine storm    |
+| JAK3           | PF-06651600               | neg_corr JAK3, COVID-19                 | γc cytokines      |
+| TYK2           | Nezulcitinib              | neg_corr COVID-19, assoc COVID-19       | Type I IFN        |
+| CCR5           | Maraviroc, Leronlimab     | neg_corr CCR5, STAT3                    | Cell migration    |
+| CCR2/CCR5      | Cenicriviroc              | neg_corr CCR2, CCR5, assoc COVID-19     | Monocyte recruit  |
+| PCSK9          | Evolocumab, Alirocumab    | neg_corr PCSK9, pos_corr CD8A, TNF      | MHC-I restore     |
+| EZH2           | GSK-2816126               | neg_corr EZH2, CD8A, GZMB               | CD8 lymphopenia   |
+| DNMT           | Decitabine                | pos_corr ULBP1/3, KLRK1, SOCS1/3        | NKG2D ligands     |
+| RdRp           | Remdesivir, Molnupiravir  | neg_corr COVID-19                       | Viral replication |
+| Mpro           | Paxlovid                  | neg_corr COVID-19 (inferred)            | Viral processing  |
+| Fusion         | Umifenovir                | neg_corr COVID-19                       | Viral entry       |
+| Corticosteroid | Dexamethasone             | neg_corr COVID-19                       | Broad anti-inflam |
+
+================================================================================
+REPURPOSING PRIORITY SCORE (MECHANISTIC + CLINICAL)
+================================================================================
+
+Score = Mechanistic_evidence (0-1) × Clinical_readiness (0-1) × Safety (0-1)
+
+1. Baricitinib:       0.9 × 1.0 × 0.8 = 0.72  (APPROVED)
+2. Dexamethasone:     0.8 × 1.0 × 0.7 = 0.56  (STANDARD OF CARE)
+3. Remdesivir:        0.8 × 1.0 × 0.8 = 0.64  (APPROVED)
+4. Evolocumab:        0.85 × 0.5 × 0.9 = 0.38 (MECHANISTIC NOVELTY)
+5. Cenicriviroc:      0.75 × 0.6 × 0.8 = 0.36 (DUAL CCR2/5)
+6. GSK-2816126:       0.8 × 0.3 × 0.6 = 0.14  (PRECLINICAL)
+7. Decitabine:        0.7 × 0.4 × 0.5 = 0.14  (REPURPOSING)
+8. Molnupiravir:      0.7 × 0.9 × 0.7 = 0.44  (EUA)
+9. Paxlovid:          0.8 × 1.0 × 0.8 = 0.64  (EUA)
+
+================================================================================

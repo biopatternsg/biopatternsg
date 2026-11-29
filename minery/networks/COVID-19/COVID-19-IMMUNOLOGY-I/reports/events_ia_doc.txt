@@ -1,0 +1,329 @@
+================================================================================
+INFERRED EVENT DOCUMENTATION
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+All events below are new with respect to kBase.pl. Each entry gives the PubTator names,
+the inference path, the supporting kBase.pl lines and PubMed IDs, and a confidence score.
+Confidence is a comparative score for this sidecar (0-1), not a probability.
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'MICB')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['MICB', 'MIC-B', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MICA/B', 'MHC CLASS I CHAIN-RELATED GENE B', 'MHC CLASS I CHAIN RELATED-PROTEIN B', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS I CHAIN-RELATED GENE B', 'MIC-B.', 'MIC B', 'ALUYMICB', 'PERB11.2', 'MIC']
+
+Inference: COVID-19 -> MICA (L768) -> MICB (L4692, L8225); MICB is further linked to KLRK1 (L616, L655) and CD8A (L9714). MICB is an expert object and an NKG2D ligand, but has no direct COVID-19 event in kBase.pl.
+Supporting kBase lines: L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549); L8225 (MICA-bind-MICB; PMID: 31877315,39571451,9694358); L9714 (MICB-association-CD8A; PMID: 22184268,24556715,24962621,26569110); L616 (KLRK1-bind-MICB; PMID: 18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618); L655 (KLRK1-association-MICB; PMID: 17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862)
+PubMed IDs: ['17109473', '18754036', '18809410', '19124832', '20419139', '21554252', '22184268', '23235109', '24556715', '24962621', '25078269', '26041808', '26569110', '27028549', '28684217', '28944101', '30867508', '31877315', '32286503', '32518090', '33101298', '33599111', '33687107', '34394116', '35395970', '35481955', '35614223', '35805975', '38091053', '38378397', '38598902', '38731936', '38742655', '38979175', '39470005', '39571451', '39676862', '40608426', '41079618', '41153412', '9694358']
+Confidence: 0.88
+Inference type: Transitive completion + expert-object completion
+
+Source evidence (L768): Genetic Variability in NKG2 Receptors and Their Ligands: Associations with SARS-CoV-2 Infection and COVID-19 Severity. BACKGROUND: The emergence of the COVID-19 pandemic has accelerated research into diverse immune response mechanisms. One key area of interest is the regulation of cytotoxic activity by Natural Killer (NK) cells. These cells rely on a dynamic interplay between activating and inhibitory surface receptors that recognize specific ligands on target cells. Among these, receptors from...
+Source evidence (L4692): MICB polymorphisms and haplotypes with MICA and HLA alleles in Koreans. PUBMED_ID: 21554252
+
+******************* Inferred Event *******************
+
+event('MICB',association,'COVID-19')
+
+subject names: : ['MICB', 'MIC-B', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MICA/B', 'MHC CLASS I CHAIN-RELATED GENE B', 'MHC CLASS I CHAIN RELATED-PROTEIN B', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS I CHAIN-RELATED GENE B', 'MIC-B.', 'MIC B', 'ALUYMICB', 'PERB11.2', 'MIC']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> MICA (L768) -> MICB (L4692, L8225); MICB is further linked to KLRK1 (L616, L655) and CD8A (L9714). MICB is an expert object and an NKG2D ligand, but has no direct COVID-19 event in kBase.pl.
+Supporting kBase lines: L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549); L8225 (MICA-bind-MICB; PMID: 31877315,39571451,9694358); L9714 (MICB-association-CD8A; PMID: 22184268,24556715,24962621,26569110); L616 (KLRK1-bind-MICB; PMID: 18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618); L655 (KLRK1-association-MICB; PMID: 17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862)
+PubMed IDs: ['17109473', '18754036', '18809410', '19124832', '20419139', '21554252', '22184268', '23235109', '24556715', '24962621', '25078269', '26041808', '26569110', '27028549', '28684217', '28944101', '30867508', '31877315', '32286503', '32518090', '33101298', '33599111', '33687107', '34394116', '35395970', '35481955', '35614223', '35805975', '38091053', '38378397', '38598902', '38731936', '38742655', '38979175', '39470005', '39571451', '39676862', '40608426', '41079618', '41153412', '9694358']
+Confidence: 0.88
+Inference type: Transitive completion + expert-object completion
+
+Source evidence (L768): Genetic Variability in NKG2 Receptors and Their Ligands: Associations with SARS-CoV-2 Infection and COVID-19 Severity. BACKGROUND: The emergence of the COVID-19 pandemic has accelerated research into diverse immune response mechanisms. One key area of interest is the regulation of cytotoxic activity by Natural Killer (NK) cells. These cells rely on a dynamic interplay between activating and inhibitory surface receptors that recognize specific ligands on target cells. Among these, receptors from...
+Source evidence (L4692): MICB polymorphisms and haplotypes with MICA and HLA alleles in Koreans. PUBMED_ID: 21554252
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'B2M')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['B2M', 'BETA-2-MICROGLOBULIN', 'BETA2M', 'BETA2-MICROGLOBULIN', 'B2M.', 'BETA-2 MICROGLOBULIN']
+
+Inference: COVID-19 -> CD8A (L162) -> B2M (L13455); COVID-19 -> IFNG (L718, L5808) -> B2M (L920, L921, L11336). B2M is the MHC-I light chain and a CD8A-linked antigen-presentation node.
+Supporting kBase lines: L162 (COVID-19-association-CD8A; PMID: 33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555); L13455 (CD8A-positive_correlation-B2M; PMID: 40490112); L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L920 (B2M-positive_correlation-IFNG; PMID: 40935567); L921 (IFNG-positive_correlation-B2M; PMID: 40935567); L11336 (IFNG-association-B2M; PMID: 42046553)
+PubMed IDs: ['33186704', '34493195', '34543980', '35694714', '36214307', '36408799', '36506032', '37946732', '38214610', '38357647', '39178263', '39684303', '39864283', '39915487', '40490112', '40796616', '40803144', '40892914', '40935567', '41011847', '41200182', '41781826', '41786686', '41847859', '41893738', '41993206', '42002663', '42023234', '42046553', '42085555', '42108004']
+Confidence: 0.78
+Inference type: Transitive completion
+
+Source evidence (L162): HLA-B*15:01-positive severe COVID-19 patients lack CD8+ T cell pools with highly expanded public clonotypes. PUBMED_ID: 40892914
+Source evidence (L13455): Beta-2 microglobulin in lymphoma. Lymphomas are heterogeneous hematologic malignancies characterised by the abnormal proliferation of lymphocytes. beta2-Microglobulin (beta2M) functions both as a structural subunit of primary histocompatibility complex class I (MHC I) and as a circulating biomarker with established diagnostic and prognostic significance. Serum beta2M > 2.5 mg/L is elevated in 60 % of mantle cell lymphoma and in > 50 % of advanced-stage diffuse large B-cell lymphoma, correlating...
+
+******************* Inferred Event *******************
+
+event('B2M',association,'COVID-19')
+
+subject names: : ['B2M', 'BETA-2-MICROGLOBULIN', 'BETA2M', 'BETA2-MICROGLOBULIN', 'B2M.', 'BETA-2 MICROGLOBULIN']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> CD8A (L162) -> B2M (L13455); COVID-19 -> IFNG (L718, L5808) -> B2M (L920, L921, L11336). B2M is the MHC-I light chain and a CD8A-linked antigen-presentation node.
+Supporting kBase lines: L162 (COVID-19-association-CD8A; PMID: 33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555); L13455 (CD8A-positive_correlation-B2M; PMID: 40490112); L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L920 (B2M-positive_correlation-IFNG; PMID: 40935567); L921 (IFNG-positive_correlation-B2M; PMID: 40935567); L11336 (IFNG-association-B2M; PMID: 42046553)
+PubMed IDs: ['33186704', '34493195', '34543980', '35694714', '36214307', '36408799', '36506032', '37946732', '38214610', '38357647', '39178263', '39684303', '39864283', '39915487', '40490112', '40796616', '40803144', '40892914', '40935567', '41011847', '41200182', '41781826', '41786686', '41847859', '41893738', '41993206', '42002663', '42023234', '42046553', '42085555', '42108004']
+Confidence: 0.78
+Inference type: Transitive completion
+
+Source evidence (L162): HLA-B*15:01-positive severe COVID-19 patients lack CD8+ T cell pools with highly expanded public clonotypes. PUBMED_ID: 40892914
+Source evidence (L13455): Beta-2 microglobulin in lymphoma. Lymphomas are heterogeneous hematologic malignancies characterised by the abnormal proliferation of lymphocytes. beta2-Microglobulin (beta2M) functions both as a structural subunit of primary histocompatibility complex class I (MHC I) and as a circulating biomarker with established diagnostic and prognostic significance. Serum beta2M > 2.5 mg/L is elevated in 60 % of mantle cell lymphoma and in > 50 % of advanced-stage diffuse large B-cell lymphoma, correlating...
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'TAPBP')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['TAPBP', 'TAPASIN', 'TPN', 'TAP BINDING PROTEIN']
+
+Inference: COVID-19 -> HLA-A (L57) -> TAPBP (L11985); COVID-19 -> MICA (L768) -> MICB (L4692) -> TAPBP (L11989). TAPBP (tapasin) is an MHC-I peptide-loading node.
+Supporting kBase lines: L57 (COVID-19-association-HLA-A; PMID: 32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309); L11985 (TAPBP-positive_correlation-HLA-A; PMID: 38992170); L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549); L11989 (TAPBP-positive_correlation-MICB; PMID: 38992170)
+PubMed IDs: ['21554252', '27028549', '32424945', '32933522', '33830530', '33968060', '33972137', '34205992', '34289534', '34322810', '34530915', '35481955', '35681490', '35714803', '35793369', '35805975', '35818892', '36338940', '36366349', '36411478', '36797091', '36818472', '37048725', '37638731', '37708194', '37777360', '37850268', '38433722', '38590857', '38992170', '39364548', '39530176', '39684907', '39768617', '40065352', '40078747', '40188974', '40299133', '40366340', '41153412', '41314220', '41510294', '41544105', '41633309']
+Confidence: 0.74
+Inference type: Transitive completion + expert-neighbor completion
+
+Source evidence (L57): made using a novel mobile phone application-based COVID-19 Citizen Science Study that an HLA genetic variant, HLA-B*15:01, is associated with asymptomatic SARS-CoV-2 infection. PUBMED_ID: 37638731
+Source evidence (L11985): Knockdown of TAPBP inhibited the JAK/STAT/MICB signaling pathway in CC cells and upregulated certain immune genes including ISG15, IRF3, PTPN6, and HLA-A. PUBMED_ID: 38992170
+
+******************* Inferred Event *******************
+
+event('TAPBP',association,'COVID-19')
+
+subject names: : ['TAPBP', 'TAPASIN', 'TPN', 'TAP BINDING PROTEIN']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> HLA-A (L57) -> TAPBP (L11985); COVID-19 -> MICA (L768) -> MICB (L4692) -> TAPBP (L11989). TAPBP (tapasin) is an MHC-I peptide-loading node.
+Supporting kBase lines: L57 (COVID-19-association-HLA-A; PMID: 32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309); L11985 (TAPBP-positive_correlation-HLA-A; PMID: 38992170); L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549); L11989 (TAPBP-positive_correlation-MICB; PMID: 38992170)
+PubMed IDs: ['21554252', '27028549', '32424945', '32933522', '33830530', '33968060', '33972137', '34205992', '34289534', '34322810', '34530915', '35481955', '35681490', '35714803', '35793369', '35805975', '35818892', '36338940', '36366349', '36411478', '36797091', '36818472', '37048725', '37638731', '37708194', '37777360', '37850268', '38433722', '38590857', '38992170', '39364548', '39530176', '39684907', '39768617', '40065352', '40078747', '40188974', '40299133', '40366340', '41153412', '41314220', '41510294', '41544105', '41633309']
+Confidence: 0.74
+Inference type: Transitive completion + expert-neighbor completion
+
+Source evidence (L57): made using a novel mobile phone application-based COVID-19 Citizen Science Study that an HLA genetic variant, HLA-B*15:01, is associated with asymptomatic SARS-CoV-2 infection. PUBMED_ID: 37638731
+Source evidence (L11985): Knockdown of TAPBP inhibited the JAK/STAT/MICB signaling pathway in CC cells and upregulated certain immune genes including ISG15, IRF3, PTPN6, and HLA-A. PUBMED_ID: 38992170
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'NLRC5')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['NLRC5', 'NUCLEOTIDE-BINDING OLIGOMERIZATION DOMAIN RECEPTOR CASPASE RECRUITMENT DOMAIN 5']
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> NLRC5 (L12844). NLRC5 is an MHC-I transactivator and an IFNG-responsive node; this is a lower-confidence 1-intermediate inference.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L12844 (IFNG-association-NLRC5; PMID: 40243413)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40243413', '40803144', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.70
+Inference type: Transitive completion
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('NLRC5',association,'COVID-19')
+
+subject names: : ['NLRC5', 'NUCLEOTIDE-BINDING OLIGOMERIZATION DOMAIN RECEPTOR CASPASE RECRUITMENT DOMAIN 5']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> NLRC5 (L12844). NLRC5 is an MHC-I transactivator and an IFNG-responsive node; this is a lower-confidence 1-intermediate inference.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L12844 (IFNG-association-NLRC5; PMID: 40243413)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40243413', '40803144', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.70
+Inference type: Transitive completion
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'CXCL9')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['CXCL9', 'CXC CHEMOKINE LIGAND (CXCL) 9', 'CXCL9/10']
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> CXCL9 (L948). CXCL9 is an IFNG-inducible CXCR3 ligand and a T-cell recruitment node.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L948 (IFNG-association-CXCL9; PMID: 41066547,41711559)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40803144', '41066547', '41711559', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.82
+Inference type: Transitive completion
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('CXCL9',association,'COVID-19')
+
+subject names: : ['CXCL9', 'CXC CHEMOKINE LIGAND (CXCL) 9', 'CXCL9/10']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> CXCL9 (L948). CXCL9 is an IFNG-inducible CXCR3 ligand and a T-cell recruitment node.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L948 (IFNG-association-CXCL9; PMID: 41066547,41711559)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40803144', '41066547', '41711559', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.82
+Inference type: Transitive completion
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'STAT5A')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['STAT5A', 'STAT5', 'STAT-5', 'SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION-5', 'SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION (STAT) 5A', 'STAT 5', 'STAT 5A/B.', 'STAT 5A/B']
+
+Inference: COVID-19 -> JAK3 (L332) -> STAT5A (L3868, L11291). STAT5A is a JAK3-linked STAT family member and an expert-neighbor node.
+Supporting kBase lines: L332 (COVID-19-association-JAK3; PMID: 40410684); L3868 (JAK3-association-STAT5A; PMID: 32215810,35052377,41577662); L11291 (STAT5A-positive_correlation-JAK3; PMID: 42105147)
+PubMed IDs: ['32215810', '35052377', '40410684', '41577662', '42105147']
+Confidence: 0.80
+Inference type: Transitive completion
+
+Source evidence (L332): This review highlights the role of JAK3 in immune and epithelial cells, examines the adverse effects of oral JAK3 inhibitors in COVID-19 and other treatments, and discusses alternative therapeutic strategies for improving patient outcomes. PUBMED_ID: 40410684
+Source evidence (L3868): A case of aberrant CD8 T cell-restricted IL-7 signaling with a Janus kinase 3 defect-associated atypical severe combined immunodeficiency. Severe combined immunodeficiency (SCID) disorders compromise lymphocyte numbers and/or function. One subset of SCID typically affects T cell and Natural Killer (NK) cell development in tandem (T-B+NK-) due to mutations arising in the genes encoding the common gamma chain or Janus Kinase 3 (JAK3). In rare circumstances, mutations in the JAK3 gene have been...
+
+******************* Inferred Event *******************
+
+event('STAT5A',association,'COVID-19')
+
+subject names: : ['STAT5A', 'STAT5', 'STAT-5', 'SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION-5', 'SIGNAL TRANSDUCER AND ACTIVATOR OF TRANSCRIPTION (STAT) 5A', 'STAT 5', 'STAT 5A/B.', 'STAT 5A/B']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> JAK3 (L332) -> STAT5A (L3868, L11291). STAT5A is a JAK3-linked STAT family member and an expert-neighbor node.
+Supporting kBase lines: L332 (COVID-19-association-JAK3; PMID: 40410684); L3868 (JAK3-association-STAT5A; PMID: 32215810,35052377,41577662); L11291 (STAT5A-positive_correlation-JAK3; PMID: 42105147)
+PubMed IDs: ['32215810', '35052377', '40410684', '41577662', '42105147']
+Confidence: 0.80
+Inference type: Transitive completion
+
+Source evidence (L332): This review highlights the role of JAK3 in immune and epithelial cells, examines the adverse effects of oral JAK3 inhibitors in COVID-19 and other treatments, and discusses alternative therapeutic strategies for improving patient outcomes. PUBMED_ID: 40410684
+Source evidence (L3868): A case of aberrant CD8 T cell-restricted IL-7 signaling with a Janus kinase 3 defect-associated atypical severe combined immunodeficiency. Severe combined immunodeficiency (SCID) disorders compromise lymphocyte numbers and/or function. One subset of SCID typically affects T cell and Natural Killer (NK) cell development in tandem (T-B+NK-) due to mutations arising in the genes encoding the common gamma chain or Janus Kinase 3 (JAK3). In rare circumstances, mutations in the JAK3 gene have been...
+
+******************* Inferred Event *******************
+
+event('MICA',positive_correlation,'PDCD1')
+
+subject names: : ['MICA', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS 1-RELATED (MIC)-A', 'MIC-A', 'MHC CLASS I CHAIN-RELATED A', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS-I-RELATED CHAIN A', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE A', 'MAJOR HISTOCOMPATIBILITY CHAIN-RELATED A', 'MHC CLASS I CHAIN-RELATED GENE A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I-RELATED CHAIN A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I CHAIN-RELATED A', 'MHC CLASS I-RELATED CHAIN A', 'MICAS', 'MHC CLASS I CHAIN-RELATED PROTEIN A', 'MHC CLASS I CHAIN-RELATED MOLECULE A', ...]
+object names: : ['PDCD1', 'PD-1', 'PROGRAMMED CELL DEATH PROTEIN 1', 'PROGRAMMED CELL DEATH PROTEIN-1', 'PD1', 'PROGRAMMED DEATH-1', 'PROGRAMMED DEATH-1 RECEPTOR', 'PROGRAMMED CELL DEATH 1']
+
+Inference: The PubTator synonym record synonyms('1300017J02RIK', ['1300017J02RIK','MICA']) maps 1300017J02RIK to MICA. L1193 records 1300017J02RIK-positive_correlation-PDCD1; the normalized MICA-PDCD1 event is therefore a synonym consolidation. L9798 records MICA-bind-1300017J02RIK, supporting the same-entity reading.
+Supporting kBase lines: L1193 (1300017J02RIK-positive_correlation-PDCD1; PMID: 36227341); L9798 (MICA-bind-1300017J02RIK; PMID: 32518090)
+PubMed IDs: ['32518090', '36227341']
+Confidence: 0.80
+Inference type: Synonym consolidation (MICA / 1300017J02RIK)
+
+Source evidence (L1193): alphaVEGFR2-MICA fusion antibodies enhance immunotherapy effect and synergize with PD-1 blockade. PUBMED_ID: 36227341
+Source evidence (L9798): Restoration of antitumor immunity through anti-MICA antibodies elicited with a chimeric protein. PUBMED_ID: 32518090
+
+******************* Inferred Event *******************
+
+event('PDCD1',positive_correlation,'MICA')
+
+subject names: : ['PDCD1', 'PD-1', 'PROGRAMMED CELL DEATH PROTEIN 1', 'PROGRAMMED CELL DEATH PROTEIN-1', 'PD1', 'PROGRAMMED DEATH-1', 'PROGRAMMED DEATH-1 RECEPTOR', 'PROGRAMMED CELL DEATH 1']
+object names: : ['MICA', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS 1-RELATED (MIC)-A', 'MIC-A', 'MHC CLASS I CHAIN-RELATED A', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS-I-RELATED CHAIN A', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE A', 'MAJOR HISTOCOMPATIBILITY CHAIN-RELATED A', 'MHC CLASS I CHAIN-RELATED GENE A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I-RELATED CHAIN A', 'MAJOR HISTOCOMPATIBILITY COMPLEX CLASS I CHAIN-RELATED A', 'MHC CLASS I-RELATED CHAIN A', 'MICAS', 'MHC CLASS I CHAIN-RELATED PROTEIN A', 'MHC CLASS I CHAIN-RELATED MOLECULE A', ...]
+
+Inference: The PubTator synonym record synonyms('1300017J02RIK', ['1300017J02RIK','MICA']) maps 1300017J02RIK to MICA. L1193 records 1300017J02RIK-positive_correlation-PDCD1; the normalized MICA-PDCD1 event is therefore a synonym consolidation. L9798 records MICA-bind-1300017J02RIK, supporting the same-entity reading.
+Supporting kBase lines: L1193 (1300017J02RIK-positive_correlation-PDCD1; PMID: 36227341); L9798 (MICA-bind-1300017J02RIK; PMID: 32518090)
+PubMed IDs: ['32518090', '36227341']
+Confidence: 0.80
+Inference type: Synonym consolidation (MICA / 1300017J02RIK)
+
+Source evidence (L1193): alphaVEGFR2-MICA fusion antibodies enhance immunotherapy effect and synergize with PD-1 blockade. PUBMED_ID: 36227341
+Source evidence (L9798): Restoration of antitumor immunity through anti-MICA antibodies elicited with a chimeric protein. PUBMED_ID: 32518090
+
+******************* Inferred Event *******************
+
+event('MICB',positive_correlation,'CARCINOMA NON-SMALL-CELL LUNG')
+
+subject names: : ['MICB', 'MIC-B', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MICA/B', 'MHC CLASS I CHAIN-RELATED GENE B', 'MHC CLASS I CHAIN RELATED-PROTEIN B', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS I CHAIN-RELATED GENE B', 'MIC-B.', 'MIC B', 'ALUYMICB', 'PERB11.2', 'MIC']
+object names: : ['CARCINOMA NON-SMALL-CELL LUNG', 'NSCLC', 'NON-SMALL CELL LUNG CANCER', 'NSCLC METASTASIS', 'NON-SMALL CELL LUNG CANCERS', 'NON-T-CELL TUMORS', 'STAGE IV NON-SMALL CELL LUNG CANCER', 'NSCLC TUMOR', 'NON-SMALL-CELL LUNG CANCER']
+
+Inference: The PubTator synonym record synonyms('MILL2', ['MILL2','MICB']) maps MILL2 to MICB. L1807 records MILL2-positive_correlation-CARCINOMA NON-SMALL-CELL LUNG; L2305 records MILL2-bind-KLRK1, matching the MICB-KLRK1 axis. The normalized MICB event is therefore a synonym consolidation.
+Supporting kBase lines: L1807 (MILL2-positive_correlation-CARCINOMA NON-SMALL-CELL LUNG; PMID: 39211152); L2305 (MILL2-bind-KLRK1; PMID: 41366520)
+PubMed IDs: ['39211152', '41366520']
+Confidence: 0.75
+Inference type: Synonym consolidation (MICB / MILL2)
+
+Source evidence (L1807): Importantly MICA and MICB are widely expressed in elevated levels across NSCLC subtypes including KL lung cancers. PUBMED_ID: 39211152
+Source evidence (L2305): EHMT2 loss increased AZGP1 and decreased TGF-beta1 levels, resulting in the autocrine elevation of NKG2D ligands MICB and ULBP3, chemokines in cancer cells, and the paracrine stimulation of NK cell function. PUBMED_ID: 41366520
+
+******************* Inferred Event *******************
+
+event('CARCINOMA NON-SMALL-CELL LUNG',positive_correlation,'MICB')
+
+subject names: : ['CARCINOMA NON-SMALL-CELL LUNG', 'NSCLC', 'NON-SMALL CELL LUNG CANCER', 'NSCLC METASTASIS', 'NON-SMALL CELL LUNG CANCERS', 'NON-T-CELL TUMORS', 'STAGE IV NON-SMALL CELL LUNG CANCER', 'NSCLC TUMOR', 'NON-SMALL-CELL LUNG CANCER']
+object names: : ['MICB', 'MIC-B', 'MHC CLASS I POLYPEPTIDE-RELATED SEQUENCE B', 'MICA/B', 'MHC CLASS I CHAIN-RELATED GENE B', 'MHC CLASS I CHAIN RELATED-PROTEIN B', 'MAJOR HISTOCOMPATIBILITY COMPLEX (MHC) CLASS I CHAIN-RELATED GENE B', 'MIC-B.', 'MIC B', 'ALUYMICB', 'PERB11.2', 'MIC']
+
+Inference: The PubTator synonym record synonyms('MILL2', ['MILL2','MICB']) maps MILL2 to MICB. L1807 records MILL2-positive_correlation-CARCINOMA NON-SMALL-CELL LUNG; L2305 records MILL2-bind-KLRK1, matching the MICB-KLRK1 axis. The normalized MICB event is therefore a synonym consolidation.
+Supporting kBase lines: L1807 (MILL2-positive_correlation-CARCINOMA NON-SMALL-CELL LUNG; PMID: 39211152); L2305 (MILL2-bind-KLRK1; PMID: 41366520)
+PubMed IDs: ['39211152', '41366520']
+Confidence: 0.75
+Inference type: Synonym consolidation (MICB / MILL2)
+
+Source evidence (L1807): Importantly MICA and MICB are widely expressed in elevated levels across NSCLC subtypes including KL lung cancers. PUBMED_ID: 39211152
+Source evidence (L2305): EHMT2 loss increased AZGP1 and decreased TGF-beta1 levels, resulting in the autocrine elevation of NKG2D ligands MICB and ULBP3, chemokines in cancer cells, and the paracrine stimulation of NK cell function. PUBMED_ID: 41366520
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'TAP1')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['TAP1', 'TAP-1', 'TRANSPORTER ASSOCIATED WITH ANTIGEN PROCESSING']
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> TAP1 (L918, L919). This is an exploratory single-intermediate link; TAP1 was not retained by the high-confidence biotype filter because it has only one shared direct-COVID neighbor.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L918 (TAP1-positive_correlation-IFNG; PMID: 40935567); L919 (IFNG-positive_correlation-TAP1; PMID: 40935567)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40803144', '40935567', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.62
+Inference type: Transitive completion (exploratory, single intermediate)
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('TAP1',association,'COVID-19')
+
+subject names: : ['TAP1', 'TAP-1', 'TRANSPORTER ASSOCIATED WITH ANTIGEN PROCESSING']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> IFNG (L718, L5808) -> TAP1 (L918, L919). This is an exploratory single-intermediate link; TAP1 was not retained by the high-confidence biotype filter because it has only one shared direct-COVID neighbor.
+Supporting kBase lines: L718 (COVID-19-association-IFNG; PMID: 34493195,34543980,36214307,36506032,40803144,41847859,42023234); L5808 (IFNG-positive_correlation-COVID-19; PMID: 41993206,42108004); L918 (TAP1-positive_correlation-IFNG; PMID: 40935567); L919 (IFNG-positive_correlation-TAP1; PMID: 40935567)
+PubMed IDs: ['34493195', '34543980', '36214307', '36506032', '40803144', '40935567', '41847859', '41993206', '42023234', '42108004']
+Confidence: 0.62
+Inference type: Transitive completion (exploratory, single intermediate)
+
+Source evidence (L718): Type 2 diabetes compromises SARS-CoV-2-specific immunological memory following ChAdOx1 nCoV-19 vaccination. INTRODUCTION: Despite the success of vaccination, isolated cases of COVID-19 infection are being reported in the vulnerable subjects worldwide. Given that individuals with type-2 diabetes (T2D) often exhibit immune dysregulation, this study aimed to characterize SARS-CoV-2-specific immunity following ChAdOx1 nCoV-19 vaccination in subjects with T2D. METHODS: We recruited 55 T2D and 60...
+Source evidence (L5808): SARS-CoV-2 spike-directed T cells and anti-receptor-binding-domain antibodies in hematological patients receiving three mRNA COVID-19 vaccine doses. INTRODUCTION: Studies assessing SARS-CoV-2 antibodies and functional T-cell responses in hematological patients following receipt of a three-dose mRNA vaccine schedule have yielded conflicting results. METHODS: We conducted a retrospective observational study in which we measured SARS-CoV-2-S-directed cytokine-producing CD8+ and CD4+ T cells by...
+
+******************* Inferred Event *******************
+
+event('COVID-19',association,'KLRD1')
+
+subject names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+object names: : ['KLRD1', 'CD94', 'NATURAL KILLER (NK) CELL RECEPTOR']
+
+Inference: COVID-19 -> CD8A (L162) -> KLRD1 (L546); KLRD1 also binds MICB (L4735), and MICB is linked to COVID-19 via MICA (L768, L4692). KLRD1 (CD94) is an NK receptor node.
+Supporting kBase lines: L162 (COVID-19-association-CD8A; PMID: 33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555); L546 (KLRD1-association-CD8A; PMID: 37063893); L4735 (KLRD1-bind-MICB; PMID: 30498034); L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549)
+PubMed IDs: ['21554252', '27028549', '30498034', '33186704', '35481955', '35694714', '35805975', '36408799', '37063893', '37946732', '38214610', '38357647', '39178263', '39684303', '39864283', '39915487', '40796616', '40892914', '41011847', '41153412', '41200182', '41781826', '41786686', '41893738', '42002663', '42085555']
+Confidence: 0.66
+Inference type: Transitive completion (exploratory, two linked paths)
+
+Source evidence (L162): HLA-B*15:01-positive severe COVID-19 patients lack CD8+ T cell pools with highly expanded public clonotypes. PUBMED_ID: 40892914
+Source evidence (L546): The T cell immunophenotype of T-LGLHIGH patients was characterised by increased expression of surface molecules including CD57 and KLRG1, and to a lesser extent of CD94 and CD56 predominantly in CD8+ T cells, although we also observed modest changes in CD4+ T cells and gammadelta T cells. PUBMED_ID: 37063893
+
+******************* Inferred Event *******************
+
+event('KLRD1',association,'COVID-19')
+
+subject names: : ['KLRD1', 'CD94', 'NATURAL KILLER (NK) CELL RECEPTOR']
+object names: : ['COVID-19', 'SARS-ASSOCIATED CORONAVIRUS', 'SARS-COV-INFECTED', 'SARS-COV.', 'COV', 'NOVEL CORONAVIRUS', '2019-NCOV', 'SEVERE ACUTE RESPIRATORY SYNDROME-CORONAVIRUS 2', 'SEVERE ACUTE RESPIRATORY SYNDROME-COV', 'SARS HCOV', 'WUHAN COVID-19', 'CORONAVIRUS DISEASE 2019', 'CORONAVIRUS DISEASE-2019', '2019 NOVEL CORONAVIRUS', ...]
+
+Inference: COVID-19 -> CD8A (L162) -> KLRD1 (L546); KLRD1 also binds MICB (L4735), and MICB is linked to COVID-19 via MICA (L768, L4692). KLRD1 (CD94) is an NK receptor node.
+Supporting kBase lines: L162 (COVID-19-association-CD8A; PMID: 33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555); L546 (KLRD1-association-CD8A; PMID: 37063893); L4735 (KLRD1-bind-MICB; PMID: 30498034); L768 (COVID-19-association-MICA; PMID: 35481955,35805975,41153412); L4692 (MICA-association-MICB; PMID: 21554252,27028549)
+PubMed IDs: ['21554252', '27028549', '30498034', '33186704', '35481955', '35694714', '35805975', '36408799', '37063893', '37946732', '38214610', '38357647', '39178263', '39684303', '39864283', '39915487', '40796616', '40892914', '41011847', '41153412', '41200182', '41781826', '41786686', '41893738', '42002663', '42085555']
+Confidence: 0.66
+Inference type: Transitive completion (exploratory, two linked paths)
+
+Source evidence (L162): HLA-B*15:01-positive severe COVID-19 patients lack CD8+ T cell pools with highly expanded public clonotypes. PUBMED_ID: 40892914
+Source evidence (L546): The T cell immunophenotype of T-LGLHIGH patients was characterised by increased expression of surface molecules including CD57 and KLRG1, and to a lesser extent of CD94 and CD56 predominantly in CD8+ T cells, although we also observed modest changes in CD4+ T cells and gammadelta T cells. PUBMED_ID: 37063893
+

@@ -1,0 +1,41 @@
+================================================================================
+REPORT 9: FILE CHANGES SUMMARY
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Created folder and reports
+--------------------------------------------------------------------------------
+  reports/01_logic_extraction.txt  (6669 bytes)
+  reports/02_cross_referencing.txt  (23394 bytes)
+  reports/03_pubmed_contextualization.txt  (17385 bytes)
+  reports/04_correlated_objects.txt  (51707 bytes)
+  reports/05_hypotheses.txt  (37438 bytes)
+  reports/06_synonymous_interactions.txt  (13331 bytes)
+  reports/07_biotypes_filtering.txt  (5145 bytes)
+  reports/08_sources_and_methodology.txt  (4486 bytes)
+  reports/09_file_changes.txt  (1979 bytes)
+  reports/10_data_quality.txt  (2989 bytes)
+  reports/events_ia.pl  (1716 bytes)
+  reports/events_ia_doc.txt  (43757 bytes)
+
+Modified files (allowed area: biotypes-kbs/)
+--------------------------------------------------------------------------------
+  biotypes-kbs/genes.pl: 2758 -> 345 facts
+  biotypes-kbs/diseases.pl: 1354 -> 179 facts
+  biotypes-kbs/ligands.pl: 1351 -> 109 facts
+  biotypes-kbs/variants.pl: 397 -> 35 facts
+  biotypes-kbs/species.pl: 166 -> 1 facts
+  biotypes-kbs/cell_lines.pl: 7 -> 0 facts
+  biotypes-kbs/biotypes.pl: 6033 -> 669 facts
+
+Unchanged protected files
+--------------------------------------------------------------------------------
+  kBase.pl: SHA-256 52098642a31823c687ae5c88f2f88190f1e64500534905446050a9319a34c4ef
+  kBase.pl events: 13522
+  kBaseDoc.txt blocks: 13522 (event count preserved)
+  aligned_reports/*, expert_objects.txt, synonyms.pl, abstracts/*, reference-reports/*: not modified.
+
+Important note
+--------------------------------------------------------------------------------
+  reference-reports/ was used only to understand report form/purpose. No factual content from it
+  was imported into the analysis or reports.

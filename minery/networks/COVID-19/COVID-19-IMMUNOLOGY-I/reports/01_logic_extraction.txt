@@ -1,0 +1,96 @@
+================================================================================
+REPORT 1: LOGIC EXTRACTION
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Scope and authoritative inputs
+--------------------------------------------------------------------------------
+This report summarizes the logic, entities, attributes and rules in the local Prolog files.
+The expert list is aligned_reports/expert_objects.txt (18 objects), NOT the larger raw file at
+the study root. reference-reports/ is used only for report form, never for factual knowledge.
+
+Input inventory
+--------------------------------------------------------------------------------
+kBase.pl events (event/3 facts): 13522
+kBaseDoc.txt documented blocks: 13522
+Unique entities in kBase.pl: 3050
+PubMed identifiers attached to events: 1878
+synonyms.pl records: 3050
+Biotypes assignments (original aggregate biotypes.pl): 6033 (filtered to 669; see report 7)
+PubTator abstract objects parsed: 55849
+PubTator abstract relations parsed: 12744
+
+Relation types in kBase.pl
+--------------------------------------------------------------------------------
+  association                6704
+  negative_correlation       3462
+  positive_correlation       3178
+  bind                        117
+  cotreatment                  36
+  comparison                   25
+
+Entity types assigned in the original biotypes-kbs/ catalog for entities occurring in kBase.pl
+--------------------------------------------------------------------------------
+  protein                    1582
+  disease                     666
+  ligand                      571
+  variant                     230
+  species                       1
+
+Logical model
+--------------------------------------------------------------------------------
+  event/3: event(Subject, Relation, Object).
+  Symmetric graph reading: every event is treated as an undirected edge for connectivity; the
+  relation label and subject/object direction are preserved for polarity and mechanism claims.
+  Event vocabulary: association (neutral), positive_correlation, negative_correlation, bind,
+  cotreatment, comparison.
+  wellKnownRules.pl defines is-a propagation for selected MeSH-like classes (for example,
+  ACE2 -> carboxypeptidase -> exopeptidase and SARS-CoV -> coronavirus -> RNA virus).
+  Documentation rule: kBaseDoc.txt is the source-sentence sidecar for kBase.pl. Blocks were mapped
+  by normalized event signature plus occurrence index; 17 duplicate signatures exist, and the
+  mapping is one-to-one (13,522 events to 13,522 blocks).
+
+Expert object inventory and logical status
+--------------------------------------------------------------------------------
+Object            In kBase   Direct COVID-19 evidence (line/PMID)
+  JAK3             yes      L332:PMID=40410684
+  ORF6             yes      L2985:PMID=33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908,38084957,38265236,38507240,41005335
+  ORF8             yes      L2984:PMID=34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240
+  KPNA1            yes      none
+  KPNB1            yes      none
+  STAT92E          yes      none
+  ACE2             yes      L152:PMID=33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763; L11460:PMID=42128157; L11461:PMID=42128157
+  CD4              yes      L564:PMID=19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234; L1510:PMID=41611759,42110410; L1511:PMID=41611759,42110410
+  CD8A             yes      L162:PMID=33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555; L1508:PMID=41611759,42110410; L1509:PMID=41611759,42110410
+  CCR5             yes      L467:PMID=32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276
+  CXCR4            yes      L1799:PMID=33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616; L3075:PMID=34260965,37946732; L3076:PMID=34260965,37946732; L3077:PMID=34944610; L3078:PMID=34944610
+  COVID-19         yes      query disease node
+  MICA             yes      L768:PMID=35481955,35805975,41153412
+  MICB             yes      none
+  MICC             NO       none
+  HLA-A            yes      L57:PMID=32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309
+  HLA-B            yes      L64:PMID=33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968; L10022:PMID=35681490; L10023:PMID=35681490
+  HLA-C            yes      L63:PMID=33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555
+
+Alignment summary from aligned_reports/aligned.pl
+--------------------------------------------------------------------------------
+  aligned: JAK3, ORF6, ORF8, KPNA1, KPNB1, STAT92E, ACE2, CD4, CD8A, CCR5, CXCR4, COVID-19, MICA, MICB, HLA-A, HLA-B, HLA-C
+  no_aligned: MICC
+  aligned_as(CCR5) = ['CCR5']
+  aligned_as(MICA) = ['MICA', '1300017J02RIK']
+  aligned_as(MICB) = ['MICB', 'MILL2']
+
+Important logical gaps
+--------------------------------------------------------------------------------
+  MICC: absent from kBase.pl; reported as no_aligned and not usable for event inference.
+  KPNA1, KPNB1, STAT92E: present in kBase.pl but have no direct or 2-hop path to COVID-19 in the
+  current graph. Their apparent relevance (nuclear import / JAK-STAT) is therefore a hypothesis,
+  not a kBase-supported COVID-19 edge.
+  MICB: present and highly connected, but not directly linked to COVID-19 in kBase.pl; its COVID-19
+  relevance is supported indirectly through MICA/MICB/KLRK1/CD8A edges.
+
+Event-count integrity
+--------------------------------------------------------------------------------
+  kBase.pl event/3 lines: 13522
+  kBaseDoc.txt event blocks: 13522
+  The event count is preserved; no event was added to kBase.pl in this work.

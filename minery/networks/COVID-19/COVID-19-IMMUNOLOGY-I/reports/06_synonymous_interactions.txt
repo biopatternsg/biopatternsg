@@ -1,0 +1,182 @@
+================================================================================
+REPORT 6: SYNONYMOUS INTERACTIONS AND PubTator NAME CONFLICTS
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+
+Method
+--------------------------------------------------------------------------------
+  synonyms.pl was parsed into main-name -> synonym-list records. For every group with more than
+  one name present in kBase.pl, events were compared before and after normalizing to the main name.
+  "Collisions" are events that become identical to an existing event after normalization; "new"
+  events are those that would remain distinct. Groups were then classified as TRUE synonym,
+  AMBIGUOUS, or ARTIFACT from the local record and event context.
+
+1. TRUE / USABLE SYNONYM GROUPS
+--------------------------------------------------------------------------------
+MICA / 1300017J02RIK  [synonyms.pl:157]
+  Present in kBase: ['1300017J02RIK', 'MICA']
+  PubTator main-name record maps 1300017J02RIK to MICA. Treated as a usable synonym/ortholog label; events normalized to MICA.
+  1300017J02RIK: 11 events
+    event('KLRK1',association,'1300017J02RIK')  [kBase.pl:239; PMID:26971464]
+    event('ALOPECIA AREATA',association,'1300017J02RIK')  [kBase.pl:240; PMID:26971464]
+    event('1300017J02RIK',positive_correlation,'PDCD1')  [kBase.pl:1193; PMID:36227341]
+    event('PDCD1',positive_correlation,'1300017J02RIK')  [kBase.pl:1194; PMID:36227341]
+    event('1300017J02RIK',positive_correlation,'CARCINOMA NON-SMALL-CELL LUNG')  [kBase.pl:1810; PMID:39211152]
+    event('CARCINOMA NON-SMALL-CELL LUNG',positive_correlation,'1300017J02RIK')  [kBase.pl:1811; PMID:39211152]
+  MICA: 191 events
+    event('IL15',positive_correlation,'MICA')  [kBase.pl:208; PMID:16698439,24556715]
+    event('MICA',positive_correlation,'IL15')  [kBase.pl:209; PMID:16698439,24556715]
+    event('MICA',bind,'KLRK1')  [kBase.pl:213; PMID:16698439,18754036,20419139,21179506,23235109,23527639,24962621,25078269,26041808,28379387,28500232,28578917,28684217,32112449,32518090,33599111,34394116,35481955,38035108,38091053,38378397,38511389,38598902,38742655,39470005,40563539,40726981]
+    event('IL2',positive_correlation,'MICA')  [kBase.pl:214; PMID:16698439]
+    event('MICA',positive_correlation,'IL2')  [kBase.pl:215; PMID:16698439]
+    event('MICA',positive_correlation,'IONOMYCIN')  [kBase.pl:217; PMID:16698439]
+
+MICB / MILL2  [synonyms.pl:731]
+  Present in kBase: ['MILL2', 'MICB']
+  PubTator main-name record maps MILL2 to MICB. Treated as usable synonym/ortholog label; events normalized to MICB.
+  MILL2: 10 events
+    event('MILL2',positive_correlation,'CARCINOMA NON-SMALL-CELL LUNG')  [kBase.pl:1807; PMID:39211152]
+    event('CARCINOMA NON-SMALL-CELL LUNG',positive_correlation,'MILL2')  [kBase.pl:1808; PMID:39211152]
+    event('MILL2',positive_correlation,'LUNG NEOPLASMS')  [kBase.pl:1812; PMID:39211152]
+    event('LUNG NEOPLASMS',positive_correlation,'MILL2')  [kBase.pl:1813; PMID:39211152]
+    event('KL',positive_correlation,'MILL2')  [kBase.pl:1816; PMID:39211152]
+    event('MILL2',positive_correlation,'KL')  [kBase.pl:1817; PMID:39211152]
+  MICB: 139 events
+    event('LUPUS ERYTHEMATOSUS CUTANEOUS',association,'MICB')  [kBase.pl:611; PMID:33687107]
+    event('KLRK1',bind,'MICB')  [kBase.pl:616; PMID:18754036,20419139,23235109,24962621,25078269,26041808,26569110,30867508,32518090,33599111,33687107,34394116,35614223,38091053,38378397,38598902,38731936,38979175,39470005,40608426,41079618]
+    event('SOCS3',negative_correlation,'MICB')  [kBase.pl:651; PMID:35395970]
+    event('MICB',negative_correlation,'SOCS3')  [kBase.pl:652; PMID:35395970]
+    event('KLRK1',association,'MICB')  [kBase.pl:655; PMID:17109473,18809410,19124832,28684217,28944101,31877315,32286503,33101298,35395970,38742655,39676862]
+    event('INTRACRANIAL ANEURYSM',association,'MICB')  [kBase.pl:675; PMID:36451838]
+
+STING1 / TMEM173  [synonyms.pl:730 and 1890]
+  Present in kBase: ['STING1', 'TMEM173']
+  STING1 and TMEM173 are alternate names for the same stimulator-of-interferon-genes gene.
+  STING1: 30 events
+    event('CGAS',association,'STING1')  [kBase.pl:1805; PMID:38849039,41488678,41880208,42140444]
+    event('STING1',association,'ISG15')  [kBase.pl:4232; PMID:42140444]
+    event('NEOPLASMS',association,'STING1')  [kBase.pl:5203; PMID:41791380,41949052]
+    event('SMALL CELL LUNG CARCINOMA',association,'STING1')  [kBase.pl:5204; PMID:41791380]
+    event('INFLAMMATION',association,'STING1')  [kBase.pl:6822; PMID:41886452,42137281]
+    event('TRIM63',positive_correlation,'STING1')  [kBase.pl:6823; PMID:41886452]
+  TMEM173: 15 events
+    event('STAT1',association,'TMEM173')  [kBase.pl:6691; PMID:41571298]
+    event('SPP1',association,'TMEM173')  [kBase.pl:6693; PMID:41571298]
+    event('CGAS',association,'TMEM173')  [kBase.pl:6698; PMID:40633091,41571298,41725319]
+    event('TMEM173',positive_correlation,'NR1D1')  [kBase.pl:8848; PMID:41725319]
+    event('NR1D1',positive_correlation,'TMEM173')  [kBase.pl:8849; PMID:41725319]
+    event('CARCINOMA NON-SMALL-CELL LUNG',association,'TMEM173')  [kBase.pl:8851; PMID:41725319]
+
+IFNA1 / IFNA  [synonyms.pl:172]
+  Present in kBase: ['IFNA1', 'IFNA']
+  IFNA is an abbreviation of IFNA1; usable only when the source context is interferon-alpha.
+  IFNA1: 72 events
+    event('IFNA1',association,'TYK2')  [kBase.pl:272; PMID:33542028]
+    event('KLRK1',association,'IFNA1')  [kBase.pl:606; PMID:33687107]
+    event('LUPUS ERYTHEMATOSUS CUTANEOUS',association,'IFNA1')  [kBase.pl:610; PMID:33687107]
+    event('SKIN DISEASES',association,'IFNA1')  [kBase.pl:618; PMID:33687107]
+    event('IFNA1',association,'PROS1')  [kBase.pl:724; PMID:40980495]
+    event('COVID-19',association,'IFNA1')  [kBase.pl:725; PMID:33980688,34786565,37850268,37982908,40980495]
+  IFNA: 6 events
+    event('NEOPLASMS',association,'IFNA')  [kBase.pl:9238; PMID:40973224]
+    event('IFNA',association,'TLR3')  [kBase.pl:9243; PMID:40973224]
+    event('PDCD1',positive_correlation,'IFNA')  [kBase.pl:9246; PMID:40973224]
+    event('IFNA',positive_correlation,'PDCD1')  [kBase.pl:9247; PMID:40973224]
+    event('IFNA',positive_correlation,'ABACAVIR')  [kBase.pl:13110; PMID:41416656]
+    event('ABACAVIR',positive_correlation,'IFNA')  [kBase.pl:13111; PMID:41416656]
+
+CD4 / CD4 +  [synonyms.pl:145]
+  Present in kBase: ['CD4']
+  CD4 + is a surface-marker spelling of CD4; both normalize to CD4.
+  CD4: 417 events
+    event('CD4',positive_correlation,'TETRADECANOYLPHORBOL ACETATE')  [kBase.pl:211; PMID:16698439]
+    event('TETRADECANOYLPHORBOL ACETATE',positive_correlation,'CD4')  [kBase.pl:212; PMID:16698439]
+    event('MICA',association,'CD4')  [kBase.pl:219; PMID:16698439]
+    event('IFNG',association,'CD4')  [kBase.pl:221; PMID:16698439,17109473,19200602,29107145,40613499,41918735,41941698,41999211,42025778,42102812]
+    event('CD4',negative_correlation,'MYELODYSPLASTIC SYNDROMES')  [kBase.pl:255; PMID:31705171]
+    event('MYELODYSPLASTIC SYNDROMES',negative_correlation,'CD4')  [kBase.pl:256; PMID:31705171]
+
+CD8A / CD8  [synonyms.pl:101]
+  Present in kBase: ['CD8A']
+  CD8 is used here as the CD8A alpha-chain label; normalize with caution because CD8 can denote the heterodimer.
+  CD8A: 428 events
+    event('HLA-A',association,'CD8A')  [kBase.pl:156; PMID:28294381,40469303,41220617,41583498,42035896]
+    event('TEBUTHIURON',association,'CD8A')  [kBase.pl:161; PMID:40892914]
+    event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+    event('ALOPECIA AREATA',association,'CD8A')  [kBase.pl:231; PMID:26971464,38022501,39483478]
+    event('HLA-E',association,'CD8A')  [kBase.pl:246; PMID:31375574,36341392]
+    event('VIRUS DISEASES',association,'CD8A')  [kBase.pl:249; PMID:31375574,33175614,39684303,39864283,41015027,41098740,41676665,41756414,41851274]
+
+HLA-C / MHC  [synonyms.pl:43]
+  Present in kBase: ['HLA-C']
+  MHC is a broad abbreviation; only use this normalization when the local sentence names HLA-C.
+  HLA-C: 142 events
+    event('COVID-19',association,'HLA-C')  [kBase.pl:63; PMID:33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555]
+    event('VPU',association,'HLA-C')  [kBase.pl:386; PMID:28317943,34843601,35911762]
+    event('HLA-C',association,'KIR2DL4')  [kBase.pl:391; PMID:23630526,28704647,41325163]
+    event('HIV INFECTIONS',association,'HLA-C')  [kBase.pl:393; PMID:19050382,20552027,28735348,31511383,32665270,35911762,38146367,39762745,42022213]
+    event('HLA-C',association,'CD8A')  [kBase.pl:395; PMID:28735348,37179751,37895076,39273630,40877317,41325163,41583498]
+    event('MELANOMA',association,'HLA-C')  [kBase.pl:409; PMID:30021886]
+
+STAT92E / STAT  [synonyms.pl:1271]
+  Present in kBase: ['STAT92E']
+  STAT is a broad abbreviation; STAT92E is the Drosophila ortholog label. Do not merge with human STAT1/3/5.
+  STAT92E: 3 events
+    event('HOP',association,'STAT92E')  [kBase.pl:3961; PMID:42118999]
+    event('STAT92E',positive_correlation,'CARCINOGENESIS')  [kBase.pl:4163; PMID:42135514]
+    event('CARCINOGENESIS',positive_correlation,'STAT92E')  [kBase.pl:4164; PMID:42135514]
+
+2. TRUE BUT DANGEROUS / AMBIGUOUS GROUPS
+--------------------------------------------------------------------------------
+IFNA1 / IFNG  [synonyms.pl:172]
+  The IFNA1 synonym list also contains IFNG and IFN-G. IFNA1 and IFNG are distinct genes
+  (type-I versus type-II interferon). Merging them would corrupt the data: IFNG has 297
+  kBase events, of which 279 would become new IFNA1 events. This is an ARTIFACT and must
+  NOT be normalized. Example conflicting context:
+    event('COVID-19',association,'IFNA1')  [kBase.pl:725; PMID:33980688,34786565,37850268,37982908,40980495]
+    event('COVID-19',association,'IFNG')  [kBase.pl:718; PMID:34493195,34543980,36214307,36506032,40803144,41847859,42023234]
+
+MICB / MIC  [synonyms.pl:300]
+  MIC is an abbreviation that can denote MICB or the MIC family. MIC has only 3 kBase events,
+  but one collides with NEOPLASMS after normalization. Use MICB only when the sentence supports
+  MICB, not as a universal replacement. Example:
+    event('NEOPLASMS',association,'MIC')  [kBase.pl:7769; PMID:26106076]
+    event('CXCL12',positive_correlation,'MIC')  [kBase.pl:12044; PMID:19100459]
+    event('MIC',positive_correlation,'CXCL12')  [kBase.pl:12045; PMID:19100459]
+
+3. ARTIFACT / DO-NOT-MERGE GROUPS
+--------------------------------------------------------------------------------
+NEOPLASMS / MICA  [synonyms.pl:138]
+  "MICA" in the NEOPLASMS synonym list is the abbreviation for microinvasive carcinoma, not the
+  MICA gene. This is a PubTator acronym collision. Normalizing MICA to NEOPLASMS would move 178
+  MICA events into the NEOPLASMS bucket. Do not merge. Example false pair:
+    event('NEOPLASMS',association,'HLA-A')  [kBase.pl:252; PMID:12884870,27868339,28294381,31705171,33619495,36574092,36605212,41139148]
+    event('MICA',association,'HLA-B')  [kBase.pl:4413; PMID:10369917,19654407,22100839,23396137,24152261,27549307,28419176,32112449,32791162,33599111,35525711,38035108,41109057]
+
+LYMPHOPROLIFERATIVE DISORDERS / CCR5  [synonyms.pl:282]
+  CCR5 appears in the synonym list of a disease term ("lymphoproliferative disorders"), not as
+  the gene itself. This is an artifact; merging would conflate a disease with a chemokine receptor.
+    event('LYMPHOPROLIFERATIVE DISORDERS',association,'CD8A')  [kBase.pl:547; PMID:37063893]
+    event('COVID-19',association,'CCR5')  [kBase.pl:467; PMID:32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276]
+
+AP2B1 / ACE  [synonyms.pl:249]
+  ACE (angiotensin-converting enzyme) is not AP2B1, and neither is ACE2. The record is a
+  PubTator artifact. Do not merge. Example:
+    event('COVID-19',association,'AP2B1')  [kBase.pl:472; PMID:35714803,42043254]
+    event('COVID-19',association,'ACE')  [kBase.pl:5447; PMID:35793369,35987511,40563839]
+
+4. Normalization decisions used in this work
+--------------------------------------------------------------------------------
+  MICA/1300017J02RIK -> MICA: yes (true synonym/ortholog label).
+  MICB/MILL2 -> MICB: yes (true synonym/ortholog label).
+  STING1/TMEM173 -> STING1: yes (true synonym).
+  IFNA1/IFNA -> IFNA1: yes only when sentence says alpha; IFNA1/IFNG -> NO (artifact).
+  CD4/CD4+, CD8A/CD8 -> main human marker names: yes, with sentence check.
+  HLA-C/MHC, STAT92E/STAT -> main names: only with sentence check; no global merge.
+  NEOPLASMS/MICA, CCR5/LYMPHOPROLIFERATIVE DISORDERS, AP2B1/ACE -> NO (artifacts).
+
+5. Consequences for the sidecar
+--------------------------------------------------------------------------------
+  events_ia.pl contains normalized MICA-PDCD1 and MICB-CARCINOMA NON-SMALL-CELL LUNG events
+  derived from 1300017J02RIK and MILL2 records. The artifact groups were not normalized and are
+  reported here instead. This prevents false inflation of the sidecar event count.

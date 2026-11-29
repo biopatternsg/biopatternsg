@@ -1,0 +1,231 @@
+================================================================================
+REPORT 2: CROSS-REFERENCING EXPERT OBJECTS, kBase.pl AND NARRATIVE TEXT
+COVID-19 Immunology Study (COVID-19-IMMUNOLOGY-50)
+================================================================================
+Citation convention: every event line carries its kBase.pl line and PubMed ID(s); shorthand Lnnn in discussion points to the fully cited event.
+
+1. Expert objects with direct COVID-19 evidence in kBase.pl
+--------------------------------------------------------------------------------
+JAK3:
+  event('COVID-19',association,'JAK3')  [kBase.pl:332; PMID:40410684]
+    source: This review highlights the role of JAK3 in immune and epithelial cells, examines the adverse effects of oral JAK3 inhibitors in COVID-19 and other treatments, and discusses alternative therapeutic strategies for improving patient outcomes. PUBMED_ID: 40410684
+ORF6:
+  event('COVID-19',association,'ORF6')  [kBase.pl:2985; PMID:33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908,38084957,38265236,38507240,41005335]
+    source: Possible Role of Accessory Proteins in the Viral Replication for the 20I/501Y.V1 (B.1.1.7) SARS CoV-2 Variant. The emergence of new severe acute respiratory syndrome coronavirus-2 (SARS CoV-2) has been a global concern. The B.1.1.7 variant of SARS CoV-2 is reported to cause higher transmission. The study investigates the replication cycle and transcriptional pattern of the...
+ORF8:
+  event('COVID-19',association,'ORF8')  [kBase.pl:2984; PMID:34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240]
+    source: Possible Role of Accessory Proteins in the Viral Replication for the 20I/501Y.V1 (B.1.1.7) SARS CoV-2 Variant. The emergence of new severe acute respiratory syndrome coronavirus-2 (SARS CoV-2) has been a global concern. The B.1.1.7 variant of SARS CoV-2 is reported to cause higher transmission. The study investigates the replication cycle and transcriptional pattern of the...
+KPNA1: no direct COVID-19 event in kBase.pl.
+KPNB1: no direct COVID-19 event in kBase.pl.
+STAT92E: no direct COVID-19 event in kBase.pl.
+ACE2:
+  event('COVID-19',association,'ACE2')  [kBase.pl:152; PMID:33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763]
+    source: Screening Biomarkers and Risk Factors for COVID-19 Progression in a Border Population Between Brazil-Bolivia. Background: The performance and genetic role in host response delineate investigative points of polymorphisms as potential biomarkers in viral infections. Methods: Thus, this research aimed to map biomarkers and risk factors in the severity of COVID-19 in individuals...
+  event('ACE2',positive_correlation,'COVID-19')  [kBase.pl:11460; PMID:42128157]
+    source: Increased circulating ACE2 and GAS6 are independent predictors of COVID-19 severity. PUBMED_ID: 42128157
+  event('COVID-19',positive_correlation,'ACE2')  [kBase.pl:11461; PMID:42128157]
+    source: Increased circulating ACE2 and GAS6 are independent predictors of COVID-19 severity. PUBMED_ID: 42128157
+CD4:
+  event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+    source: In vitro generation of COVID-19-specific T-cells from a subset of participants trended towards increased cytotoxic CD4+ and CD8+ T-cell activity in seroconverters and dysfunctional COVID-19-specific T-cell responses in non-seroconverters. PUBMED_ID: 41893738
+  event('CD4',negative_correlation,'COVID-19')  [kBase.pl:1510; PMID:41611759,42110410]
+    source: The numbers of CD4 + and CD8 + T cells were dramatically reduced in COVID-19 patients, especially in severe to critical patients, with an increase in the CD4 + :CD8 + ratio. PUBMED_ID: 41611759
+  event('COVID-19',negative_correlation,'CD4')  [kBase.pl:1511; PMID:41611759,42110410]
+    source: The numbers of CD4 + and CD8 + T cells were dramatically reduced in COVID-19 patients, especially in severe to critical patients, with an increase in the CD4 + :CD8 + ratio. PUBMED_ID: 41611759
+CD8A:
+  event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+    source: Dynamics of Whole Transcriptome Analysis (WTA) and Surface markers expression (AbSeq) in Immune Cells of COVID-19 Patients and Recovered captured through Single Cell Genomics. Introduction: Single-cell multi-omics studies, such as multidimensional transcriptomics (whole transcriptomic analysis, WTA), and surface marker analysis (antibody sequencing, AbSeq), have turned out to...
+  event('CD8A',negative_correlation,'COVID-19')  [kBase.pl:1508; PMID:41611759,42110410]
+  event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+CCR5:
+  event('COVID-19',association,'CCR5')  [kBase.pl:467; PMID:32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276]
+    source: Frequencies of NK cells and T cells expressing CXCR3, CXCR6, and CCR5 were altered in peripheral blood of COVID-19 and influenza patients, in line with increased transcript expression of CXCR3, CXCR6, and CCR5 and their respective ligands in BAL fluid. PUBMED_ID: 35371005
+CXCR4:
+  event('COVID-19',association,'CXCR4')  [kBase.pl:1799; PMID:33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616]
+    source: Without vaccination, the chemokine receptor CXCR4 was uniquely upregulated on multiple pulmonary immune subsets in the BA.1 convalescent mice, a process previously connected to severe COVID-19. PUBMED_ID: 37333294
+  event('CXCR4',positive_correlation,'COVID-19')  [kBase.pl:3075; PMID:34260965,37946732]
+    source: In contrast, fatal COVID-19 cases display elevated numbers of SARS-CoV-2-specific regulatory T cells and a time-dependent escalation in activated bystander CXCR4+ T cells, as assessed by longitudinal sampling. PUBMED_ID: 34260965
+  event('COVID-19',positive_correlation,'CXCR4')  [kBase.pl:3076; PMID:34260965,37946732]
+    source: In contrast, fatal COVID-19 cases display elevated numbers of SARS-CoV-2-specific regulatory T cells and a time-dependent escalation in activated bystander CXCR4+ T cells, as assessed by longitudinal sampling. PUBMED_ID: 34260965
+  event('CXCR4',negative_correlation,'COVID-19')  [kBase.pl:3077; PMID:34944610]
+    source: COVID-19 Specific Immune Markers Revealed by Single Cell Phenotypic Profiling. COVID-19 is a viral infection, caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) and characterized by a complex inflammatory process and clinical immunophenotypes. Nowadays, several alterations of immune response within the respiratory tracts as well as at the level of the...
+  event('COVID-19',negative_correlation,'CXCR4')  [kBase.pl:3078; PMID:34944610]
+    source: COVID-19 Specific Immune Markers Revealed by Single Cell Phenotypic Profiling. COVID-19 is a viral infection, caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) and characterized by a complex inflammatory process and clinical immunophenotypes. Nowadays, several alterations of immune response within the respiratory tracts as well as at the level of the...
+MICA:
+  event('COVID-19',association,'MICA')  [kBase.pl:768; PMID:35481955,35805975,41153412]
+    source: Genetic Variability in NKG2 Receptors and Their Ligands: Associations with SARS-CoV-2 Infection and COVID-19 Severity. BACKGROUND: The emergence of the COVID-19 pandemic has accelerated research into diverse immune response mechanisms. One key area of interest is the regulation of cytotoxic activity by Natural Killer (NK) cells. These cells rely on a dynamic interplay between...
+MICB: no direct COVID-19 event in kBase.pl.
+MICC: no direct COVID-19 event in kBase.pl.
+HLA-A:
+  event('COVID-19',association,'HLA-A')  [kBase.pl:57; PMID:32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309]
+    source: On the other hand, HLA-A*24:02 and HLA-DRB1*09:01 alleles showed significantly lower frequencies specifically in the severe COVID-19 group. PUBMED_ID: 37777360
+HLA-B:
+  event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+    source: HLA-B* 51:01:01 G was protective from severe disease while HLA-B* 50:01:01 G, HLA-C* 06:02:01 G and HLA-DRB1 * 07:01:01 G were associated with risk to severe disease as well as the total COVID-19 cohort. PUBMED_ID: 39173558
+  event('HLA-B',negative_correlation,'COVID-19')  [kBase.pl:10022; PMID:35681490]
+  event('COVID-19',negative_correlation,'HLA-B')  [kBase.pl:10023; PMID:35681490]
+HLA-C:
+  event('COVID-19',association,'HLA-C')  [kBase.pl:63; PMID:33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555]
+    source: HLA-B* 51:01:01 G was protective from severe disease while HLA-B* 50:01:01 G, HLA-C* 06:02:01 G and HLA-DRB1 * 07:01:01 G were associated with risk to severe disease as well as the total COVID-19 cohort. PUBMED_ID: 39173558
+
+2. Direct edges among expert objects (COVID-19 is included as the query node)
+--------------------------------------------------------------------------------
+  event('COVID-19',association,'HLA-A')  [kBase.pl:57; PMID:32424945,32933522,33830530,33968060,33972137,34205992,34289534,34322810,34530915,35681490,35714803,35793369,35818892,36338940,36366349,36411478,36797091,36818472,37048725,37638731,37708194,37777360,37850268,38433722,38590857,39364548,39530176,39684907,39768617,40065352,40078747,40188974,40299133,40366340,41314220,41510294,41544105,41633309]
+  event('COVID-19',association,'HLA-C')  [kBase.pl:63; PMID:33732261,34205992,34650566,35681490,35818892,35960731,36325330,36818472,38400850,39173558,39337964,39364548,39864283,40222985,41246091,41699454,41702968,42085555]
+  event('COVID-19',association,'HLA-B')  [kBase.pl:64; PMID:33732261,34205992,34322810,35818892,36818472,39173558,39364548,39487235,39684907,40877359,41012626,41314220,41702968]
+  event('COVID-19',association,'ACE2')  [kBase.pl:152; PMID:33980688,34483599,35987511,37048725,38514841,40314039,40563839,41280104,41870123,41947332,41993206,42043254,42079584,42098610,42099041,42104510,42146763]
+  event('HLA-A',association,'CD8A')  [kBase.pl:156; PMID:28294381,40469303,41220617,41583498,42035896]
+  event('COVID-19',association,'CD8A')  [kBase.pl:162; PMID:33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555]
+  event('MICA',association,'CD4')  [kBase.pl:219; PMID:16698439]
+  event('COVID-19',association,'JAK3')  [kBase.pl:332; PMID:40410684]
+  event('CD4',bind,'CD8A')  [kBase.pl:392; PMID:28735348]
+  event('HLA-B',association,'CD8A')  [kBase.pl:394; PMID:28735348,37179751,38758119,40915448,42001553,42035896]
+  event('HLA-C',association,'CD8A')  [kBase.pl:395; PMID:28735348,37179751,37895076,39273630,40877317,41325163,41583498]
+  event('COVID-19',association,'CCR5')  [kBase.pl:467; PMID:32497778,32653483,33186704,33410299,34116286,34262570,34308962,34322810,34530915,34913355,35371005,35714803,35749425,35793369,35987511,36160003,36506032,36572146,36702907,36763080,39260938,39353749,39908288,40121473,40444276]
+  event('CD8A',positive_correlation,'CD4')  [kBase.pl:558; PMID:41858408]
+  event('CD4',positive_correlation,'CD8A')  [kBase.pl:559; PMID:41858408]
+  event('COVID-19',association,'CD4')  [kBase.pl:564; PMID:19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234]
+  event('COVID-19',association,'MICA')  [kBase.pl:768; PMID:35481955,35805975,41153412]
+  event('HLA-C',bind,'CD8A')  [kBase.pl:805; PMID:41767267]
+  event('CD8A',positive_correlation,'MICA')  [kBase.pl:1236; PMID:22246985,36765808]
+  event('MICA',positive_correlation,'CD8A')  [kBase.pl:1237; PMID:22246985,36765808]
+  event('CD8A',negative_correlation,'COVID-19')  [kBase.pl:1508; PMID:41611759,42110410]
+  event('COVID-19',negative_correlation,'CD8A')  [kBase.pl:1509; PMID:41611759,42110410]
+  event('CD4',negative_correlation,'COVID-19')  [kBase.pl:1510; PMID:41611759,42110410]
+  event('COVID-19',negative_correlation,'CD4')  [kBase.pl:1511; PMID:41611759,42110410]
+  event('COVID-19',association,'CXCR4')  [kBase.pl:1799; PMID:33532792,34116286,34153417,34493195,34548411,35002537,35953728,37333294,37725104,39260938,39407172,40121473,40796616]
+  event('HLA-C',association,'CD4')  [kBase.pl:2542; PMID:27233453,37895076]
+  event('CD4',association,'CCR5')  [kBase.pl:2544; PMID:28087520]
+  event('CCR5',association,'CD4')  [kBase.pl:2567; PMID:18781860,23301078,24266436,28405623,31461746,38507500,40936207,41198533,41244297,41394806,41446843,41540109]
+  event('COVID-19',association,'ORF8')  [kBase.pl:2984; PMID:34959541,35085577,35788229,37545510,38056114,38264170,38615031,39390219,39553462,39704167,39811650,40565240]
+  event('COVID-19',association,'ORF6')  [kBase.pl:2985; PMID:33037393,34959541,35085577,37511350,37545510,37602463,37707320,37982908,38084957,38265236,38507240,41005335]
+  event('CXCR4',positive_correlation,'COVID-19')  [kBase.pl:3075; PMID:34260965,37946732]
+  event('COVID-19',positive_correlation,'CXCR4')  [kBase.pl:3076; PMID:34260965,37946732]
+  event('CXCR4',negative_correlation,'COVID-19')  [kBase.pl:3077; PMID:34944610]
+  event('COVID-19',negative_correlation,'CXCR4')  [kBase.pl:3078; PMID:34944610]
+  event('JAK3',association,'CD8A')  [kBase.pl:3871; PMID:31494954,32215810,33584707,36100323]
+  event('MICA',association,'HLA-B')  [kBase.pl:4413; PMID:10369917,19654407,22100839,23396137,24152261,27549307,28419176,32112449,32791162,33599111,35525711,38035108,41109057]
+  event('CD8A',positive_correlation,'CCR5')  [kBase.pl:4541; PMID:33186704,40522146,42143018]
+  event('CCR5',positive_correlation,'CD8A')  [kBase.pl:4542; PMID:33186704,40522146,42143018]
+  event('MICA',association,'HLA-C')  [kBase.pl:4684; PMID:19654407]
+  event('MICA',bind,'HLA-C')  [kBase.pl:4689; PMID:21179506]
+  event('MICA',association,'MICB')  [kBase.pl:4692; PMID:21554252,27028549]
+  event('HLA-A',association,'MICB')  [kBase.pl:4693; PMID:11929593,21554252]
+  event('HLA-B',association,'MICB')  [kBase.pl:4705; PMID:22609444,23549730,27028549,30498034,35525711]
+  event('CD4',positive_correlation,'HLA-C')  [kBase.pl:5778; PMID:41194668]
+  event('HLA-C',positive_correlation,'CD4')  [kBase.pl:5779; PMID:41194668]
+  event('CD8A',negative_correlation,'HLA-C')  [kBase.pl:5782; PMID:41194668]
+  event('HLA-C',negative_correlation,'CD8A')  [kBase.pl:5783; PMID:41194668]
+  event('MICA',association,'CD8A')  [kBase.pl:5838; PMID:24556715,25386052]
+  event('MICA',association,'HLA-A')  [kBase.pl:5907; PMID:22100839,28294381]
+  event('MICB',association,'CD4')  [kBase.pl:5918; PMID:28944101]
+  event('CD4',association,'CD8A')  [kBase.pl:5943; PMID:31477625,36712661,40553564,41836445,41997994,42025778,42125790]
+  event('CD4',positive_correlation,'MICB')  [kBase.pl:6086; PMID:19124832,34012432]
+  event('MICB',positive_correlation,'CD4')  [kBase.pl:6087; PMID:19124832,34012432]
+  event('HLA-A',association,'CD4')  [kBase.pl:7212; PMID:42009010]
+  event('CD4',association,'HLA-B')  [kBase.pl:7580; PMID:39010233]
+  event('HLA-B',association,'CD4')  [kBase.pl:7652; PMID:26169178,39623156]
+  event('CD8A',positive_correlation,'HLA-B')  [kBase.pl:7654; PMID:39623156,40542889]
+  event('HLA-B',positive_correlation,'CD8A')  [kBase.pl:7655; PMID:39623156,40542889]
+  event('MICA',bind,'MICB')  [kBase.pl:8225; PMID:31877315,39571451,9694358]
+  event('HLA-C',association,'MICB')  [kBase.pl:8240; PMID:41135092]
+  event('CXCR4',association,'CD8A')  [kBase.pl:8484; PMID:39483478,40787669,41061119,41257391,41674942,41793512,41921137,41923247]
+  event('CXCR4',bind,'CD4')  [kBase.pl:8527; PMID:41192098]
+  event('CXCR4',association,'CD4')  [kBase.pl:8544; PMID:41198533]
+  event('CCR5',association,'CD8A')  [kBase.pl:9578; PMID:41308233,41415437,41432877,42001553]
+  event('MICB',association,'CD8A')  [kBase.pl:9714; PMID:22184268,24556715,24962621,26569110]
+  event('CD8A',positive_correlation,'MICB')  [kBase.pl:9717; PMID:22246985]
+  event('MICB',positive_correlation,'CD8A')  [kBase.pl:9718; PMID:22246985]
+  event('CD8A',negative_correlation,'MICB')  [kBase.pl:9761; PMID:28578917]
+  event('MICB',negative_correlation,'CD8A')  [kBase.pl:9762; PMID:28578917]
+  event('HLA-B',negative_correlation,'COVID-19')  [kBase.pl:10022; PMID:35681490]
+  event('COVID-19',negative_correlation,'HLA-B')  [kBase.pl:10023; PMID:35681490]
+  event('MICA',bind,'HLA-B')  [kBase.pl:10388; PMID:10795827]
+  event('JAK3',association,'CD4')  [kBase.pl:10647; PMID:36100323,37001436]
+  event('CD4',association,'JAK3')  [kBase.pl:10879; PMID:33584707]
+  event('HLA-A',association,'ORF8')  [kBase.pl:10961; PMID:35788229]
+  event('ACE2',positive_correlation,'COVID-19')  [kBase.pl:11460; PMID:42128157]
+  event('COVID-19',positive_correlation,'ACE2')  [kBase.pl:11461; PMID:42128157]
+  event('HLA-A',association,'HLA-C')  [kBase.pl:12030; PMID:11029610]
+  event('HLA-B',bind,'MICB')  [kBase.pl:12032; PMID:11929593]
+  event('HLA-A',bind,'HLA-B')  [kBase.pl:12520; PMID:27499379]
+  event('HLA-B',association,'CXCR4')  [kBase.pl:12562; PMID:36090591]
+  event('CD8A',positive_correlation,'CXCR4')  [kBase.pl:13056; PMID:42082463]
+  event('CXCR4',positive_correlation,'CD8A')  [kBase.pl:13057; PMID:42082463]
+  event('ACE2',positive_correlation,'MICA')  [kBase.pl:13221; PMID:33100902]
+  event('MICA',positive_correlation,'ACE2')  [kBase.pl:13222; PMID:33100902]
+
+3. Expert objects lacking direct COVID-19 evidence
+--------------------------------------------------------------------------------
+KPNA1: no direct COVID-19 edge; 0 shared direct-COVID neighbor(s): []
+KPNB1: no direct COVID-19 edge; 0 shared direct-COVID neighbor(s): []
+STAT92E: no direct COVID-19 edge; 0 shared direct-COVID neighbor(s): []
+MICB: no direct COVID-19 edge; 14 shared direct-COVID neighbor(s): ['ADAM17', 'CD4', 'CD8A', 'GZMB', 'HLA-A', 'HLA-B', 'HLA-C', 'IFNG', 'IL15', 'KIR2DL4', 'KLRK1', 'MICA']
+MICC: no direct COVID-19 edge; 0 shared direct-COVID neighbor(s): []
+
+4. Narrative cross-reference
+--------------------------------------------------------------------------------
+  Every kBase.pl event has a matching kBaseDoc.txt block. Source sentences were checked for the
+  expert-object events listed above; representative sentences are shown in section 1.
+  abstracts/*.txt provides the PubTator objects/relations from which the events were modeled;
+  55849 object mentions and 12744 relation mentions were parsed.
+  No event claim in this report relies on reference-reports/ content.
+
+5. Alignments, tensions and contradictions
+--------------------------------------------------------------------------------
+  CD4 and CD8A: both have an association edge and a negative_correlation edge with COVID-19.
+    CD4 association L564, PMID=19906920,38357647,39178263,40044048,41717445,41781826,41847859,41893738,41997994,41999211,42023234;
+    CD4 negative_correlation L1510-L1511, PMID=41611759,42110410.
+    CD8A association L162, PMID=33186704,35694714,36408799,37946732,38214610,38357647,39178263,39684303,39864283,39915487,40796616,40892914,41011847,41200182,41781826,41786686,41893738,42002663,42085555;
+    CD8A negative_correlation L1508-L1509, PMID=41611759,42110410.
+    Interpretation: association and depletion are not mutually exclusive; they can reflect different
+    compartments, time points, or disease severity.
+  HLA-B: association with COVID-19 (L64) plus negative_correlation with COVID-19 (L10022-L10023).
+    This is compatible with allele-specific effects (risk versus protection) but cannot be resolved
+    to an allele from the event label alone.
+  CXCR4: association (L1799, 13 PMIDs), positive_correlation (L3075-L3076, PMID=34260965,37946732)
+    and negative_correlation (L3077-L3078, PMID=34944610).
+  CD8A-MICB: positive_correlation (L9717-L9718, PMID=22246985) and negative_correlation
+    (L9761-L9762, PMID=28578917).
+  HLA-C-CD8A: association/bind (L395, L805) and negative_correlation (L5782-L5783, PMID=41194668).
+  MICA-MICB: both association (L4692, PMID=21554252,27028549) and bind (L8225, PMID=31877315,39571451,9694358).
+  STAT3-MICA is negative (L9767-L9768, PMID=28578917), while STAT3-MICB is positive
+    (L9763-L9764, same PMID). This is a ligand-specific split, not a generic STAT3 effect.
+  ORF6 and ORF8 both suppress STAT1, but ORF6 suppresses IL6/TNF/NFKB1 whereas ORF8 is positively
+    linked to IL6/TNF/CCL2/INFLAMMATION. The two viral proteins therefore have distinct inflammatory
+    profiles in this knowledge base.
+  MICC: absent from kBase.pl; cannot be aligned to an event.
+  KPNA1/KPNB1/STAT92E: aligned as names but not COVID-19-connected in the current graph.
+
+6. High-confidence cross-referenced objects
+--------------------------------------------------------------------------------
+  IFNG: experts=9, direct_COVID=3, 2hop=46, ECS=1.000
+  TNF: experts=8, direct_COVID=3, 2hop=42, ECS=1.000
+  IL6: experts=5, direct_COVID=3, 2hop=31, ECS=1.000
+  IFNA1: experts=3, direct_COVID=3, 2hop=23, ECS=1.000
+  CCL2: experts=2, direct_COVID=3, 2hop=13, ECS=1.000
+  IL1B: experts=2, direct_COVID=3, 2hop=22, ECS=1.000
+  STAT3: experts=6, direct_COVID=3, 2hop=35, ECS=0.960
+  TGFB1: experts=4, direct_COVID=3, 2hop=11, ECS=0.960
+  AGT: experts=2, direct_COVID=3, 2hop=4, ECS=0.960
+  CENICRIVIROC: experts=2, direct_COVID=2, 2hop=6, ECS=0.893
+  HYDROXYCHLOROQUINE: experts=3, direct_COVID=2, 2hop=6, ECS=0.873
+  MARAVIROC: experts=3, direct_COVID=2, 2hop=12, ECS=0.873
+  RUXOLITINIB: experts=3, direct_COVID=2, 2hop=14, ECS=0.873
+  HLA-DRB1: experts=4, direct_COVID=1, 2hop=5, ECS=0.867
+  S: experts=4, direct_COVID=1, 2hop=14, ECS=0.867
+  CCR2: experts=2, direct_COVID=1, 2hop=11, ECS=0.867
+  CCL5: experts=5, direct_COVID=2, 2hop=13, ECS=0.853
+  CCL4: experts=3, direct_COVID=2, 2hop=8, ECS=0.853
+  LIPOPOLYSACCHARIDES: experts=3, direct_COVID=2, 2hop=17, ECS=0.853
+  TOFACITINIB: experts=3, direct_COVID=2, 2hop=23, ECS=0.853
+  CCL3: experts=2, direct_COVID=2, 2hop=4, ECS=0.853
+  FENOFIBRATE: experts=2, direct_COVID=2, 2hop=6, ECS=0.853
+  KIR2DL3: experts=2, direct_COVID=2, 2hop=6, ECS=0.853
+  PF-06651600: experts=2, direct_COVID=2, 2hop=8, ECS=0.853
+  SIROLIMUS: experts=2, direct_COVID=2, 2hop=7, ECS=0.853
+  SORAFENIB: experts=2, direct_COVID=2, 2hop=4, ECS=0.853
+  IL17A: experts=5, direct_COVID=1, 2hop=19, ECS=0.847
+  TRBV20OR9-2: experts=5, direct_COVID=1, 2hop=10, ECS=0.847
+  CXCL8: experts=3, direct_COVID=1, 2hop=15, ECS=0.847
+  CD69: experts=2, direct_COVID=1, 2hop=8, ECS=0.847

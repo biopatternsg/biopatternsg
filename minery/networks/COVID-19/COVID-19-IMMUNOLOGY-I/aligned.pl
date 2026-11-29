@@ -2,64 +2,48 @@
 
 % Aligned objects: 
 
-aligned('S').
 aligned('JAK3').
-aligned('JAK1').
-aligned('STAT1').
-aligned('STAT2').
-aligned('STAT3').
-aligned('STAT5A').
-aligned('STAT5B').
-aligned('STAT6').
-aligned('IPO5').
-aligned('IPO7').
-aligned('IPO9').
-aligned('IPO13').
+aligned('ORF6').
+aligned('ORF8').
+aligned('ACE2').
+aligned('CD4').
+aligned('CCR5').
+aligned('CXCR4').
+aligned('COVID-19').
 aligned('MICA').
 aligned('MICB').
 aligned('HLA-A').
 aligned('HLA-B').
 aligned('HLA-C').
-aligned('CCR5').
-aligned('ORF6').
-aligned('ORF8').
-aligned('CD4').
-aligned('CD8A').
-aligned('CD8B').
-aligned('CCR5').
-aligned('IFNG').
-aligned('IFNA1').
-aligned('IFNB1').
-aligned('IFNGR1').
-aligned('IFNAR1').
-aligned('IFNA8').
-aligned('IFNL1').
-aligned('IFN1@').
-aligned('CXCR4').
-aligned('ACE2').
-aligned('COVID-19').
 
 % No aligned objects: 
 
-no_aligned('STAT4').
-no_aligned('IPO4').
-no_aligned('IPO8').
-no_aligned('IPO11').
-no_aligned('IFNA').
-no_aligned('IFNA3').
-no_aligned('IFN-ALPHA-14').
-no_aligned('IFNA21').
+no_aligned('IMPΑ').
+no_aligned('IMPΒ1').
+no_aligned('IMPORTIN').
+no_aligned('CD8 +').
+no_aligned('SARS-COV-1').
+no_aligned('MICC').
 
 % User's objects with alternative alignments: 
 
-aligned_as('STAT5B', ['STAT5A', 'STAT5B']).
+aligned_as('JAK', ['JAK3', 'HOP']).
+aligned_as('MHC', ['HLA-C']).
+aligned_as('STAT', ['STAT92E']).
+aligned_as('CD4 +', ['CD4']).
+aligned_as('CD8', ['CD8A']).
+aligned_as('CCR5', ['CCR5', 'LYMPHOPROLIFERATIVE DISORDERS']).
+aligned_as('SARS-COV-2', ['COVID-19']).
+aligned_as('SARS-COV', ['COVID-19']).
+aligned_as('MICA', ['NEOPLASMS', 'MICA', '1300017J02RIK']).
+aligned_as('MICB', ['MICB', 'MILL2']).
 
 % General report of aligned and no aligned objects: 
 
-aligned_objs(['S', 'JAK3', 'JAK1', 'STAT1', 'STAT2', 'STAT3', 'STAT5A', 'STAT5B', 'STAT6', 'IPO5', 'IPO7', 'IPO9', 'IPO13', 'MICA', 'MICB', 'HLA-A', 'HLA-B', 'HLA-C', 'CCR5', 'ORF6', 'ORF8', 'CD4', 'CD8A', 'CD8B', 'CCR5', 'IFNG', 'IFNA1', 'IFNB1', 'IFNGR1', 'IFNAR1', 'IFNA8', 'IFNL1', 'IFN1@', 'CXCR4', 'ACE2', 'COVID-19'], 36).
+aligned_objs(['JAK3', 'ORF6', 'ORF8', 'ACE2', 'CD4', 'CCR5', 'CXCR4', 'COVID-19', 'MICA', 'MICB', 'HLA-A', 'HLA-B', 'HLA-C'], 13).
 
-no_aligned_objs(['STAT4', 'IPO4', 'IPO8', 'IPO11', 'IFNA', 'IFNA3', 'IFN-ALPHA-14', 'IFNA21'], 8).
+no_aligned_objs(['IMPΑ', 'IMPΒ1', 'IMPORTIN', 'CD8 +', 'SARS-COV-1', 'MICC'], 6).
 
-aligned_as(['STAT5B'], 1).
+aligned_as(['JAK', 'MHC', 'STAT', 'CD4 +', 'CD8', 'CCR5', 'SARS-COV-2', 'SARS-COV', 'MICA', 'MICB'], 10).
 
-aligned_and_alternatives(['HLA-B', 'JAK3', 'HLA-A', 'ORF6', 'IPO5', 'COVID-19', 'IFNG', 'IFNA1', 'JAK1', 'STAT2', 'IFNA8', 'IPO7', 'IFNB1', 'IFNAR1', 'ACE2', 'IFN1@', 'CD4', 'ORF8', 'STAT5A', 'CD8A', 'STAT3', 'IFNL1', 'STAT1', 'HLA-C', 'IPO13', 'IPO9', 'S', 'CCR5', 'CD8B', 'MICA', 'CXCR4', 'MICB', 'STAT5B', 'IFNGR1', 'STAT6'], 35).
+aligned_and_alternatives(['HLA-A', 'CXCR4', 'CD4', 'ORF8', 'MICB', 'HLA-B', 'HLA-C', 'STAT92E', '1300017J02RIK', 'CCR5', 'MICA', 'NEOPLASMS', 'LYMPHOPROLIFERATIVE DISORDERS', 'JAK3', 'COVID-19', 'CD8A', 'MILL2', 'HOP', 'ORF6', 'ACE2'], 20).
