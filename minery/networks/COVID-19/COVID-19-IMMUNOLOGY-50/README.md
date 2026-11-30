@@ -1,6 +1,8 @@
 BioPatternsg constructs gene regulatory networks from a core set of biological entities. To achieve this, it collects and processes abstracts from PubMed, leverages online information resources—such as JASPAR, HGNC, MeSH, Gene Ontology, UniProt, and PDB—and employs logic-based artificial intelligence (built on Prolog) alongside generative AI models—accessible via NCBI’s PubTator service—to model, integrate, and analyze these networks.
 
-A modeling experiment using Biopatternsg generates various outputs organized into knowledge bases and directories; here, we describe these outputs and provide a guide for reproducing the results of their analysis using generative AI. 
+A modeling experiment using Biopatternsg generates various outputs organized into knowledge bases and directories; here, we describe these outputs and provide a guide for reproducing the results of their analysis using generative AI. Biopatternsg generates other outputs in analysis mode, all of which are based on the use of logical AI; this defines Biopatternsg in analysis mode. For further details, we recommend the paper cited below:
+
+
 
 ### Description of the pipeline outputs – in modeling mode:
 
