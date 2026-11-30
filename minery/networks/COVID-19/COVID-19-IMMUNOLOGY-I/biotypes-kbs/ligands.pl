@@ -1,110 +1,1200 @@
 % small molecules from PubTator
-ligand('CAMP').
-ligand('REMDESIVIR').
-ligand('CHLOROQUINE').
-ligand('ADENOSINE TRIPHOSPHATE').
-ligand('UMIFENOVIR').
-ligand('FAVIPIRAVIR').
-ligand('SULFUR').
+ligand('STREPTOMYCIN').
+ligand('SULFONAMIDES').
+ligand('CHLORAMPHENICOL').
+ligand('GENTAMICINS').
+ligand('KANAMYCIN').
+ligand('TOBRAMYCIN').
+ligand('AMPICILLIN').
+ligand('BIAPENEM').
+ligand('IMIPENEM').
+ligand('MEROPENEM').
+ligand('CARBAPENEMS').
+ligand('BETA-LACTAMS').
+ligand('PENICILLINS').
+ligand('CEPHALOSPORINS').
+ligand('CYCLOSPORINE').
+ligand('SANGLIFEHRIN A').
 ligand('CALCIUM').
-ligand('TEBUTHIURON').
-ligand('ABACAVIR').
-ligand('LIPIDS').
-ligand('CHOLESTEROL').
-ligand('BLOOD GLUCOSE').
-ligand('STEROIDS').
-ligand('TETRADECANOYLPHORBOL ACETATE').
-ligand('GLUCOSE').
-ligand('SAIKOSAPONIN D').
-ligand('NEZULCITINIB').
-ligand('BARICITINIB').
-ligand('RUXOLITINIB').
-ligand('TOFACITINIB').
-ligand('PF-06651600').
-ligand('LIPOPOLYSACCHARIDES').
-ligand('AZATHIOPRINE').
-ligand('HEPARIN').
-ligand('CENICRIVIROC').
-ligand('DEXAMETHASONE').
-ligand('NIRMATRELVIR AND RITONAVIR DRUG COMBINATION').
-ligand('MOLNUPIRAVIR').
-ligand('DISULFIDES').
-ligand('4-OXIME URIDINE').
-ligand('VITAMIN D').
-ligand('EVOLOCUMAB').
-ligand('CPG DINUCLEOTIDE').
-ligand('HYALURONIC ACID').
-ligand('NIVOLUMAB').
-ligand('RELATLIMAB').
-ligand('ADENOSINE').
+ligand('FATTY ACIDS NONESTERIFIED').
+ligand('TESTOSTERONE').
 ligand('LERONLIMAB').
+ligand('IRON').
+ligand('CALCITRIOL').
+ligand('LOXORIBINE').
+ligand('ZILEUTON').
+ligand('LIPIDS').
+ligand('BUTYRIC ACID').
+ligand('ETHANOL').
+ligand('WATER').
+ligand('BUTANOLS').
+ligand('ETHYL ACETATE').
+ligand('NITRIC OXIDE').
+ligand('SULFUR').
+ligand('CLARITHROMYCIN').
+ligand('AMOXICILLIN').
+ligand('TETRACYCLINE').
+ligand('METRONIDAZOLE').
+ligand('LEVOFLOXACIN').
+ligand('METALS').
+ligand('METALS HEAVY').
+ligand('POLYURETHANE FOAM').
+ligand('ZEOLITES').
+ligand('BENTONITE').
+ligand('LEAD').
+ligand('ACTINIUM').
+ligand('BORON').
+ligand('CREATININE').
+ligand('N-HEXANE').
+ligand('METHANOL').
+ligand('4655K-09').
+ligand('PROXALUTAMIDE').
+ligand('ENZALUTAMIDE').
+ligand('REMDESIVIR').
+ligand('BA 1').
+ligand('SOTROVIMAB').
+ligand('STG-175').
+ligand('PHOSPHORUS').
+ligand('N-METHYL-VALYL-AMICLENOMYCIN').
+ligand('PROLINE').
+ligand('MIBOLERONE').
+ligand('CHLOROQUINE').
+ligand('HYDROXYCHLOROQUINE').
+ligand('AZITHROMYCIN').
+ligand('LOPINAVIR-RITONAVIR DRUG COMBINATION').
+ligand('ATAZANAVIR SULFATE').
+ligand('FAVIPIRAVIR').
+ligand('NEVIRAPINE').
+ligand('EFAVIRENZ').
+ligand('OSELTAMIVIR').
+ligand('TOCILIZUMAB').
+ligand('ECULIZUMAB').
+ligand('IVERMECTIN').
+ligand('NITAZOXANIDE').
+ligand('PEPTIDES').
+ligand('MOLNUPIRAVIR').
+ligand('NUCLEOSIDES').
+ligand('POLYMERS').
+ligand('POLYSACCHARIDES').
+ligand('TERPENES').
+ligand('ALKALOIDS').
+ligand('FLAVONOIDS').
+ligand('POVIDONE').
+ligand('OILS VOLATILE').
+ligand('POLYAMINES').
+ligand('FREE RADICALS').
+ligand('REACTIVE OXYGEN SPECIES').
+ligand('ARSENIC DISULFIDE').
+ligand('MONOOXYETHYLENE TRIMETHYLOLPROPANE TRISTEARATE').
+ligand('ETHIDIUM HOMODIMER').
+ligand('BENZYLOXYCARBONYLVALYL-ALANYL-ASPARTYL FLUOROMETHYL KETONE').
+ligand('GUANOSINE TRIPHOSPHATE').
+ligand('LIPOPOLYSACCHARIDES').
+ligand('GLYCOGEN').
+ligand('UMIFENOVIR').
+ligand('TEICOPLANIN').
+ligand('DOXYCYCLINE').
+ligand('DEXAMETHASONE').
+ligand('MICA').
+ligand('TRINITROBENZENESULFONIC ACID').
+ligand('CADMIUM').
+ligand('CADMIUM CHLORIDE').
+ligand('CHLORIDES').
+ligand('PYRAZOLANTHRONE').
+ligand('VERDINEXOR').
+ligand('MORIN').
+ligand('BARICITINIB').
+ligand('TRIGLYCERIDES').
+ligand('CHOLESTEROL').
+ligand('GLUCOSE').
+ligand('SELINEXOR').
+ligand('BENZYLOXYCARBONYLTYROSYL-VALYL-ALANYL-ASPARTIC ACID FLUOROMETHYL KETONE').
+ligand('AVERMECTIN B(1)A').
+ligand('AVERMECTIN').
+ligand('FLUORESCEIN-5-ISOTHIOCYANATE').
+ligand('ATORVASTATIN').
+ligand('POLY I-C').
+ligand('GELDANAMYCIN').
+ligand('CHOLECALCIFEROL').
+ligand('CALCIPOTRIENE').
+ligand('SALTS').
+ligand('CELLULOSE').
+ligand('PECTINS').
+ligand('LIGNIN').
+ligand('4-OCTYL ITACONATE').
+ligand('ITACONIC ACID').
+ligand('CYSTEINE').
+ligand('CEFAZOLIN').
+ligand('DARIFENACIN').
+ligand('DAPI').
+ligand('IMATINIB MESYLATE').
+ligand('OLIGONUCLEOTIDES ANTISENSE').
+ligand('CAMPTOTHECIN').
+ligand('BROMODEOXYURIDINE').
+ligand('HYDROGEN PEROXIDE').
+ligand('1-(CARBOXYMETHYLTHIO)TETRADECANE').
+ligand('FATTY ACIDS').
+ligand('BUSULFAN').
+ligand('ADENOSINE TRIPHOSPHATE').
+ligand('DIGITONIN').
+ligand('MITOMYCIN').
+ligand('SUGARS').
+ligand('N-METHYLASPARTATE').
+ligand('PROTACTINIUM').
+ligand('MELATONIN').
+ligand('INDOLAMINE').
+ligand('CYCLOHEXIMIDE').
+ligand('CISPLATIN').
+ligand('2-(MORPHOLIN-4-YL)BENZO(H)CHROMEN-4-ONE').
+ligand('VITAMIN D').
+ligand('PARICALCITOL').
+ligand('DISULFIRAM').
+ligand('N-DESMETHYLSTOBADINE').
+ligand('INOSINE MONOPHOSPHATE').
+ligand('QUINOLONES').
+ligand('AMINOGLYCOSIDES').
+ligand('TRIMETHOPRIM').
+ligand('ARSENIC').
+ligand('COPPER').
+ligand('SILVER').
+ligand('TIGECYCLINE').
+ligand('ORIDONIN').
+ligand('FRUCTOSE-1 6-DIPHOSPHATE').
+ligand('VEMURAFENIB').
+ligand('INCB057643').
+ligand('XAV939').
+ligand('SUCROSE').
+ligand('GEMCITABINE').
+ligand('PHOSPHATES').
+ligand('PHENCYCLIDINE').
+ligand('PHOSPHATIDYLINOSITOL 4 5-DIPHOSPHATE').
+ligand('TRICHOSTATIN A').
+ligand('2-(2-AMINO-3-METHOXYPHENYL)-4H-1-BENZOPYRAN-4-ONE').
+ligand('LEPTOMYCIN B').
+ligand('COCAINE').
+ligand('DOPAMINE').
+ligand('MARAVIROC').
+ligand('6-METHYLADENINE').
+ligand('ADENOSINE').
+ligand('VICRIVIROC').
+ligand('TYROSINE').
+ligand('RAP-103').
+ligand('D-ALA-PEPTIDE T-AMIDE').
+ligand('GLUTAMIC ACID').
+ligand('ACRIFLAVINE').
+ligand('VINDESINE').
+ligand('AMIODARONE').
+ligand('SODIUM DODECYL SULFATE').
+ligand('ZINC HYDROXIDE').
+ligand('DIMETHYLACETAMIDE').
+ligand('TYRAMINE-DEOXYSORBITOL').
+ligand('N-METHYLPYRROLIDONE').
+ligand('ALKANESULFONATES').
+ligand('IODINE').
+ligand('PHOSPHORUS-32').
+ligand('CARBON-14').
+ligand('URIDINE DIPHOSPHATE GLUCOSE').
+ligand('FATTY ACIDS MONOUNSATURATED').
+ligand('FATTY ACIDS UNSATURATED').
+ligand('ARACHIDONIC ACID').
+ligand('STEARIC ACID').
+ligand('ALCOHOLS').
+ligand('HYDROGEN').
+ligand('DOLUTEGRAVIR').
+ligand('TENOFOVIR').
+ligand('TENOFOVIR ALAFENAMIDE').
+ligand('PHENOL').
+ligand('ANTHOCYANINS').
+ligand('2 2\'-DIPICOLYLAMINE').
+ligand('RHENIUM').
+ligand('PLATINUM').
+ligand('SULFHYDRYL COMPOUNDS').
+ligand('MALEIMIDE').
+ligand('TRIMETHOPRIM SULFAMETHOXAZOLE DRUG COMBINATION').
+ligand('MATRIX-M').
+ligand('BILE ACIDS AND SALTS').
+ligand('DEOXYCHOLIC ACID').
+ligand('PEMBROLIZUMAB').
+ligand('LENVATINIB').
+ligand('THEASINENSIN A').
+ligand('ISOLEVUGLANDIN').
+ligand('BORTEZOMIB').
+ligand('PR-957').
+ligand('OXYGEN').
+ligand('IBALIZUMAB').
+ligand('FOSTEMSAVIR').
+ligand('INOSINE').
+ligand('DEOXYURIDINE TRIPHOSPHATE').
+ligand('CHOLINE').
+ligand('AMINO ACIDS').
+ligand('CENICRIVIROC').
+ligand('2-(4-MORPHOLINYL)-8-PHENYL-4H-1-BENZOPYRAN-4-ONE').
+ligand('WORTMANNIN').
+ligand('HEPARIN').
+ligand('CYCLOPHOSPHAMIDE').
+ligand('TRYPTOPHAN').
+ligand('POLYPHENOLS').
+ligand('PRAVASTATIN').
+ligand('DISULFIDES').
+ligand('PEPTIDES CYCLIC').
+ligand('ASPARTIC ACID').
+ligand('ARGININE').
+ligand('MEC PROTOCOL 1').
+ligand('BENZYLOXYCARBONYLLEUCYL-LEUCYL-LEUCINE ALDEHYDE').
+ligand('TAK 779').
+ligand('IMIQUIMOD').
+ligand('3-(3-AMINO-3-CARBOXYPROPYL)URIDINE').
+ligand('NITROSAMINES').
+ligand('NITRITES').
+ligand('SULFANILAMIDE').
+ligand('SODIUM NITRITE').
+ligand('DIMETHYLNITROSAMINE').
+ligand('N-NITROSOPIPERIDINE').
+ligand('DIETHYLNITROSAMINE').
+ligand('N-NITROSOPYRROLIDINE').
+ligand('N-NITROSOMORPHOLINE').
+ligand('N-NITROSOTHIAZOLIDINE').
+ligand('MINERAL OIL').
+ligand('DRINKING WATER').
+ligand('N-NITROSO(DI-N-PROPYL)AMINE').
+ligand('DIBUTYLNITROSAMINE').
+ligand('CERULETIDE').
+ligand('CURDLAN').
+ligand('5-CHLOROQUINOXALINE-2-SULFANILAMIDE').
+ligand('ACETYLCYSTEINE').
+ligand('TABERSONINE').
+ligand('PLERIXAFOR').
+ligand('MAVORIXAFOR').
+ligand('LENALIDOMIDE').
+ligand('POMALIDOMIDE').
+ligand('DARATUMUMAB').
+ligand('DIPHOSPHONATES').
+ligand('DENOSUMAB').
+ligand('BKT140').
+ligand('SIVELESTAT').
+ligand('CANAKINUMAB').
+ligand('PREGNA-4 17-DIENE-3 16-DIONE').
+ligand('4-FLUOROBENZOYL-TN-14003').
+ligand('CTCE-9908').
+ligand('SESQUITERPENES').
+ligand('LY2510924').
+ligand('REACTIVE NITROGEN SPECIES').
+ligand('ZANUBRUTINIB').
+ligand('IBRUTINIB').
+ligand('TRITIUM').
+ligand('PEROXYNITROUS ACID').
+ligand('3-NITROTYROSINE').
+ligand('RESVERATROL').
+ligand('BLEOMYCIN').
+ligand('CARBOHYDRATES').
+ligand('TACROLIMUS').
+ligand('METFORMIN').
+ligand('DIGITOXIN').
+ligand('CETUXIMAB').
+ligand('CLOMIPRAMINE').
+ligand('BUFALIN').
+ligand('5-ETHYNYL-2\'-DEOXYURIDINE').
+ligand('HONOKIOL').
+ligand('SODIUM CHLORIDE').
+ligand('METHIONINE').
+ligand('CYTARABINE').
+ligand('SEPHAROSE').
+ligand('PALMITATES').
+ligand('CARBON DIOXIDE').
+ligand('NITROGEN').
+ligand('CARDIOLIPINS').
+ligand('BLOOD GLUCOSE').
+ligand('8-HYDROXY-2\'-DEOXYGUANOSINE').
+ligand('PREDNISONE').
+ligand('NAD').
+ligand('STEROIDS').
+ligand('CARBON').
+ligand('PYRUVIC ACID').
+ligand('3 4-METHYLENEDIOXYAMPHETAMINE').
+ligand('GLUTATHIONE').
+ligand('RUXOLITINIB').
+ligand('FEDRATINIB').
+ligand('4(2\'-AMINOETHYL)AMINO-1 8-DIMETHYLIMIDAZO(1 2-A)QUINOXALINE').
+ligand('11-(2-PYRROLIDIN-1-YLETHOXY)-14 19-DIOXA-5 7 26-TRIAZATETRACYCLO(19.3.1.1(2 6).1(8 12))HEPTACOSA-1(25) 2(26) 3 5 8 10 12(27) 16 21 23-DECAENE').
+ligand('TUNICAMYCIN').
+ligand('POLYGLUTAMINE').
+ligand('1 4-BDPOB').
+ligand('METHOTREXATE').
+ligand('FOLIC ACID').
+ligand('5-METHYLTETRAHYDROFOLATE').
+ligand('3-METHYL-2-(METHYLAMINO)PENTANOIC ACID').
+ligand('PHOSPHATIDYLSERINES').
+ligand('DEXTRAN SULFATE').
+ligand('PHENOBARBITAL').
+ligand('ALPHA-HYDROXYGLUTARATE').
+ligand('ALPHA-KETOBUTYRIC ACID').
+ligand('3-HYDROXYANTHRANILIC ACID').
+ligand('FUMARIC ACID').
+ligand('LEUCINE').
+ligand('GLUTATHIONE DISULFIDE').
+ligand('POTASSIUM').
+ligand('TRICARBOXYLIC ACIDS').
+ligand('PENTOSEPHOSPHATES').
+ligand('HISTIDINE').
+ligand('PURINE').
+ligand('OLIGOPEPTIDES').
+ligand('POLY-N-ACETYL-1-6-GLUCOSAMINE').
+ligand('FERRIC OXIDE').
+ligand('TECHNETIUM').
+ligand('PALMIDROL').
+ligand('MORPHINE').
+ligand('GABAPENTIN').
+ligand('FORMALDEHYDE').
+ligand('GW 6471').
+ligand('NALOXONE').
+ligand('VITAMIN B 6').
+ligand('MALONDIALDEHYDE').
+ligand('CARYOPHYLLENE OXIDE').
+ligand('MITOXANTRONE').
+ligand('IRINOTECAN').
+ligand('SORAFENIB').
+ligand('FLUOROURACIL').
+ligand('OXALIPLATIN').
+ligand('COPPER-64').
+ligand('A-TRISACCHARIDE').
+ligand('PYRACLOFOS').
+ligand('GLUTARAL').
+ligand('NANDROLONE').
+ligand('NANDROLONE DECANOATE').
+ligand('AG 490').
+ligand('DEUCRAVACITINIB').
+ligand('BISBENZIMIDE ETHOXIDE TRIHYDROCHLORIDE').
+ligand('PROPIDIUM').
+ligand('ROMIDEPSIN').
+ligand('VORINOSTAT').
+ligand('RESMINOSTAT').
+ligand('DOXORUBICIN').
+ligand('ETOPOSIDE').
+ligand('PHOSPHOLIPIDS').
+ligand('HALOPERIDOL').
+ligand('NIACINAMIDE').
+ligand('STREPTOZOCIN').
+ligand('SODIUM').
+ligand('2-(4-MORPHOLINO)ETHYL-1-PHENYLCYCLOHEXANE-1-CARBOXYLATE').
+ligand('PRAMIPEXOLE').
+ligand('AMINES').
+ligand('N-SUCCINIMIDYL 8-((4\'-FLUOROBENZYL)AMINO)SUBERATE').
+ligand('CARBODIIMIDES').
+ligand('ETHYLENE DICHLORIDE').
+ligand('SEROTONIN').
+ligand('PENTETIC ACID').
+ligand('MATUZUMAB').
+ligand('INDIUM-111').
+ligand('POLYCHLOROTERPHENYL COMPOUNDS').
+ligand('LATEX').
+ligand('PROCAINE').
+ligand('SULFADIAZINE').
+ligand('SAPONINS').
+ligand('PERINDOPRIL').
+ligand('N-ACETYLNEURAMINIC ACID').
+ligand('BARIUM CHLORIDE').
+ligand('GENISTEIN').
+ligand('ESTRADIOL').
+ligand('5-HYDROXY-3-(2-HYDROXYETHYL)INDOLE').
+ligand('CHOLIC ACID').
+ligand('12-HYDROXY-5 8 10 14-EICOSATETRAENOIC ACID').
+ligand('CP PROTOCOL').
+ligand('INDOLE').
+ligand('GLYCYLPHENYLALANINE').
+ligand('ERGOTHIONEINE').
+ligand('CANDESARTAN').
+ligand('NIRMATRELVIR').
+ligand('RITONAVIR').
+ligand('1 2-OLEOYLPHOSPHATIDYLCHOLINE').
+ligand('1 2-DISTEAROYLLECITHIN').
+ligand('BENZOYLCARBONYL-ASPARTYL-GLUTAMYL-VALYL-ASPARTYL-FLUOROMETHYL KETONE').
+ligand('DASATINIB').
+ligand('SIROLIMUS').
+ligand('EVEROLIMUS').
+ligand('QUERCETIN').
+ligand('ENTRECTINIB').
+ligand('NILOTINIB').
+ligand('CONIVAPTAN').
+ligand('4-METHYL-N-(3-(4-METHYLIMIDAZOL-1-YL)-5-TRIFLUOROMETHYLPHENYL)-3-(4-PYRAZIN-2-YLPYRIMIDIN-2-YLAMINO)BENZAMIDE').
+ligand('VENETOCLAX').
+ligand('SINCALIDE').
+ligand('ALUMINUM').
+ligand('ALUMINUM CHLORIDE').
+ligand('PROGESTERONE').
+ligand('THYROTROPIN').
+ligand('THYROXINE').
+ligand('TRIIODOTHYRONINE').
+ligand('PROPYLTHIOURACIL').
+ligand('TALAZOPARIB').
+ligand('VANILLIN').
+ligand('POLOXAMER').
+ligand('AMPHOTERICIN B').
+ligand('LIPOSOMAL AMPHOTERICIN B').
+ligand('4-METHYLCATECHOL').
+ligand('SUGIOL').
+ligand('EUGENOL').
+ligand('ACETOVANILLONE').
+ligand('OLEIC ACID').
+ligand('SUPEROXIDES').
+ligand('THORIUM').
+ligand('PERIODIC ACID').
+ligand('KYNURENIC ACID').
+ligand('INDOLE-3-CARBALDEHYDE').
+ligand('N-((1S 2R)-2-(4-BROMO-2-(METHYLCARBAMOYL)-6-NITRO-ANILINO)CYCLOHEXYL)ISOQUINOLINE-4-CARBOXAMIDE').
+ligand('ENSITRELVIR').
+ligand('OLIGONUCLEOTIDES').
+ligand('THREONINE').
+ligand('BIOTIN').
+ligand('CHROMIUM-51').
+ligand('CHROMIUM').
+ligand('1 1 1-TRIFLUORO-2-(4-(1H-PYRAZOL-1-YL)PHENYL)-3-(4-((1-(TRIFLUOROMETHYL)CYCLOPROPYL)METHYL)-1H-IMIDAZOL-2-YL)PROPAN-2-OL').
+ligand('BANTAG-1').
+ligand('LUMINOL').
+ligand('LEVAMISOLE').
+ligand('SELENIUM').
+ligand('HYDROXYPROLINE').
+ligand('GLYCOSAMINOGLYCANS').
+ligand('CALPEPTIN').
+ligand('PENTOBARBITAL').
+ligand('ISOPROPYL THIOGALACTOSIDE').
+ligand('THYMIC HUMORAL FACTOR GAMMA 2').
+ligand('GLYCYLPROLINE').
+ligand('LYSINE').
+ligand('PHENYLALANINE').
+ligand('DIPEPTIDES').
+ligand('PHENYLALANYLLEUCINE').
+ligand('PHOSPHORAMIDON').
+ligand('TETRAHYDROFURAN').
+ligand('LOSARTAN').
+ligand('LISINOPRIL').
+ligand('1 25-DIHYDROXYVITAMIN D').
+ligand('25-HYDROXYVITAMIN D').
+ligand('SELENOMETHIONINE').
+ligand('CORTICOSTERONE').
+ligand('HELIUM').
+ligand('GINKGOLIC ACID').
+ligand('LINIFANIB').
+ligand('SITRAVATINIB').
+ligand('NIVOLUMAB').
+ligand('NSC 74859').
+ligand('TOFACITINIB').
+ligand('2-HYDROXYPROPYL-BETA-CYCLODEXTRIN').
+ligand('CALCIUM PHOSPHATE').
+ligand('ALIZARIN').
+ligand('JUGLONE').
+ligand('FATTY ACIDS VOLATILE').
+ligand('SARIN').
+ligand('ATROPINE').
+ligand('TRIMEDOXIME').
+ligand('OBIDOXIME CHLORIDE').
+ligand('N N\'-MONOMETHYLENEBIS(PYRIDINIUMALDOXIME)').
+ligand('SOMAN').
+ligand('PYRIDOSTIGMINE BROMIDE').
+ligand('DIAZEPAM').
+ligand('TRIHEXYPHENIDYL').
+ligand('BENACTYZINE').
+ligand('LITHIUM CHLORIDE').
+ligand('MANNICH BASES').
+ligand('NC 1153').
+ligand('TETRADECANOYLPHORBOL ACETATE').
+ligand('IONOMYCIN').
+ligand('WOGONIN').
+ligand('CELECOXIB').
+ligand('APREMILAST').
+ligand('AMITRIPTYLINE').
+ligand('CERAMIDES').
+ligand('3-DEOXYSAPPANCHALCONE').
+ligand('C-PEPTIDE').
+ligand('DIHYDROARTEANNUIN').
+ligand('ARTEMISININ').
+ligand('PF-06651600').
+ligand('WHI P131').
+ligand('OXAZOLONE').
+ligand('MIFEPRISTONE').
+ligand('HYDROCORTISONE').
+ligand('CORTISONE').
+ligand('NOREPINEPHRINE').
+ligand('HEMATOXYLIN').
+ligand('3-(4 5-DIMETHYL-2-THIAZOLYL)-2 5-DIPHENYL-2H-TETRAZOLIUM BROMIDE').
+ligand('FLAVIPIN').
+ligand('AZOXYMETHANE').
+ligand('PEFICITINIB').
+ligand('ACID RED 87').
+ligand('WHI P180').
+ligand('THIOACETAMIDE').
+ligand('WHI P154').
+ligand('AMOXICILLIN-POTASSIUM CLAVULANATE COMBINATION').
+ligand('MONOBACTAMS').
+ligand('ATEZOLIZUMAB').
+ligand('MONTANIDE ISA 51').
+ligand('POLY A').
+ligand('CARBAMAZEPINE').
+ligand('FLUDARABINE').
+ligand('CU-CPT22').
+ligand('HEME').
+ligand('HEMIN').
+ligand('CHLOROFORM').
+ligand('POLYOL').
+ligand('ETHYLENE GLYCOL').
+ligand('2 3-BUTYLENE GLYCOL').
+ligand('GLYCEROL').
+ligand('PROPYLENE GLYCOL').
+ligand('AGAR').
+ligand('PHORBOL ESTERS').
+ligand('HYALURONIC ACID').
+ligand('PYRIMIDINE').
+ligand('5-(6)-CARBOXYFLUORESCEIN DIACETATE SUCCINIMIDYL ESTER').
+ligand('ABACAVIR').
+ligand('LAMIVUDINE').
+ligand('NEOPTERIN').
+ligand('IPOMOEASSIN F').
+ligand('TITANIUM').
+ligand('PROCHLORAZ').
+ligand('SPHINGOSINE 1-PHOSPHATE').
+ligand('PORPHYRINS').
+ligand('DIHYDROERGOTAMINE').
+ligand('ERGOTAMINE').
+ligand('BISDEQUALINIUM').
+ligand('MIDOSTAURIN').
+ligand('TEMOPORFIN').
+ligand('TIRILAZAD').
+ligand('PHENYTOIN').
+ligand('MONALIZUMAB').
+ligand('PARAFFIN').
+ligand('PHOSPHOPEPTIDES').
+ligand('SULFAMETHOXAZOLE').
+ligand('OXCARBAZEPINE').
+ligand('LAMOTRIGINE').
+ligand('ALLOPURINOL').
+ligand('ACID CITRATE DEXTROSE').
+ligand('4-(CYCLOPROPYLAMINO)-2-((4-(4-(ETHYLSULFONYL)PIPERAZIN-1-YL)PHENYL)AMINO)PYRIMIDINE-5-CARBOXAMIDE').
+ligand('BERBERINE').
+ligand('FORMIC ACID').
+ligand('AZACITIDINE').
+ligand('TEBUTHIURON').
+ligand('SARILUMAB').
+ligand('VILOBELIMAB').
+ligand('GALLOCATECHOL').
+ligand('ACETONITRILE').
+ligand('RITUXIMAB').
+ligand('UPADACITINIB').
+ligand('GROWTH HORMONE').
+ligand('DECITABINE').
+ligand('GLYCATION END PRODUCTS ADVANCED').
+ligand('CARFILZOMIB').
+ligand('DELANZOMIB').
+ligand('DOCETAXEL').
+ligand('EPOXOMICIN').
+ligand('MLN2238').
+ligand('IXAZOMIB').
+ligand('NEDAPLATIN').
+ligand('EPIRUBICIN').
+ligand('CARBOPLATIN').
+ligand('PACLITAXEL').
+ligand('GUANINE').
+ligand('URIDINE').
+ligand('URANIUM').
+ligand('ADENINE').
+ligand('S-ADENOSYLMETHIONINE').
+ligand('CURCUMIN').
+ligand('CHLORPROMAZINE').
+ligand('SALVIANOLIC ACID B').
+ligand('PERVANADATE').
+ligand('THALIDOMIDE').
+ligand('FLAVONOLS').
+ligand('KYNURENINE').
+ligand('FUCOSE').
+ligand('DINOPROSTONE').
+ligand('GLPG0634').
+ligand('CYANIDIN').
+ligand('PYOCYANINE').
+ligand('LUTEOLIN').
+ligand('OKADAIC ACID').
+ligand('4-METHYL-N1-(3-PHENYLPROPYL)BENZENE-1 2-DIAMINE').
+ligand('METHYSTICIN').
+ligand('2-((2-(1H-PYRROLO(2 3-B)PYRIDIN-3-YL)PYRIMIDIN-4-YL)AMINO)-2-METHYL-N-(2 2 2-TRIFLUOROETHYL)BUTANAMIDE').
+ligand('SYRINGIC ACID').
+ligand('METHYL CELLOSOLVE').
+ligand('KETAMINE').
+ligand('NALTREXONE').
+ligand('ALEMTUZUMAB').
+ligand('BAICALEIN').
+ligand('CEFCLIDIN').
+ligand('CEFTAZIDIME').
+ligand('CEFPIROME').
+ligand('CEFEPIME').
+ligand('PIPERACILLIN').
+ligand('AZTREONAM').
+ligand('CEFOZOPRAN').
+ligand('CEFTRIAXONE').
+ligand('METHICILLIN').
+ligand('TAZOBACTAM').
+ligand('SEPHADEX').
+ligand('2-CYANO-3-HYDROXY-N-(4-(TRIFLUOROMETHYL)PHENYL)-2-HEPTEN-6-YNAMIDE').
+ligand('LEFLUNOMIDE').
+ligand('FINGOLIMOD HYDROCHLORIDE').
+ligand('CEFOTAXIME').
+ligand('ORGANOPHOSPHONATES').
+ligand('SERINE').
+ligand('NATALIZUMAB').
+ligand('ANGUSTOLINE').
+ligand('ANGUSTIDINE').
+ligand('CORYNOXINE').
+ligand('CORYNOXEINE').
+ligand('RHYNCOPHYLLINE').
+ligand('HIRSUTINE').
+ligand('CORDYCEPIN').
+ligand('N6-(2-HYDROXYETHYL)ADENOSINE').
+ligand('N(6) N(6)-DIMETHYLADENOSINE').
+ligand('URIDINE MONOPHOSPHATE').
+ligand('PREDNISOLONE').
+ligand('METHIMAZOLE').
+ligand('DEMETHYLZEYLASTERAL').
+ligand('R333').
+ligand('DACLIZUMAB').
+ligand('KT-18618').
+ligand('FURA-2').
+ligand('INOSITOL 1 4 5-TRISPHOSPHATE').
+ligand('THAPSIGARGIN').
+ligand('IDELALISIB').
 ligand('LICOPYRANOCOUMARIN').
 ligand('GLYCYROL').
 ligand('UREA').
-ligand('HYDROXYCHLOROQUINE').
-ligand('MARAVIROC').
-ligand('QUERCETIN').
-ligand('SORAFENIB').
-ligand('NAD').
-ligand('ARSENIC TRIOXIDE').
-ligand('TACROLIMUS').
-ligand('SESAMIN').
-ligand('DOXORUBICIN').
-ligand('ARSENIC').
-ligand('CYCLOPHOSPHAMIDE').
-ligand('COENZYME Q10').
-ligand('6-METHYLADENINE').
-ligand('TINOSTAMUSTINE').
-ligand('METHOTREXATE').
-ligand('POLYPHENOLS').
-ligand('SIROLIMUS').
-ligand('ITACONIC ACID').
-ligand('USTEKINUMAB').
-ligand('FENOFIBRATE').
-ligand('LOPINAVIR-RITONAVIR DRUG COMBINATION').
-ligand('AZITHROMYCIN').
-ligand('ADAMANTANE').
-ligand('DIACEREIN').
-ligand('RHEIN').
-ligand('ALCOHOLS').
-ligand('TOCILIZUMAB').
-ligand('SALMETEROL XINAFOATE').
-ligand('BEVACIZUMAB').
-ligand('NANOTUBES CARBON').
-ligand('NIRMATRELVIR').
-ligand('NUCLEOTIDES').
-ligand('INFLIXIMAB').
-ligand('POVIDONE').
+ligand('TECOVIRIMAT').
+ligand('SITAGLIPTIN PHOSPHATE').
+ligand('GAMMA-CYCLODEXTRIN').
+ligand('BROMOHYDRIN PYROPHOSPHATE').
+ligand('ZOLEDRONIC ACID').
+ligand('CESIUM').
+ligand('CESIUM CHLORIDE').
+ligand('CARYOPHYLLENE').
+ligand('PHYTOL').
+ligand('BETA-ELEMENE').
+ligand('OILS').
+ligand('QUINONE').
 ligand('PIRFENIDONE').
-ligand('ACETYLCYSTEINE').
+ligand('4-(BENZYLAMINO)-2-((2-(3-CHLORO-4-HYDROXYPHENYL)ETHYL)AMINO)PYRIMIDINE-5-CARBOXAMIDE').
+ligand('SAIKOSAPONIN D').
+ligand('TRITERPENES').
+ligand('GLUCOSIDES').
+ligand('NEZULCITINIB').
+ligand('RAMUCIRUMAB').
+ligand('FLUOROQUINOLONES').
+ligand('OFLOXACIN').
+ligand('ISONIAZID').
+ligand('RIFAMPIN').
+ligand('ETHAMBUTOL').
+ligand('LINEZOLID').
+ligand('AMIKACIN').
+ligand('TRETINOIN').
+ligand('VALPROIC ACID').
+ligand('SILICON DIOXIDE').
+ligand('CAPTAX').
+ligand('GRAPHITE').
+ligand('URANYL ACETATE').
+ligand('THIOFLAVIN T').
+ligand('CONGO RED').
+ligand('STA-21').
+ligand('PHOSPHOTYROSINE').
+ligand('ABROCITINIB').
+ligand('USTEKINUMAB').
+ligand('NITROFURANTOIN').
+ligand('BARIUM').
+ligand('L 685458').
+ligand('SECUKINUMAB').
+ligand('ELOTUZUMAB').
+ligand('HYDROGEN SULFIDE').
+ligand('GOLD').
+ligand('THEAFLAVIN').
+ligand('PF 956980').
+ligand('CURCUMOL').
+ligand('BISBENZIMIDAZOLE').
+ligand('ZM39923').
+ligand('PENTOSTATIN').
+ligand('DIMETHYL SULFOXIDE').
+ligand('AZATHIOPRINE').
+ligand('CARBON MONOXIDE').
+ligand('ADALIMUMAB').
+ligand('LIPOPOLYSACCHARIDE A').
+ligand('PYRIMIDINE-4 6-DIAMINE').
+ligand('VITAMIN K 2').
+ligand('ADENOSINE 5\'-PHOSPHOROTHIOATE').
+ligand('POLYLACTIC ACID-POLYGLYCOLIC ACID COPOLYMER').
+ligand('INCOMPLETE FREUND\'S ADJUVANT').
+ligand('TRYPTAMINES').
+ligand('IONS').
+ligand('POLYCYCLIC AROMATIC HYDROCARBONS').
+ligand('BENZO(A)PYRENE').
+ligand('OCTADECANE').
+ligand('ZINC').
+ligand('N-(1 2 3 5 6 7-HEXAHYDRO-S-INDACEN-4-YLCARBAMOYL)-4-(2-HYDROXY-2-PROPANYL)-2-FURANSULFONAMIDE').
+ligand('GSK 1363089').
+ligand('SNX 2112').
+ligand('2-(1-(7-METHYL-2-MORPHOLIN-4-YL-4-OXO-4H-PYRIDO(1 2-A)PYRIMIDIN-9-YL)ETHYLAMINO)BENZOIC ACID').
+ligand('2-(2 6-DIMETHYLMORPHOLIN-4-YL)-N-(5-(6-MORPHOLIN-4-YL-4-OXO-4H-PYRAN-2-YL)-9H-THIOXANTHEN-2-YL)ACETAMIDE').
+ligand('PEVONEDISTAT').
+ligand('4-((1-BUTYL-3-PHENYLUREIDO)METHYL)-N-HYDROXYBENZAMIDE').
+ligand('MINOXIDIL').
+ligand('IVARMACITINIB').
+ligand('DUPILUMAB').
+ligand('TRALOKINUMAB').
 ligand('PF-06700841').
-ligand('BERBERINE').
-ligand('4-OCTYL ITACONATE').
-ligand('CURIUM').
-ligand('PYRROLIDONECARBOXYLIC ACID').
+ligand('ROPSACITINIB').
+ligand('TITANOCENE').
+ligand('FLUORODEOXYGLUCOSE F18').
+ligand('TITANIUM DIOXIDE').
+ligand('METAPERIODATE').
+ligand('EGTAZIC ACID').
+ligand('1 4-BENZOQUINONE GUANYLHYDRAZONE THIOSEMICARBAZONE').
+ligand('MELPHALAN').
+ligand('IDARUBICIN').
+ligand('N-ACETYLMELPHALAN').
+ligand('HISTAMINE').
+ligand('RALOXIFENE HYDROCHLORIDE').
+ligand('LY 117018').
+ligand('IFOSFAMIDE').
+ligand('FLUCONAZOLE').
+ligand('COENZYME Q10').
+ligand('SEVOFLURANE').
+ligand('CORN OIL').
+ligand('QUIL A').
+ligand('3-METHYLADENINE').
+ligand('ALUMINUM HYDROXIDE').
+ligand('MALTODEXTRIN').
+ligand('ACETATES').
+ligand('ISOMALTOSE').
+ligand('AMIDES').
+ligand('BENZOATES').
+ligand('ADAMANTANE').
+ligand('ANDROGRAPHOLIDE').
+ligand('LACTIC ACID').
+ligand('N-ACETYLASPARTATE').
+ligand('MELANINS').
+ligand('POLYCHLORINATED BIPHENYLS').
+ligand('CALCIUM CARBONATE').
+ligand('4-BENZYL-2-METHYL-1 2 4-THIADIAZOLIDINE-3 5-DIONE').
+ligand('CHITOSAN').
+ligand('CLEMASTINE').
+ligand('CHONDROITIN SULFATES').
+ligand('CRYPTOTANSHINONE').
+ligand('AMPHETAMINE').
+ligand('SODIUM HYDROXIDE').
+ligand('NICOTINAMIDE MONONUCLEOTIDE').
+ligand('LIPID PEROXIDES').
+ligand('PLX5622').
+ligand('MONOBENZONE').
+ligand('NUEZHENIDE').
+ligand('CHITIN').
+ligand('BENZYLOXYCARBONYL-VALYL-ALANYL-ASPARTYL-FLUOROMETHANE').
+ligand('ALUMINUM OXIDE').
+ligand('INDOMETHACIN').
+ligand('DEOXYGLUCOSE').
+ligand('BILIRUBIN').
+ligand('POLYETHYLENE GLYCOLS').
+ligand('AMINOPROPIONITRILE').
+ligand('FLUOXETINE').
+ligand('MANGANESE').
+ligand('CHLORINE').
+ligand('AZD8797').
+ligand('ZYMOSAN').
+ligand('CLODRONIC ACID').
+ligand('VITAMIN A').
+ligand('PHENETHYL ISOTHIOCYANATE').
+ligand('TRIOLEIN').
+ligand('N-NITROSODIETHANOLAMINE').
+ligand('2-AMINO-6 7 8 9-TETRAHYDRO-9-HYDROXYPYRIDO(2 1-F)PURINE-4(3H)-ONE').
+ligand('IMIDAZOLE').
+ligand('C-1 N-PDGU').
+ligand('2-BUTENAL').
+ligand('ALPHA-ACETOXY-N-NITROSOPYRROLIDINE').
+ligand('1 N(2)-PROPANODEOXYGUANOSINE').
+ligand('N\'-NITROSONORNICOTINE').
+ligand('4-(N-METHYL-N-NITROSAMINO)-1-(3-PYRIDYL)-1-BUTANONE').
+ligand('NITROSOPROLINE').
+ligand('AZAGUANINE').
+ligand('ACETONE').
+ligand('N\'-NITROSOANABASINE').
+ligand('N\'-NITROSOANATABINE').
+ligand('4-(METHYLNITROSAMINO)-1-(3-PYRIDYL)-1-BUTAN-1-OL').
+ligand('4-(METHYLNITROSOAMINO)-4-(3-PYRIDYL)-1-BUTANOL').
+ligand('4-(METHYLNITROSAMINO)-4-(3-PYRIDYL)BUTYRIC ACID').
+ligand('ASCORBIC ACID').
+ligand('VITAMIN E').
+ligand('PYRROLIDINE').
+ligand('NITROGEN DIOXIDE').
+ligand('METHAMPHETAMINE').
+ligand('OIL RED O').
+ligand('ALANINE').
+ligand('FLUORINE-18').
+ligand('68GA-PENTIXAFOR').
+ligand('REBLASTATIN').
+ligand('27-HYDROXYCHOLESTEROL').
+ligand('18-DEHYDROXYL-17-DEMETHOXYREBLASTATIN').
+ligand('PYROGALLOL-PHLOROGLUCINOL-6 6-BIECKOL').
+ligand('RIBOFLAVIN').
+ligand('BARDOXOLONE METHYL').
+ligand('UCB 35625').
+ligand('RS 504393').
+ligand('INCB3344').
+ligand('AZ 889').
+ligand('SB328437').
+ligand('AZD 5672').
+ligand('TAK-220').
+ligand('POLYHISTIDINE').
+ligand('NICKEL').
+ligand('VINCRISTINE').
+ligand('DINITROFLUOROBENZENE').
+ligand('GALACTOSE').
+ligand('DONEPEZIL').
+ligand('ICG 001').
+ligand('LYSOPHOSPHATIDYLCHOLINES').
+ligand('GLYCEROPHOSPHOLIPIDS').
+ligand('ZEARALENONE').
+ligand('DIMETHYL FUMARATE').
+ligand('FUMARATES').
+ligand('ISOPROTERENOL').
+ligand('BENZODIAZEPINES').
+ligand('BAOHUOSIDE I').
+ligand('1 2-DITHIOL-3-THIONE').
+ligand('GLUCANS').
+ligand('MORPHOLINE').
+ligand('CHALCONE').
+ligand('1-METHYL-4-PHENYL-1 2 3 6-TETRAHYDROPYRIDINE').
+ligand('NICOTINE').
+ligand('M-2 PROTOCOL').
+ligand('AFZELIN').
+ligand('APIGENIN').
+ligand('KAEMPFEROL').
+ligand('CAROTENOIDS').
+ligand('NIRMATRELVIR AND RITONAVIR DRUG COMBINATION').
+ligand('ACETYLCHOLINE').
+ligand('EPOPROSTENOL').
+ligand('THIOBARBITURIC ACID REACTIVE SUBSTANCES').
+ligand('MOXIDECTIN').
+ligand('FENBENDAZOLE').
+ligand('UREA NITRATE').
+ligand('PROSTAGLANDINS').
+ligand('EDOXUDIN').
+ligand('CEV REGIMEN').
+ligand('EVANS BLUE').
+ligand('TRIIODOTHYRONINE REVERSE').
+ligand('N-BROMOACETYL-3 3\' 5-TRIIODOTHYRONINE').
+ligand('DEHYDROEPIANDROSTERONE SULFATE').
+ligand('TESTOSTERONE ENANTHATE').
+ligand('THYMIDINE').
+ligand('METHANE').
+ligand('HYDROCHLORIC ACID').
 ligand('DEUTERIUM').
-ligand('ETOPOSIDE').
-ligand('POLY A').
-ligand('CARBAMAZEPINE').
-ligand('TRIMETHOPRIM SULFAMETHOXAZOLE DRUG COMBINATION').
-ligand('N-(2-AMINO-5-FLUOROBENZYL)-4-(N-(PYRIDINE-3-ACRYLYL)AMINOMETHYL)BENZAMIDE').
-ligand('ENSITRELVIR').
-ligand('MORPHINE').
-ligand('ULOCUPLUMAB').
-ligand('MSX-122').
+ligand('METHYL RADICAL').
+ligand('1 2-DIELAIDOYLPHOSPHATIDYLETHANOLAMINE').
+ligand('PEROXIDES').
+ligand('POLY T').
+ligand('POLY I').
+ligand('CARBONATES').
+ligand('KS I').
+ligand('BROMINE').
+ligand('ERGOSTEROL').
+ligand('STEROLS').
+ligand('SPHINGOLIPIDS').
+ligand('ISOLEUCINE').
+ligand('URIC ACID').
+ligand('FLAVONE ACETIC ACID').
+ligand('SODIUM FLUORIDE').
+ligand('DIPHENYLCYCLOPROPENONE').
+ligand('FLUORESCEIN').
+ligand('DIMETHYL SULFONE').
+ligand('6-HYDROXY-6-METHYL-3-HEPTANONE').
+ligand('2-(SEC-BUTYL)-4 5-DIHYDROTHIAZOLE').
+ligand('SUFENTANIL').
+ligand('REMIFENTANIL').
+ligand('GLUTAMINE').
+ligand('ALANYLGLUTAMINE').
+ligand('BLINATUMOMAB').
+ligand('TYRPHOSTINS').
+ligand('AG 127').
+ligand('OCRELIZUMAB').
+ligand('CYCLOPROPAPYRROLOINDOLE').
+ligand('4-NITROQUINOLINE-1-OXIDE').
+ligand('LIT-927').
+ligand('BMS 806').
+ligand('INDOLINE').
+ligand('INDAN').
+ligand('BNM-III-170').
+ligand('ASTRAGALOSIDE A').
+ligand('SIMUFILAM').
+ligand('TAMOXIFEN').
+ligand('POLYGLUTAMIC ACID').
+ligand('METHIONINE METHYL ESTER').
+ligand('CARBON-11 METHIONINE').
+ligand('(18F)FLUOROETHYLTYROSINE').
+ligand('TOZASERTIB').
+ligand('PYRAZINAMIDE').
+ligand('BENZENESULFONIC ACID').
+ligand('GAMMA-LINOLENIC ACID').
+ligand('JOM 6').
+ligand('GLYCINE').
+ligand('2 3-METHANOPHENYLALANINE').
+ligand('LIPOPEPTIDES').
+ligand('CILGAVIMAB AND TIXAGEVIMAB DRUG COMBINATION').
+ligand('POTASSIUM IODIDE').
+ligand('PROPRANOLOL').
+ligand('ZIDOVUDINE').
+ligand('IODINE-123').
+ligand('MUROMONAB-CD3').
+ligand('CHROMIC CHLORIDE').
+ligand('LEUCINE METHYL ESTER').
+ligand('TLR4 AGONIST G100').
+ligand('HOMOCITRULLINE').
+ligand('CYANATES').
+ligand('VANCOMYCIN').
+ligand('DANAZOL').
+ligand('VINCA ALKALOIDS').
+ligand('PENICILLAMINE').
+ligand('CIDOFOVIR').
+ligand('GANCICLOVIR').
+ligand('AFATINIB').
+ligand('ERLOTINIB HYDROCHLORIDE').
+ligand('EPIGALLOCATECHIN GALLATE').
+ligand('POLYACRYLAMIDE').
+ligand('SULFIDES').
+ligand('ICE').
+ligand('POLYETHYLENE').
+ligand('POLYSULFONE P 1700').
+ligand('HEXACHLOROBENZENE').
+ligand('CYCLODEXTRINS').
+ligand('BETADEX').
+ligand('CETRIMONIUM').
+ligand('ADENINE NUCLEOTIDES').
+ligand('IPILIMUMAB').
+ligand('FOTEMUSTINE').
+ligand('BEVACIZUMAB').
+ligand('MEDI3617').
+ligand('TREMELIMUMAB').
+ligand('AVELUMAB').
+ligand('VORICONAZOLE').
+ligand('ITRACONAZOLE').
+ligand('POSACONAZOLE').
+ligand('ISAVUCONAZOLE').
+ligand('ANIDULAFUNGIN').
+ligand('CASPOFUNGIN').
+ligand('MICAFUNGIN').
+ligand('FLUCYTOSINE').
+ligand('ECHINOCANDINS').
+ligand('AZOLES').
+ligand('OLIGOSACCHARIDES').
+ligand('MANNOSE').
+ligand('PERCHLORATE').
+ligand('ALPHA-GALACTOSYLCERAMIDE').
+ligand('METHYLSELENIC ACID').
+ligand('7-AMINOACTINOMYCIN D').
+ligand('TRYPAN BLUE').
+ligand('IMPORTAZOLE').
+ligand('PENTA').
+ligand('HEXAMETHYLENE BISACETAMIDE').
+ligand('PROSTRATIN').
+ligand('BENTAMAPIMOD').
+ligand('CATECHOLAMINES').
+ligand('THIODIGALACTOSIDE').
+ligand('ABACAVIR LAMIVUDINE DRUG COMBINATION').
+ligand('6-SULFO-LACNAC').
+ligand('Y 27632').
+ligand('PROLACTIN').
+ligand('NITRIC ACID').
+ligand('TRIPCHLOROLIDE').
+ligand('CHLOROPHYLL').
+ligand('SYBR GREEN I').
+ligand('TITANIUM SILICIDE').
+ligand('INCB054329').
+ligand('ITACITINIB').
+ligand('PO-2').
+ligand('ARGINYL-GLYCYL-ASPARTIC ACID').
+ligand('SERTRALINE').
+ligand('CPG-OLIGONUCLEOTIDE').
+ligand('ALUMINUM SULFATE').
+ligand('HESPERIDIN').
+ligand('6-TRIMETHYLSILYLTHIO-9-TRIMETHYLSILYLPURINE').
+ligand('STAVUDINE').
+ligand('L 656575').
+ligand('ME 1228').
+ligand('HRE 664').
+ligand('CLINDAMYCIN').
+ligand('PENICILLANIC ACID').
+ligand('CLAVULANIC ACID').
+ligand('SULBACTAM').
+ligand('6-ACETYLMETHYLENEPENICILLANIC ACID').
+ligand('CGP 31608').
+ligand('SULTAMICILLIN').
+ligand('CEFUROXIME').
+ligand('LINAMARIN').
+ligand('LOTAUSTRALIN').
+ligand('CARBON-13').
+ligand('TETRAZOLIUM SALTS').
+ligand('ARSENIC TRIOXIDE').
+ligand('GLUCOSAMINE').
+ligand('ICARITIN').
+ligand('AZO COMPOUNDS').
+ligand('BENZIDINE').
+ligand('ACETAMINOPHEN').
+ligand('N-ACETYL-4-BENZOQUINONEIMINE').
+ligand('HYDROGEN CYANIDE').
+ligand('PHENOLS').
+ligand('3-(4-METHYLPHENYLSULFONYL)-2-PROPENENITRILE').
+ligand('4-(4-FLUOROPHENYL)-2-(4-HYDROXYPHENYL)-5-(4-PYRIDYL)IMIDAZOLE').
+ligand('DINITROPHENYL-AMINOPROPYL-METHYLAMINE').
+ligand('CHLOROGENIC ACID').
+ligand('BENZENEBORONIC ACID').
+ligand('POLYLYSINE').
+ligand('SCHIFF BASES').
+ligand('TUNGSTEN').
+ligand('SODIUM ZIRCONIUM CYCLOSILICATE').
+ligand('4-PHENYLBUTYRIC ACID').
+ligand('T0901317').
+ligand('MHI-148').
+ligand('TOCOTRIENOL DELTA').
+ligand('ALDEHYDES').
+ligand('1-METHYLIMIDAZOLE').
+ligand('AMINO ALCOHOLS').
+ligand('2-CHLOROADENOSINE').
+ligand('BAY 60-6583').
+ligand('5-IODOTUBERCIDIN').
+ligand('N(6)-CYCLOPENTYLADENOSINE').
+ligand('2-(4-(2-CARBOXYETHYL)PHENETHYLAMINO)-5\'-N-ETHYLCARBOXAMIDOADENOSINE').
+ligand('3-IB-MECA').
+ligand('CYCLIC AMP').
+ligand('LEVETIRACETAM').
+ligand('BAYSILON').
+ligand('ORGANIC CHEMICALS').
+ligand('BISPHENOL A').
+ligand('1-(2-(DODECYLOXY)ETHYL)PYRROLIDINE HYDROCHLORIDE').
+ligand('MERCURY').
+ligand('OZONE').
+ligand('1-(1-(3-(METHYLSULFONYL)PHENYL)-7-PROPOXYINDOLIZIN-3-YL)ETHANONE').
+ligand('OBINUTUZUMAB').
+ligand('COP PROTOCOL 2').
+ligand('TIN').
+ligand('CARBAMAZEPINE EPOXIDE').
+ligand('GLYCOPEPTIDES').
+ligand('SYSTEMIC CARNITINE DEFICIENCY').
+ligand('SIALIC ACIDS').
+ligand('ARGON').
+ligand('HYDROXYL RADICAL').
+ligand('GLATIRAMER ACETATE').
+ligand('QUINUCLIDINES').
+ligand('AMIDINES').
+ligand('6 7-DIHYDRO-5H-PYRROLO(1 2-A)IMIDAZOLE').
+ligand('ACROLEIN').
+ligand('LACTAMS').
+ligand('2-OXINDOLE').
+ligand('CARBAMATES').
+ligand('GENTIAN VIOLET').
+ligand('GINSENOSIDE M1').
+ligand('GINSENOSIDES').
+ligand('METHYLPREDNISOLONE').
+ligand('SQUALANE').
+ligand('HYDROCARBONS').
+ligand('SILICATES').
+ligand('LAPONITE').
+ligand('SILICON').
+ligand('MOLYBDENUM DISULFIDE').
+ligand('DIMYRISTOYLPHOSPHATIDYLGLYCEROL').
+ligand('CALCIUM CHLORIDE').
+ligand('FRUCTOSE').
+ligand('6-BROMOACETYL-2-DIMETHYLAMINONAPHTHALENE').
+ligand('DEXTRANS').
+ligand('GALIELLALACTONE').
+ligand('NITROUS OXIDE').
+ligand('ESTERS').
+ligand('OLAPARIB').
+ligand('CERALASERTIB').
+ligand('ZINC OXIDE').
 ligand('HEDERAGENIN').
 ligand('SHIONONE').
-ligand('KAEMPFEROL').
+ligand('DEHYDROABIETYLAMINE').
+ligand('FLAVAN-3-OL').
+ligand('LOLIOLIDE').
 ligand('TEGOBUVIR').
-ligand('NILOTINIB').
 ligand('DIGOXIN').
 ligand('PROSCILLARIDIN').
 ligand('SIMEPREVIR').
-ligand('VANCOMYCIN').
-ligand('HESPERIDIN').
-ligand('ESTRADIOL').
-ligand('KETAMINE').
-ligand('AZVUDINE').
-ligand('OXCARBAZEPINE').
-ligand('PHENYTOIN').
-ligand('TRINITROBENZENESULFONIC ACID').
+ligand('ACALABRUTINIB').
+ligand('WEDELOLACTONE').
+ligand('COUMESTAN').
+ligand('TRIPTOLIDE').
+ligand('DINOPROST').
+ligand('ETHYLNITROSOUREA').
+ligand('BENDAMUSTINE HYDROCHLORIDE').
+ligand('LUXOL FAST BLUE MBS').
+ligand('SULOPENEM').
+ligand('7-HYDROXY-5 11-DIOXOTETRANORPROSTANE-1 16-DIOIC ACID').
+ligand('LIPINE').
+ligand('ADENOSINE DIPHOSPHATE RIBOSE').
+ligand('POLYETHYLENE GLYCOL OLEYL ETHER').
+ligand('GUANOSINE DIPHOSPHATE').
+ligand('THIAZIDES').
+ligand('G(M1) GANGLIOSIDE').
+ligand('DEOXYURIDINE').
+ligand('TRIPHOSPHORIC ACID').
+ligand('PEPTIDE HORMONES').
+ligand('POLY(I).POLY(C12 U)').
+ligand('CARBOXYLIC ACIDS').
+ligand('FLOXACILLIN').
+ligand('UROLITHIN B').
+ligand('AP 1903 REAGENT').
+ligand('N-METHYLADENOSINE').
+ligand('VADIMEZAN').
+ligand('CYCLIC GUANOSINE MONOPHOSPHATE-ADENOSINE MONOPHOSPHATE').
+ligand('TRICHLOROETHYLENE').
+ligand('ARTENIMOL').
+ligand('LIPOXIN A4').
+ligand('LIPOXINS').
+ligand('GLYCOLIPIDS').
+ligand('VERTEPORFIN').
+ligand('RECOFLAVONE').
+ligand('EUPATILIN').
+ligand('CEFPODOXIME PROXETIL').
+ligand('CEFPODOXIME').
+ligand('CEFACLOR').
+ligand('CEFTIZOXIME').
+ligand('MOXALACTAM').
+ligand('CEFOPERAZONE').
+ligand('DITHIZONE').
+ligand('CATECHOL').
+ligand('METHYLPHOSPHONIC ACID').
+ligand('LB 10522').
+ligand('GLYCYRRHIZIC ACID').
+ligand('TRICHLOROACETIC ACID').
+ligand('TETRAFLUOROETHYLENE').
+ligand('(1\'R 5R 6R)-3-(4-AMINO-1 1-DIMETHYL-BUTYL)-6-(1\'-HYDROXYETHYL)OXAPENEM-3-CARBOXYLATE').
+ligand('ROSCOVITINE').
+ligand('LOCKED NUCLEIC ACID').
+ligand('4-HYDROXY-2-NONENAL').
+ligand('PHOSPHATIDYLINOSITOLS').
+ligand('POLYKETIDES').
+ligand('(11C)UCB-J').
+ligand('GINSENOSIDE RH2').
+ligand('SYNVEST-1').
+ligand('ISOFLURANE').
+ligand('XYLAZINE').
+ligand('CLOZAPINE').
+ligand('GALACTOPYRANOSYL-1-4-PARAGLOBOSIDE').
+ligand('SB 203580').
+ligand('PANOBINOSTAT').
+ligand('FOSFOMYCIN').
+ligand('BAICALIN').
+ligand('ENTINOSTAT').
+ligand('(ARGININE)9-CYSTEINYL-GLUTAMINYL-CYSTEINYL-ARGINYL-ARGINYL-LYSYL-ASPARAGINE').
+ligand('SOTRASTAURIN').
+ligand('BINIMETINIB').
+ligand('PTEROSTILBENE').
+ligand('MAYTANSINE').
+ligand('MORPHOLINOS').
+ligand('OSIMERTINIB').
+ligand('N N\'-DI-2-PYRIDINYL-1 4-BENZENEDIMETHANAMINE').
+ligand('CU(2)MOS(4)').
+ligand('PEG-B-PS').
+ligand('MICROCYSTIN').
+ligand('CYTOCHALASIN D').
+ligand('PHALLOIDINE').
+ligand('CYTOCHALASINS').
+ligand('FENOFIBRATE').
+ligand('FIBRIC ACIDS').

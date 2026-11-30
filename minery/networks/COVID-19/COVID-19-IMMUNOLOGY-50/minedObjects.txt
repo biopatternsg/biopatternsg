@@ -1,0 +1,31 @@
+JAK;JAK
+JAK3;Janus, kinase, 3;tyrosine-protein, kinase, JAK3;leukocyte, Janus, kinase;JAK3;JAK3
+MHC;MHC
+ORF6;ORF6
+ORF8;ORF8
+IMPα;IMPα
+IMPβ1;IMPβ1
+importin;importin
+STAT;STAT
+ACE2;angiotensin, converting, enzyme, 2;angiotensin, I, converting, enzyme, (peptidyl-dipeptidase, A), 2;angiotensin, I, converting, enzyme, 2;peptidyl-dipeptidase, A;ACE2
+CD4+;CD4+
+CD4;CD4, molecule;CD4, antigen, (p55);T-cell, surface, glycoprotein, CD4;CD4
+CD8+;CD8+
+CD8;CD8
+CCR5;C-C, motif, chemokine, receptor, 5;chemokine, (C-C, motif), receptor, 5;chemokine, (C-C, motif), receptor, 5, (gene/pseudogene);C-C, motif, chemokine, receptor, 5, (gene/pseudogene);CCR5
+CXCR4;C-X-C, motif, chemokine, receptor, 4;chemokine, (C-X-C, motif), ',', receptor, 4, (fusin);chemokine, (C-X-C, motif), receptor, 4;CXCR4;CXCR4
+SARS-CoV-2;SARS-CoV-2
+SARS-CoV-1;SARS-CoV-1
+SARS-CoV;SARS-CoV
+COVID-19;COVID-19
+MICA;MHC, class, I, polypeptide-related, sequence, A;MICA
+MICB;MHC, class, I, polypeptide-related, sequence, B;MICB
+MICC;MHC, class, I, polypeptide-related, sequence, C, (pseudogene);MHC, class, I, polypeptide-related, sequence, C;MICC
+HLA-A;major, histocompatibility, complex, ',', class, I, ',', A;HLA-A;HLA-A
+HLA-B;HLA-B
+HLA-C;HLA-C
+;
+CDXA;CDXA
+AML1;AML1
+USF;USF
+SRY;sex, determining, region, Y;testis-determining, factor;SRY

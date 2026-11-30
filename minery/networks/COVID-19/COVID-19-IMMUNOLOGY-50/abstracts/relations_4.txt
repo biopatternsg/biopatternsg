@@ -1,0 +1,980 @@
+38514841 | Association | Inflammation | TLR1
+38514841 | Negative_Correlation | CU-CPT22 | TLR1
+38514841 | Negative_Correlation | ORF6 | NFKB1
+38514841 | Association | Inflammation | ACE2
+38514841 | Negative_Correlation | CU-CPT22 | Inflammation
+38514841 | Association | COVID-19 | ACE2
+38514841 | Association | Infections | ACE2
+41930101 | Association | Leishmaniasis | ALDH5A1
+41930101 | Association | ALDH5A1 | CD4
+41930101 | Association | Coxa Magna | ALDH5A1
+41933199 | Association | Lipids | Infections
+41933199 | Negative_Correlation | Cholesterol | Mycolic Acids
+41933199 | Association | Cholesterol | Infections
+41933199 | Association | Lipids | Tuberculosis
+41949052 | Positive_Correlation | Manganese | STING1
+41949052 | Positive_Correlation | Manganese | IFNG
+41949052 | Association | Manganese | Durapatite
+41949052 | Association | Neoplasms | HLA-C
+41949052 | Association | Metals | Neoplasms
+41949052 | Association | Neoplasms | IFNG
+41949052 | Negative_Correlation | Manganese | Neoplasms
+41949052 | Positive_Correlation | Durapatite | STING1
+41949052 | Positive_Correlation | Manganese | HLA-C
+41949052 | Negative_Correlation | Manganese | Melanoma
+41949052 | Association | Melanoma | STING1
+41949052 | Association | Neoplasms | STING1
+41949052 | Negative_Correlation | Durapatite | Melanoma
+41959035 | Association | Neuroinflammatory Diseases | H2
+41961946 | Association | Neoplasms | KLRK1
+41961946 | Association | Neoplasms | CD8A
+41972181 | Association | IL17A | CD8A
+41972181 | Association | Inflammation | IFNG
+41972181 | Association | Soft Tissue Injuries | CD8A
+41972181 | Association | IFNG | CD8A
+41972181 | Association | Inflammation | IL17A
+41972181 | Association | Soft Tissue Injuries | IFNG
+41972181 | Association | Soft Tissue Injuries | IL17A
+41979099 | Negative_Correlation | Cyclophosphamide | Graft vs Host Disease
+41980007 | Association | Atrophy | CD4
+41984049 | Negative_Correlation | baricitinib | Autoimmune Diseases
+41984049 | Negative_Correlation | baricitinib | Inflammation
+41984049 | Negative_Correlation | fedratinib | Liver Failure
+41984049 | Negative_Correlation | fedratinib | Wounds and Injuries
+41984049 | Association | Liver Failure | Jak2
+41984049 | Negative_Correlation | fedratinib | Inflammation
+41984049 | Negative_Correlation | baricitinib | Wounds and Injuries
+41984049 | Association | Cd4 | Jak2
+41984049 | Association | Inflammation | Jak2
+41984049 | Negative_Correlation | fedratinib | Chemical and Drug Induced Liver Injury
+41984049 | Negative_Correlation | baricitinib | Arthritis Rheumatoid
+41984049 | Association | H2 | Jak2
+41984049 | Negative_Correlation | baricitinib | Jak2
+41984049 | Association | Chemical and Drug Induced Liver Injury | Jak2
+41984049 | Negative_Correlation | baricitinib | Ly6c1
+41984049 | Negative_Correlation | fedratinib | Jak2
+41984049 | Negative_Correlation | baricitinib | Chemical and Drug Induced Liver Injury
+41984049 | Negative_Correlation | baricitinib | H2
+41984049 | Association | Wounds and Injuries | Jak2
+41984049 | Negative_Correlation | baricitinib | Liver Failure
+42009010 | Association | #7297# | Arthritis Psoriatic
+42009010 | Association | Sjogren's Syndrome | p.P1104A
+42009010 | Association | HLA-A | HLA-DRB1
+42009010 | Association | Mental Disorders | p.P1104A
+42009010 | Association | Lupus Erythematosus Systemic | HLA-DRB1
+42009010 | Association | #7297# | Multiple Sclerosis
+42009010 | Association | Lupus Erythematosus Systemic | HLA-A
+42009010 | Association | Lupus Erythematosus Systemic | p.P1104A
+42009010 | Association | c.191038032G>A | Sjogren's Syndrome
+42009010 | Association | Autoimmune Diseases of the Nervous System | HLA-A
+42009010 | Association | Mental Disorders | HLA-DRB1
+42009010 | Association | Arthritis Psoriatic | CD4
+42009010 | Association | Mental Disorders | HLA-A
+42009010 | Association | Neuromyelitis Optica | AQP4
+42009010 | Association | Mental Disorders | TYK2
+42009010 | Association | HLA-DRB1 | CD4
+42009010 | Association | Multiple Sclerosis | p.P1104A
+42009010 | Association | Autoimmune Diseases of the Nervous System | HLA-DRB1
+42009010 | Association | p.P1104A | Autoimmune Diseases of the Nervous System
+42009010 | Association | p.P1104A | Arthritis Psoriatic
+42009010 | Association | #7297# | Lupus Erythematosus Systemic
+42009010 | Association | Arthritis Psoriatic | HLA-DRB1
+42009010 | Association | #7297# | Autoimmune Diseases of the Nervous System
+42009010 | Association | Sjogren's Syndrome | TYK2
+42009010 | Association | AQP4 | STAT4
+42009010 | Association | Arthritis Psoriatic | TYK2
+42009010 | Association | HLA-A | TYK2
+42009010 | Association | Sjogren's Syndrome | HLA-A
+42009010 | Association | Autoimmune Diseases of the Nervous System | TYK2
+42009010 | Association | Autoimmune Diseases of the Nervous System | p.P1104A
+42009010 | Association | Arthritis Psoriatic | HLA-A
+42009010 | Association | Lupus Erythematosus Systemic | CD4
+42009010 | Association | Sjogren's Syndrome | rs3821236
+42009010 | Association | rs3821236 | Sjogren's Syndrome
+42009010 | Association | Mental Disorders | CD4
+42009010 | Association | Multiple Sclerosis | HLA-A
+42009010 | Association | HLA-C | AQP4
+42009010 | Association | p.P1104A | Lupus Erythematosus Systemic
+42009010 | Association | Sjogren's Syndrome | rs34536443
+42009010 | Association | #7297# | Sjogren's Syndrome
+42009010 | Association | Lupus Erythematosus Systemic | TYK2
+42009010 | Association | Arthritis Psoriatic | p.P1104A
+42009010 | Association | Sjogren's Syndrome | CD4
+42009010 | Association | HLA-DRB1 | TYK2
+42009010 | Association | p.P1104A | Multiple Sclerosis
+42009010 | Association | Multiple Sclerosis | CD4
+42009010 | Association | Sjogren's Syndrome | HLA-DRB1
+42009010 | Association | Multiple Sclerosis | HLA-DRB1
+42009010 | Association | HLA-A | CD4
+42009010 | Association | Autoimmune Diseases of the Nervous System | CD4
+42009010 | Association | Multiple Sclerosis | TYK2
+42009010 | Association | p.P1104A | Sjogren's Syndrome
+42009010 | Association | TYK2 | CD4
+42009010 | Association | Sjogren's Syndrome | STAT4
+42011487 | Negative_Correlation | Neoplasms | Cd4
+42025778 | Association | IL2 | CD4
+42025778 | Association | IFNG | PDCD1
+42025778 | Association | Inflammation | TNF
+42025778 | Association | IL2 | CD8A
+42025778 | Association | CD4 | CD8A
+42025778 | Association | Inflammation | IL6
+42025778 | Association | PDCD1 | CD8A
+42025778 | Association | CD274 | IFNG
+42025778 | Association | IFNG | IL2
+42025778 | Association | Infections | NFKB1
+42025778 | Association | CD274 | PDCD1
+42025778 | Association | CD274 | CD4
+42025778 | Association | IFNG | CD8A
+42025778 | Association | IL2 | PDCD1
+42025778 | Association | CD274 | IL2
+42025778 | Association | IFNG | CD4
+42025778 | Association | CD274 | CD8A
+42025778 | Association | PDCD1 | CD4
+42039429 | Association | HIV Infections | TNFSF10
+42039429 | Association | TNFRSF10B | CD4
+42039429 | Association | HIV Infections | TNFRSF10B
+42066066 | Association | Leukemia-Lymphoma Adult T-Cell | CD274
+42066066 | Association | Leukemia-Lymphoma Adult T-Cell | TRBV20OR9-2
+42066066 | Association | mogamulizumab | TP53
+42066066 | Association | Zidovudine | TP53
+42066066 | Association | Leukemia-Lymphoma Adult T-Cell | NFKB1
+42066066 | Association | NFKB1 | TRBV20OR9-2
+42066066 | Association | mogamulizumab | CCR4
+42079603 | Negative_Correlation | triphosphoric acid | Communicable Diseases
+42079603 | Positive_Correlation | triphosphoric acid | Nlrp3
+42079603 | Positive_Correlation | Lipopolysaccharides | Il1b
+42079603 | Negative_Correlation | 3-methyladenine | Lipopolysaccharides
+42079603 | Negative_Correlation | 3-methyladenine | Il1b
+42079603 | Positive_Correlation | polyallylamine | Nlrp3
+42079603 | Association | Il18 | Nlrp3
+42079603 | Association | Il1b | Nlrp3
+42079603 | Positive_Correlation | Lipopolysaccharides | Nlrp3
+42079603 | Negative_Correlation | polyallylamine | Communicable Diseases
+42079603 | Cotreatment | triphosphoric acid | polyallylamine
+42088486 | Negative_Correlation | beta-Glucans | Neoplasms
+42088486 | Negative_Correlation | beta-Glucans | Melanoma
+42092363 | Association | Neoplasms | PRF1
+42092363 | Negative_Correlation | Neoplasms | LAG3
+42092363 | Association | Colorectal Neoplasms | CTLA4
+42092363 | Negative_Correlation | Neoplasms | TREM2
+42092363 | Negative_Correlation | Neoplasms | CTLA4
+42092363 | Association | Neoplasms | HNF4A
+42092363 | Association | Colorectal Neoplasms | TREM2
+42095629 | Negative_Correlation | poly ICLC | Carcinoma Renal Cell
+42095629 | Positive_Correlation | poly ICLC | CD8A
+42095629 | Association | Neoplasms | CD8A
+42099591 | Negative_Correlation | Malocclusion Angle Class II | RFX5
+42099591 | Association | Malocclusion Angle Class II | CIITA
+42099591 | Negative_Correlation | Malocclusion Angle Class II | CD4
+42099591 | Negative_Correlation | Malocclusion Angle Class II | RFXANK
+42099591 | Negative_Correlation | Malocclusion Angle Class II | RFXAP
+42099591 | Association | Lymphopenia | CD4
+42102414 | Association | Il1b | Clec1b
+42102414 | Association | Pdpn | Clec1b
+42102414 | Association | Il10 | Clec1b
+42102414 | Association | Il18 | Clec1b
+42102812 | Association | IFNG | CD4
+42102812 | Association | Carcinoma Pancreatic Ductal | CTLA4
+42102812 | Association | Neoplasms | HLA-C
+42102812 | Association | Carcinoma Pancreatic Ductal | PDCD1
+42102812 | Association | Carcinoma Pancreatic Ductal | IFNG
+42102812 | Association | Neoplasms | CD4
+42102812 | Association | Pancreatic Neoplasms | CD4
+42102812 | Association | Carcinoma Pancreatic Ductal | CD4
+42102812 | Positive_Correlation | STING1 | IFNG
+42102812 | Positive_Correlation | STING1 | PDCD1
+42102812 | Association | Carcinoma Pancreatic Ductal | STING1
+42102812 | Positive_Correlation | CTLA4 | STING1
+42105078 | Association | Adenocarcinoma Mucinous | CD274
+42105078 | Association | Adenocarcinoma Mucinous | EGFR
+42105078 | Association | Adenocarcinoma Mucinous | CD8A
+42105078 | Association | Adenocarcinoma Mucinous | KRAS
+42105078 | Association | Adenocarcinoma Mucinous | ALK
+42105078 | Association | Adenocarcinoma Mucinous | CD4
+42107445 | Association | benzoylmesaconine | Pseudoephedrine
+42107445 | Association | benzoylmesaconine | Ephedrine
+42107445 | Association | asarone | benzoylaconine
+42107445 | Association | asarone | Pseudoephedrine
+42107445 | Association | Rhinitis Allergic | H2
+42107445 | Association | benzoylaconine | Ephedrine
+42107445 | Association | benzoylaconine | Pseudoephedrine
+42107445 | Association | N-methylephedrine | benzoylmesaconine
+42107445 | Association | N-methylephedrine | benzoylaconine
+42107445 | Association | Ephedrine | Pseudoephedrine
+42107445 | Association | asarone | Ephedrine
+42107445 | Positive_Correlation | Rhinitis Allergic | Serpinb1-ps1
+42107445 | Association | asarone | N-methylephedrine
+42113451 | Association | Neoplasms | Tet3
+42113451 | Positive_Correlation | Tet3 | Ifih1
+42113451 | Negative_Correlation | Cd4 | Tet3
+42113451 | Association | Melanoma | Tet3
+42113451 | Positive_Correlation | Tet3 | Ddx58
+42113451 | Negative_Correlation | Tet3 | Stat1
+42113451 | Association | Neoplasms | Cd4
+42118109 | Positive_Correlation | methylone | Calcium
+42120180 | Association | B2m | Cxcl16
+42120180 | Negative_Correlation | B2m | Nfkb1
+42120180 | Association | Neoplasms | B2m
+42120180 | Association | Neoplasms | Cxcl16
+42120180 | Association | Akt1 | B2m
+42120180 | Association | Neoplasms | Cd4
+42120180 | Association | Cd4 | Nos2
+42120180 | Association | Cd4 | Cxcl16
+42133438 | Association | Polysaccharides | Sialic Acids
+42133438 | Association | Polysaccharides | Neoplasms
+42133438 | Association | Sialic Acids | Neoplasms
+42139752 | Association | IL15 | STAT1
+42139752 | Positive_Correlation | CIITA | STAT1
+42139752 | Association | Neoplasms | PTPRN2
+42139752 | Positive_Correlation | PDCD1 | PTPRN2
+42139752 | Association | Colorectal Neoplasms | PTPRN2
+42139752 | Positive_Correlation | PTPRN2 | CD8A
+42139752 | Negative_Correlation | PTPRN2 | CD4
+42139752 | Association | IL15 | PTPRN2
+42139752 | Association | Colorectal Neoplasms | PDCD1
+42139752 | Negative_Correlation | CIITA | PTPRN2
+42139752 | Negative_Correlation | PTPRN2 | STAT1
+42139752 | Association | Neoplasms | PDCD1
+42140163 | Association | Il2rg | Jak3
+42143505 | Association | Inflammation | Ifng
+42143505 | Positive_Correlation | Il1b | Cd274
+42143505 | Association | Il1b | Il2
+42143505 | Positive_Correlation | Il1b | Nt5e
+42143505 | Negative_Correlation | Ifng | Il1b
+42143505 | Negative_Correlation | Inflammation | Tnf
+42143505 | Positive_Correlation | Il1b | Il2ra
+42143505 | Positive_Correlation | Csf3 | Il1b
+42143505 | Positive_Correlation | Cd44 | Tnf
+42143505 | Positive_Correlation | Cd69 | Il1b
+42143505 | Association | Il17a | Il1b
+42143505 | Association | Inflammation | Il2
+42143505 | Positive_Correlation | Cd44 | Il1b
+42143505 | Negative_Correlation | Inflammation | Il1b
+42143505 | Positive_Correlation | Il1b | Itgam
+42143505 | Positive_Correlation | Tnf | Cd274
+42143505 | Negative_Correlation | Cd4 | Il1b
+42143505 | Positive_Correlation | Tnf | Nt5e
+42143505 | Association | Inflammation | Il17a
+37707320 | Association | Urea | ORF6
+37707320 | Association | COVID-19 | ORF6
+37707320 | Association | Sodium Dodecyl Sulfate | ORF6
+37707320 | Association | Lipids | ORF6
+37747932 | Association | IFNA1 | ORF6
+37747932 | Association | COVID-19 | NFE2L2
+37853388 | Negative_Correlation | ORF6 | NFE2L2
+37853388 | Positive_Correlation | MAPK14 | ORF6
+37853388 | Association | Virus Diseases | ORF6
+37982908 | Association | COVID-19 | ORF6
+37982908 | Association | COVID-19 | DDX58
+37982908 | Association | DDX58 | ORF6
+37982908 | Negative_Correlation | ORF6 | STAT1
+37982908 | Association | IFNA1 | STAT1
+37982908 | Negative_Correlation | IRF3 | ORF6
+37982908 | Negative_Correlation | IFNA1 | ORF6
+37982908 | Association | COVID-19 | IFNA1
+37982908 | Association | COVID-19 | TRIM25
+37982908 | Negative_Correlation | IFNA1 | IRF3
+37982908 | Association | ORF6 | TRIM25
+38084957 | Association | Virus Diseases | ORF6
+38084957 | Association | Infections | ORF6
+38084957 | Association | COVID-19 | ORF6
+38084957 | Negative_Correlation | IFNA1 | ORF6
+38084957 | Association | COVID-19 | USP1
+38084957 | Negative_Correlation | ORF6 | USP1
+38090439 | Association | COVID-19 | FAM3B
+38090439 | Association | COVID-19 | E
+38090439 | Positive_Correlation | COVID-19 | ORF1ab
+38236733 | Association | NUP98 | RAE1
+38265236 | Negative_Correlation | COVID-19 | Prpf19
+38265236 | Association | ORF6 | CUL4B
+38265236 | Association | PRPF19 | Cul4b
+38265236 | Negative_Correlation | IFNA1 | ORF6
+38265236 | Association | Ddb1 | ORF6
+38265236 | Negative_Correlation | Prpf19 | IFNA1
+38265236 | Association | ORF6 | Cul4b
+38265236 | Association | COVID-19 | ORF6
+38265236 | Positive_Correlation | Etoposide | Cul4b
+38265236 | Association | ORF6 | Rbx1
+38265236 | Negative_Correlation | Etoposide | COVID-19
+38265236 | Association | Ddb1 | PRPF19
+38265236 | Negative_Correlation | Etoposide | Infections
+38265236 | Positive_Correlation | Prpf19 | ORF6
+38265236 | Negative_Correlation | Etoposide | Lung Diseases
+38265236 | Association | PRPF19 | Rbx1
+38283360 | Association | KPNA2 | ORF6
+38283360 | Negative_Correlation | IRF3 | ORF6
+38283360 | Association | IFNA1 | KPNA2
+38283360 | Negative_Correlation | IFNA1 | ORF6
+38283360 | Negative_Correlation | ORF6 | STAT1
+38396843 | Negative_Correlation | IFNG | ORF6
+38396843 | Association | ORF6 | RAE1
+38507240 | Association | Poly A | ORF6
+38507240 | Association | COVID-19 | RAE1
+38507240 | Association | ORF6 | NUP98
+38507240 | Association | Poly A | COVID-19
+38507240 | Association | NUP98 | RAE1
+38507240 | Negative_Correlation | ORF6 | STAT1
+38507240 | Association | ORF6 | RAE1
+38507240 | Association | COVID-19 | ORF6
+38911767 | Negative_Correlation | TBK1 | ORF1ab
+38911767 | Negative_Correlation | DDX58 | ORF1ab
+39178263 | Association | COVID-19 | CD8A
+39178263 | Association | GZMB | CD4
+39178263 | Association | COVID-19 | CD4
+39178263 | Positive_Correlation | GZMB | CD8A
+39480836 | Association | Drug-Related Side Effects and Adverse Reactions | ORF6
+39480836 | Negative_Correlation | rae1/gle2 | ORF6
+39480836 | Negative_Correlation | IFNA1 | ORF6
+39724814 | Association | ORF6 | RAE1
+39724814 | Association | ORF6 | NUP98
+40285011 | Negative_Correlation | IFNA1 | ORF1ab
+40285011 | Association | IFNA1 | S
+40608562 | Association | COVID-19 | S
+40705924 | Negative_Correlation | GIGYF2 | M
+40705924 | Positive_Correlation | GIGYF2 | ORF6
+40705924 | Association | Infections | ORF1ab
+40705924 | Positive_Correlation | GIGYF2 | ORF1ab
+40810650 | Bind | RIPK3 | ZBP1
+40810650 | Association | ZBP1 | CASP8
+40810650 | Negative_Correlation | ORF6 | CASP8
+40810650 | Negative_Correlation | CASP8 | SPECC1
+40928249 | Association | RPS6KA2 | RAE1
+40928249 | Association | NXF1 | RAE1
+41000818 | Association | NUP98 | RAE1
+41000818 | Association | Methionine | NUP98
+41005335 | Association | COVID-19 | ORF6
+41757964 | Negative_Correlation | ORF6 | NFKB1
+41822518 | Association | Fatigue Syndrome Chronic | LGALS9
+41822518 | Association | Post-Acute COVID-19 Syndrome | LGALS9
+41822518 | Association | LGALS9 | HAVCR2
+41822518 | Negative_Correlation | Post-Acute COVID-19 Syndrome | CD4
+41822518 | Association | Post-Acute COVID-19 Syndrome | HAVCR2
+41822518 | Negative_Correlation | Post-Acute COVID-19 Syndrome | CD8A
+41822518 | Positive_Correlation | Fatigue Syndrome Chronic | FOXP3
+41851274 | Association | Virus Diseases | CD8A
+41948324 | Association | COVID-19 | CD86
+41948324 | Negative_Correlation | COVID-19 | CD19
+41948324 | Positive_Correlation | COVID-19 | CD209
+41951100 | Association | Infections | ACE2
+41951100 | Positive_Correlation | Infections | CXCL9
+41951100 | Positive_Correlation | Infections | IFNG
+41951100 | Positive_Correlation | Infections | CXCL10
+41973998 | Association | Neoplasms | CD8A
+41973998 | Association | Infections | CD8A
+41984833 | Association | Neoplasms | Cd274
+41984833 | Association | Neoplasms | Pdcd1
+41984833 | Association | Neoplasms | Cd86
+41998713 | Association | Phospholipids | TLR9
+41998713 | Association | Amides | TLR9
+41998713 | Positive_Correlation | CpG dinucleotide | IFNG
+41998713 | Association | CpG dinucleotide | 1 2-distearoylphosphatidylethanolamine
+19798433 | Positive_Correlation | vpr | ATR
+19798433 | Association | HTLV-I Infections | vpr
+19798433 | Association | HTLV-I Infections | KLRK1
+19798433 | Association | vpr | DDB1
+19798433 | Positive_Correlation | Ataxia Telangiectasia | vpr
+19798433 | Positive_Correlation | vpr | KLRK1
+19798433 | Association | vpr | DCAF1
+19798433 | Association | Ataxia Telangiectasia | ULBP2
+19798433 | Association | vpr | MUL1
+19798433 | Association | Ataxia Telangiectasia | ULBP1
+19798433 | Association | vpr | CUL4A
+19798433 | Positive_Correlation | vpr | ULBP1
+19798433 | Positive_Correlation | vpr | ULBP2
+20008788 | Positive_Correlation | vpr | ATR
+20008788 | Association | Severe Combined Immunodeficiency Autosomal Recessive T Cell Negative B Cell Positive NK Cell Positive | vpr
+20008788 | Bind | KLRK1 | ULBP1
+20008788 | Bind | KLRK1 | ULBP3
+20008788 | Positive_Correlation | vpr | KLRK1
+20008788 | Positive_Correlation | vpr | ULBP2
+22355347 | Association | KLRK1 | CXADRP1
+22355347 | Association | Sarcoma Ewing | CXADRP1
+22355347 | Association | KLRK1 | CD28
+22355347 | Association | Sarcoma Ewing | KLRK1
+22355347 | Bind | KLRK1 | CD247
+23235109 | Bind | KLRK1 | ULBP1
+23235109 | Bind | KLRK1 | MICB
+23235109 | Bind | KLRK1 | ULBP3
+23235109 | Bind | RAET1L | KLRK1
+23235109 | Association | Infections | KLRK1
+23235109 | Bind | MICA | KLRK1
+23235109 | Bind | KLRK1 | RAET1G
+23235109 | Association | KLRK1 | CD8A
+23235109 | Association | KLRK1 | CD4
+23235109 | Negative_Correlation | Curcumin | KLRK1
+23235109 | Bind | RAET1E | KLRK1
+23235109 | Bind | KLRK1 | ULBP2
+23235109 | Association | Neoplasms | KLRK1
+23395909 | Association | Opportunistic Infections | KLRK1
+23395909 | Positive_Correlation | HIV Infections | MICB
+23395909 | Positive_Correlation | HIV Infections | ULBP2
+23395909 | Positive_Correlation | HIV Infections | MICA
+23395909 | Association | Neoplasms | KLRK1
+28452824 | Association | Attention Deficit Disorder with Hyperactivity | HLA-A
+28452824 | Association | Attention Deficit Disorder with Hyperactivity | HLA-DPA1
+28452824 | Association | Attention Deficit Disorder with Hyperactivity | GRM3
+35963284 | Positive_Correlation | Floxacillin | Liver Failure
+35963284 | Positive_Correlation | abacavir | Drug Hypersensitivity
+36047204 | Association | Neoplasms Vascular Tissue | Ccl17
+36047204 | Association | Skin Diseases | Ccr4
+36047204 | Positive_Correlation | abacavir | Drug Hypersensitivity
+36047204 | Association | Ear Diseases | Ccl17
+36047204 | Bind | Ccr4 | Ccl17
+36047204 | Positive_Correlation | abacavir | Ccl17
+36047204 | Association | Skin Diseases | Ccl17
+36047204 | Positive_Correlation | abacavir | Skin Diseases
+36326273 | Association | Acquired Immunodeficiency Syndrome | HLA-A
+36326273 | Association | HIV Infections | gag
+36326273 | Association | HIV Infections | HLA-A
+36326273 | Association | nef | HLA-A
+36331825 | Negative_Correlation | Acquired Immunodeficiency Syndrome | HLA-B
+36408799 | Association | COVID-19 | S
+36408799 | Association | COVID-19 | CD8A
+36408799 | Association | COVID-19 | TRBV20OR9-2
+36408799 | Association | TRBV20OR9-2 | CD8A
+36408799 | Association | S | CD8A
+36549550 | Association | Infections | CD8A
+36549550 | Association | gag | CD8A
+36851781 | Association | HIV Infections | rev
+37030592 | Association | Floxacillin | Chemical and Drug Induced Liver Injury
+37030592 | Positive_Correlation | Floxacillin | Inflammation
+37030592 | Association | Floxacillin | Cd274
+37030592 | Positive_Correlation | Floxacillin | Liver Failure
+37047435 | Association | Axial Spondyloarthritis | TRBV20OR9-2
+37074725 | Association | Stevens-Johnson Syndrome | CD4
+37074725 | Positive_Correlation | Carbamazepine | Stevens-Johnson Syndrome
+37074725 | Association | Carbamazepine | CD8A
+37074725 | Association | GNLY | CD4
+37074725 | Association | Carbamazepine | CD4
+37074725 | Positive_Correlation | Carbamazepine | Hypersensitivity
+37074725 | Association | Stevens-Johnson Syndrome | GNLY
+37074725 | Association | Carbamazepine | GNLY
+37074725 | Association | Hypersensitivity | CD4
+37074725 | Positive_Correlation | Carbamazepine | Exanthema
+37284777 | Association | Floxacillin | Pdcd1
+37284777 | Association | Liver Failure | Pdcd1
+37284777 | Positive_Correlation | Floxacillin | Liver Failure
+37351013 | Association | HIV Infections | AHR
+37351013 | Association | HIV Infections | FKBP4
+37351013 | Association | HIV Infections | STUB1
+37351013 | Association | HIV Infections | NR3C1
+37351013 | Comparison | abacavir | Zidovudine
+37351013 | Association | HIV Infections | NR1I2
+37351013 | Association | HIV Infections | CCR5
+37351013 | Association | HIV Infections | HSP90AA1
+37351013 | Association | HIV Infections | CD4
+37451415 | Association | Thyroiditis Subacute | CD8A
+37451415 | Association | Thyroiditis Subacute | CD4
+37451415 | Association | Infections | CD8A
+37895076 | Association | HLA-C | CD8A
+37895076 | Association | HLA-C | CD4
+37895076 | Association | Prostatic Neoplasms | HLA-C
+38055372 | Positive_Correlation | epigallocatechin gallate | Liver Failure
+38263938 | Positive_Correlation | abacavir | Drug Hypersensitivity
+38263938 | Negative_Correlation | abacavir | Acquired Immunodeficiency Syndrome
+38450623 | Association | Inflammation | HLA-B
+38790160 | Association | NR5A1 | IL2RB
+38790160 | Association | IL34 | NR5A1
+38790160 | Association | IL34 | POU1F1
+38790160 | Association | NR5A1 | IL20RA
+39010233 | Association | dpp | Actbeta
+39010233 | Association | dpp | TGFBR1
+39010233 | Association | Rorc | Tgfb1
+39010233 | Association | Cd4 | HLA-B
+39010233 | Association | HLA-B | sax
+39010233 | Bind | HLA-B | Maf
+39010233 | Association | dpp | sax
+39010233 | Association | HLA-B | Actbeta
+39010233 | Association | Tgfbr1 | HLA-B
+39010233 | Association | HLA-B | Rorc
+39010233 | Association | HLA-B | Tgfb1
+39010233 | Association | HLA-B | ACVR1
+39010233 | Association | HLA-B | dpp
+39010233 | Association | HLA-B | Bmpr1a
+39010233 | Association | HLA-B | TGFBR1
+39010233 | Association | HLA-B | Runx1
+39010233 | Positive_Correlation | Foxp3 | Tgfb1
+39075611 | Cotreatment | dolutegravir | Lamivudine
+39075611 | Cotreatment | efavirenz | Tenofovir
+39075611 | Cotreatment | efavirenz | Lamivudine
+39075611 | Cotreatment | Tenofovir | Lamivudine
+39196452 | Association | Behcet Syndrome | IL4
+39196452 | Association | Behcet Syndrome | IL2
+39196452 | Association | Gastrointestinal Diseases | CD4
+39196452 | Association | Behcet Syndrome | CD4
+39196452 | Positive_Correlation | Gastrointestinal Diseases | IL4
+39196452 | Association | Behcet Syndrome | TNF
+39196452 | Association | IL4 | CD4
+39306854 | Association | IL23R | SOCS6
+39306854 | Negative_Correlation | Psoriasis | p.R381Q
+39306854 | Association | IL23R | CXCR3
+39306854 | Bind | IL23R | IL23A
+39306854 | Association | Psoriasis | IL23A
+39306854 | Association | Psoriasis | SOCS6
+39306854 | Association | IL23R | ICAM5
+39306854 | Association | IL23R | CD28
+39306854 | Association | CCR9 | IL23R
+39306854 | Association | IL23R | HLA-B
+39306854 | Association | IL23A | SOCS6
+39306854 | Association | Psoriasis | IL23R
+39306854 | Association | IL23A | STAT3
+39306854 | Association | CCR5 | IL23A
+39306854 | Association | Psoriasis | CCR5
+39306854 | Association | IL23A | TNF
+39306854 | Association | Psoriasis | STAT3
+39306854 | Association | IL23A | ICAM5
+39306854 | Association | IL23A | RUNX3
+39306854 | Association | Psoriasis | RUNX3
+39306854 | Association | IL23R | KLF3
+39306854 | Association | IL23R | TNF
+39306854 | Association | IL23A | SOCS1
+39306854 | Association | CXCR3 | IL23A
+39306854 | Association | Psoriasis | CXCR3
+39306854 | Association | IL23A | CD28
+39306854 | Association | Psoriasis | TNF
+39306854 | Association | IL23R | SOCS1
+39306854 | Association | HLA-B | IL23A
+39306854 | Association | Psoriasis | ICAM5
+39306854 | Association | Psoriasis | HLA-B
+39306854 | Association | CCR9 | IL23A
+39306854 | Association | Psoriasis | CCR9
+39306854 | Association | IL23R | STAT3
+39306854 | Association | IL23A | TRIM63
+39306854 | Association | Psoriasis | TRIM63
+39306854 | Association | Psoriasis | SOCS1
+39306854 | Association | IL23R | TRIM63
+39306854 | Association | CCR5 | IL23R
+39306854 | Association | Psoriasis | CD28
+39306854 | Association | KLF3 | IL23A
+39306854 | Association | Psoriasis | KLF3
+39306854 | Association | IL23R | RUNX3
+39623156 | Association | Inflammation | HLA-B
+39623156 | Association | Axial Spondyloarthritis | HLA-B
+39623156 | Association | Uveitis Anterior | HLA-B
+39623156 | Association | Arthritis | HLA-B
+39623156 | Positive_Correlation | HLA-B | IL23A
+39623156 | Association | HLA-B | CD4
+39623156 | Association | Arthritis Juvenile | HLA-B
+39623156 | Positive_Correlation | HLA-B | CD8A
+39623156 | Association | Spondylitis Ankylosing | HLA-B
+40163937 | Positive_Correlation | Arthritis | Ccr6
+40163937 | Positive_Correlation | Il17f | Ccr6
+40163937 | Association | Spondylitis Ankylosing | Tnf
+40163937 | Positive_Correlation | Arthritis | Il17a
+40163937 | Positive_Correlation | Tnf | Cd4
+40163937 | Association | Il17a | Ccr6
+40163937 | Association | Arthritis | Tnf
+40163937 | Association | Spondylitis Ankylosing | Il17f
+40163937 | Association | Spondylitis Ankylosing | B2m
+40163937 | Association | Spondylitis Ankylosing | Cd4
+40163937 | Association | Spondylitis Ankylosing | Il17a
+40390705 | Cotreatment | abacavir | dolutegravir
+40390705 | Association | Infections | CD4
+40390705 | Positive_Correlation | abacavir | CD4
+40390705 | Positive_Correlation | dolutegravir | CD4
+40390705 | Negative_Correlation | Lamivudine | CD4
+40390705 | Cotreatment | dolutegravir | Lamivudine
+40390705 | Cotreatment | abacavir | Lamivudine
+40514729 | Association | Spondylitis Ankylosing | Cd4
+40514729 | Positive_Correlation | Spondylitis Ankylosing | Csf2
+40514729 | Positive_Correlation | Csf2 | Cd4
+40514729 | Positive_Correlation | Csf2 | Tnf
+40547023 | Association | abacavir | Il2
+40547023 | Positive_Correlation | abacavir | Drug Hypersensitivity
+40972103 | Negative_Correlation | Prednisone | Tuberculosis Meningeal
+40972103 | Association | Tuberculosis Meningeal | HLA-A
+40972103 | Association | Tuberculosis Meningeal | HLA-DRB1
+41373788 | Positive_Correlation | Pre-Eclampsia | FCGR3A
+41373788 | Association | Pre-Eclampsia | HLA-DRB1
+41373788 | Negative_Correlation | FCGR3A | HLA-B
+41373788 | Association | Drug-Related Side Effects and Adverse Reactions | HLA-A
+41373788 | Association | Pre-Eclampsia | HLA-A
+41540405 | Association | Lupus Nephritis | CD4
+41559442 | Positive_Correlation | 2 2-dichloroacetyl chloride | CYP2E1
+41559442 | Positive_Correlation | 2 2 2-trichloroethanol | CYP2E1
+41559442 | Association | 2 2 2-trichloroethanol | CD4
+41559442 | Positive_Correlation | Chloral Hydrate | TNF
+41559442 | Positive_Correlation | Chloral Hydrate | CYP2E1
+41559442 | Positive_Correlation | Trichloroethylene | Drug Hypersensitivity Syndrome
+41559442 | Positive_Correlation | Trichloroethylene | Chemical and Drug Induced Liver Injury
+41559442 | Positive_Correlation | Trichloroethylene | Lymphatic Diseases
+41559442 | Association | 2 2-dichloroacetyl chloride | CD4
+41559442 | Positive_Correlation | Trichloroethylene | Skin Diseases
+41559442 | Positive_Correlation | 2 2-dichloroacetyl chloride | TNF
+41559442 | Association | Drug Hypersensitivity Syndrome | CYP2E1
+41559442 | Positive_Correlation | CYP2E1 | TNF
+41559442 | Positive_Correlation | Trichloroethylene | Leukocytosis
+41559442 | Positive_Correlation | Trichloroethylene | Fever
+41559442 | Positive_Correlation | 2 2 2-trichloroethanol | TNF
+41559442 | Association | Chloral Hydrate | CD4
+42002663 | Association | COVID-19 | CD8A
+42051541 | Association | Infections | CD8A
+42051541 | Association | HIV Infections | CD8A
+42090447 | Negative_Correlation | Infections | OCLN
+42090447 | Negative_Correlation | Infections | F11R
+12884870 | Association | Neoplasms | CD8A
+12884870 | Association | Neoplasms | CD4
+12884870 | Positive_Correlation | KLRK1 | TRBV20OR9-2
+12884870 | Association | Colorectal Neoplasms | TRBV20OR9-2
+12884870 | Association | KLRK1 | CD8A
+12884870 | Association | Neoplasms | TRBV20OR9-2
+12884870 | Association | Colorectal Neoplasms | CD4
+12884870 | Association | Neoplasms | HLA-A
+12884870 | Association | Colorectal Neoplasms | CD8A
+12884870 | Association | Neoplasms | KLRK1
+12884870 | Association | Colorectal Neoplasms | MICA
+12884870 | Association | Colorectal Neoplasms | HLA-A
+12884870 | Association | Colorectal Neoplasms | KLRK1
+16568261 | Association | Neoplasms | MICB
+16568261 | Association | Superinfection | MICA
+16568261 | Association | Neoplasms | MICA
+16568261 | Association | Paraparesis Tropical Spastic | KLRK1
+16568261 | Association | KLRK1 | CD8A
+16568261 | Association | Heredodegenerative Disorders Nervous System | KLRK1
+16568261 | Positive_Correlation | KLRK1 | IL15
+16568261 | Association | Paraparesis Tropical Spastic | CD4
+16568261 | Association | Superinfection | MICB
+16698443 | Association | Autoimmune Diseases | KLRK1
+17109473 | Positive_Correlation | KLRK1 | IFNG
+17109473 | Association | TNF | CD4
+17109473 | Association | Neoplasms | MICA
+17109473 | Association | HCST | KLRK1
+17109473 | Association | IFNG | CD4
+17109473 | Association | Neoplasms | KLRK1
+17109473 | Association | TRBV20OR9-2 | CD4
+17109473 | Association | MICA | KLRK1
+17109473 | Association | HCST | PIK3CG
+17109473 | Association | KLRK1 | MICB
+17109473 | Association | KLRK1 | PIK3CG
+17109473 | Positive_Correlation | KLRK1 | TRBV20OR9-2
+17109473 | Association | Arthritis Rheumatoid | CD4
+17109473 | Positive_Correlation | KLRK1 | TNF
+17109473 | Association | KLRK1 | CD4
+17109473 | Association | Arthritis Rheumatoid | KLRK1
+17109473 | Association | Neoplasms | CD4
+17109473 | Association | KLRK1 | CD8A
+17565371 | Association | Arthritis Rheumatoid | CD4
+17565371 | Association | Arthritis Rheumatoid | KLRK1
+17565371 | Association | Arthritis Rheumatoid | CD28
+17565371 | Bind | KLRK1 | CD8A
+18490724 | Negative_Correlation | KLRK1 | TGFB1
+18490724 | Association | Mesothelioma | KLRK1
+18490724 | Positive_Correlation | MICA | KLRK1
+18490724 | Association | Neoplasms | IFNG
+18490724 | Negative_Correlation | Neoplasms | KLRK1
+18490724 | Association | Neoplasms | CD8A
+18490724 | Association | KLRK1 | IFNG
+18490724 | Association | Neoplasms | TGFB1
+18754036 | Bind | KLRK1 | MICB
+18754036 | Association | Sezary Syndrome | MICA
+18754036 | Association | Sezary Syndrome | KLRK1
+18754036 | Bind | MICA | KLRK1
+18754036 | Association | Neoplasms | KLRK1
+18809410 | Association | KLRK1 | MICB
+18809410 | Association | KLRK1 | ULBP2
+18809410 | Association | Neoplasms | KLRK1
+18809410 | Association | Autoimmune Diseases | KLRK1
+18809410 | Association | Communicable Diseases | KLRK1
+18809410 | Association | MICA | KLRK1
+19124832 | Association | Neoplasms | MICB
+19124832 | Association | Neoplasms | ULBP1
+19124832 | Association | Neoplasms | KLRK1
+19124832 | Positive_Correlation | MICB | CD4
+19124832 | Association | KLRK1 | MICB
+19124832 | Association | KLRK1 | ULBP1
+19124832 | Association | MICA | KLRK1
+19124832 | Association | KLRK1 | CD8A
+19124832 | Association | KLRK1 | ULBP3
+19124832 | Association | KLRK1 | CD4
+19124832 | Association | Neoplasms | ULBP3
+19124832 | Association | Neoplasms | ULBP2
+19124832 | Association | Neoplasms | MICA
+19124832 | Bind | KLRK1 | KLRC1
+19124832 | Association | KLRK1 | ULBP2
+19124832 | Positive_Correlation | KLRK1 | TRBV20OR9-2
+19200602 | Association | Inflammation | CD4
+19200602 | Association | Autoimmune Diseases | KLRK1
+19200602 | Association | KLRK1 | IFNG
+19200602 | Association | Arthritis Rheumatoid | KLRK1
+19200602 | Association | KLRK1 | CD8A
+19200602 | Association | Lupus Erythematosus Systemic | CD4
+19200602 | Association | Arthritis Rheumatoid | CD4
+19200602 | Association | Autoimmune Diseases | CD4
+19200602 | Association | Lupus Erythematosus Systemic | IL15
+19200602 | Association | Lupus Erythematosus Systemic | IFNG
+19200602 | Association | Crohn Disease | KLRK1
+19200602 | Association | Inflammation | KLRK1
+19200602 | Association | IFNG | CD4
+19200602 | Association | Lupus Erythematosus Systemic | KLRK1
+23417963 | Positive_Correlation | KLRK1 | IL15
+23417963 | Association | Giant Cell Arteritis | KLRK1
+23417963 | Association | Giant Cell Arteritis | CD28
+23417963 | Positive_Correlation | KLRK1 | IFNG
+23417963 | Association | Polymyalgia Rheumatica | KLRK1
+23417963 | Association | KLRK1 | CD4
+23417963 | Positive_Correlation | KLRK1 | TNF
+23417963 | Positive_Correlation | KLRK1 | CD8A
+23947399 | Positive_Correlation | Uterine Cervical Dysplasia | MICB
+23947399 | Association | Virus Diseases | KLRK1
+23947399 | Association | Chronic Disease | CD4
+23947399 | Association | Chronic Disease | KLRK1
+23947399 | Association | Uterine Cervical Dysplasia | CD4
+23947399 | Negative_Correlation | Virus Diseases | CD4
+23947399 | Association | Uterine Cervical Dysplasia | TNF
+23947399 | Association | Uterine Cervical Dysplasia | KLRK1
+23947399 | Association | KLRK1 | CD4
+23947399 | Association | Uterine Cervical Dysplasia | CD8A
+23947399 | Association | Uterine Cervical Dysplasia | IL15
+23947399 | Association | Mouth Diseases | CD4
+23947399 | Negative_Correlation | Uterine Cervical Dysplasia | TGFB1
+26106076 | Association | Neoplasms | mic
+28419176 | Association | Renal Insufficiency Chronic | MICA
+28419176 | Association | MICA | HLA-B
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | BLK
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs6938467
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs2078087
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | NLRP14
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | HLA-C
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs9266669
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs6993775
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | NMNAT2
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | HCP5
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs17280682
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs9378199
+28855716 | Positive_Correlation | Mucocutaneous Lymph Node Syndrome | rs9380242
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | HLA-B
+28855716 | Association | Mucocutaneous Lymph Node Syndrome | LINC01149
+29295563 | Association | Neoplasms | KLRK1
+29295563 | Association | Neoplasms | MICA
+29295563 | Positive_Correlation | MICA | KLRK1
+29705741 | Association | Spondylitis Ankylosing | MICA
+30069262 | Association | Behcet Syndrome | EGR2
+30069262 | Association | Behcet Syndrome | FUT2
+30069262 | Association | Behcet Syndrome | ADO
+30069262 | Association | Behcet Syndrome | PTPN1
+30069262 | Association | Behcet Syndrome | TLR4
+30069262 | Association | Inflammation | SUMO4
+30069262 | Association | Behcet Syndrome | GIMAP2
+30069262 | Association | Inflammation | UBAC2
+30069262 | Association | Inflammation | EGR2
+30069262 | Association | Behcet Syndrome | NOD1
+30069262 | Association | Behcet Syndrome | CCR3
+30069262 | Association | Behcet Syndrome | GIMAP1
+30069262 | Association | Behcet Syndrome | UBAC2
+30069262 | Association | Inflammation | TNFAIP3
+30069262 | Association | Inflammation | PTPN1
+30069262 | Association | Inflammation | MICA
+30069262 | Association | Inflammation | IRF8
+30069262 | Association | Inflammation | CCR3
+30069262 | Association | Behcet Syndrome | TNFAIP3
+30069262 | Association | Inflammation | CEBPB
+30069262 | Association | Inflammation | IL23R
+30069262 | Association | Behcet Syndrome | HLA-B
+30069262 | Association | Behcet Syndrome | MEFV
+30069262 | Association | Inflammation | IL12RB2
+30069262 | Association | Inflammation | PSORS1C1
+30069262 | Association | Inflammation | KLRC4
+30069262 | Association | Inflammation | NCOA5
+30069262 | Association | Inflammation | FOXP3
+30069262 | Association | Behcet Syndrome | IRF8
+30069262 | Association | Behcet Syndrome | NOD2
+30069262 | Association | Behcet Syndrome | CEBPB
+30069262 | Association | Inflammation | ERAP1
+30069262 | Association | Inflammation | IL10
+30069262 | Association | Behcet Syndrome | FOXP3
+30069262 | Association | Behcet Syndrome | HLA-A
+30069262 | Association | Behcet Syndrome | IL23R
+30069262 | Association | Behcet Syndrome | CNTN5
+30069262 | Association | Inflammation | CCR1
+30069262 | Association | Behcet Syndrome | KLRC4
+30069262 | Association | Inflammation | IL12A
+30069262 | Association | Behcet Syndrome | NLRP7
+30069262 | Association | Behcet Syndrome | STAT4
+30069262 | Association | Behcet Syndrome | CCR1
+30069262 | Association | Behcet Syndrome | IL12RB2
+30069262 | Association | Inflammation | CNTN5
+30069262 | Association | Behcet Syndrome | ERAP1
+30069262 | Association | Behcet Syndrome | IL12A
+30069262 | Association | Behcet Syndrome | MICA
+30069262 | Association | Behcet Syndrome | PSORS1C1
+30069262 | Association | Inflammation | TLR4
+30069262 | Association | Inflammation | FUT2
+30069262 | Association | Behcet Syndrome | IL10
+30069262 | Association | Behcet Syndrome | SUMO4
+30069262 | Association | Behcet Syndrome | GIMAP4
+30069262 | Association | Behcet Syndrome | CIITA
+30069262 | Association | Behcet Syndrome | NCOA5
+30069262 | Association | Inflammation | STAT4
+30177859 | Association | Spondylitis Ankylosing | MICA
+30177859 | Association | Spondylitis Ankylosing | KLRK1
+30177859 | Association | Arthritis Psoriatic | MICA
+30177859 | Association | MICA | KLRK1
+30252881 | Association | Behcet Syndrome | rs4711274
+30252881 | Association | Behcet Syndrome | MICA
+30252881 | Negative_Correlation | Behcet Syndrome | rs2259571
+30252881 | Positive_Correlation | Behcet Syndrome | rs2736182
+30252881 | Association | Behcet Syndrome | rs2269475
+30252881 | Association | Behcet Syndrome | rs13195276
+30252881 | Association | Behcet Syndrome | rs2857597
+30252881 | Association | Behcet Syndrome | TNF
+30252881 | Association | Behcet Syndrome | HLA-A
+30252881 | Association | Behcet Syndrome | AIF1
+30659049 | Association | Spondylitis Ankylosing | MICA
+30659051 | Association | Spondylitis Ankylosing | MICA
+30867508 | Negative_Correlation | hexamethylene bisacetamide | Precursor T-Cell Lymphoblastic Leukemia-Lymphoma
+30867508 | Association | Neoplasms | KLRK1
+30867508 | Association | HCST | IL15
+30867508 | Association | hexamethylene bisacetamide | IL15
+30867508 | Bind | KLRK1 | MICB
+30867508 | Positive_Correlation | hexamethylene bisacetamide | ULBP2
+30867508 | Negative_Correlation | hexamethylene bisacetamide | KLRK1
+30867508 | Positive_Correlation | hexamethylene bisacetamide | MICB
+30867508 | Association | hexamethylene bisacetamide | prostratin
+30867508 | Negative_Correlation | hexamethylene bisacetamide | HCST
+30867508 | Positive_Correlation | prostratin | ULBP2
+30867508 | Association | Precursor T-Cell Lymphoblastic Leukemia-Lymphoma | IL15
+30867508 | Association | Precursor T-Cell Lymphoblastic Leukemia-Lymphoma | KLRK1
+30867508 | Negative_Correlation | hexamethylene bisacetamide | Precursor Cell Lymphoblastic Leukemia-Lymphoma
+30867508 | Association | Precursor T-Cell Lymphoblastic Leukemia-Lymphoma | ULBP2
+30867508 | Bind | KLRK1 | ULBP2
+30867508 | Association | Precursor T-Cell Lymphoblastic Leukemia-Lymphoma | MICB
+30867508 | Negative_Correlation | hexamethylene bisacetamide | Neoplasms
+30867508 | Bind | HCST | KLRK1
+30867508 | Negative_Correlation | hexamethylene bisacetamide | Leukemia
+31137555 | Association | MICA | HCP5
+31137555 | Association | HCP5 | HLA-B
+31137555 | Association | HCP5 | MICB
+31137555 | Association | Neoplasms | HCP5
+31137555 | Association | Autoimmune Diseases | HCP5
+31350414 | Association | Behcet Syndrome | MICA
+32112449 | Association | Alopecia Areata | MICA
+32112449 | Association | MICA | HLA-B
+32112449 | Association | Alopecia Areata | HLA-B
+32112449 | Bind | MICA | KLRK1
+32519199 | Positive_Correlation | Agranulocytosis | rs116135464
+32519199 | Positive_Correlation | Agranulocytosis | rs4349859
+32519199 | Positive_Correlation | Agranulocytosis | rs189600525
+32519199 | Positive_Correlation | Agranulocytosis | rs148015908
+32519199 | Positive_Correlation | Agranulocytosis | rs145575084
+32519199 | Association | Agranulocytosis | MICA
+32519199 | Association | Agranulocytosis | MICA-AS1
+32737971 | Association | Dengue | MICA
+32737971 | Association | Dengue | MICB
+32791162 | Positive_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | rs41554616
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | CYP2D6
+32791162 | Positive_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Stevens-Johnson Syndrome
+32791162 | Negative_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Pneumonia Pneumocystis
+32791162 | Positive_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Eosinophilia
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | HLA-B
+32791162 | Positive_Correlation | Stevens-Johnson Syndrome | rs41554616
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | NAT2
+32791162 | Positive_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Drug Hypersensitivity
+32791162 | Positive_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Signs and Symptoms
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | GCLC
+32791162 | Positive_Correlation | Stevens-Johnson Syndrome | HLA-B
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | GSTP1
+32791162 | Negative_Correlation | Trimethoprim Sulfamethoxazole Drug Combination | Infections
+32791162 | Association | Stevens-Johnson Syndrome | MICA
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | MICA
+32791162 | Association | MICA | HLA-B
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | CYP2C8
+32791162 | Association | Trimethoprim Sulfamethoxazole Drug Combination | HLA-A
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs1516971
+32831971 | Association | Arthritis Rheumatoid | CCL21
+32831971 | Association | Arthritis Rheumatoid | GATA3
+32831971 | Association | Arthritis Rheumatoid | HLA-A
+32831971 | Association | Arthritis Rheumatoid | MICA
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs951005
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs13426947
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs2240336
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs3806624
+32831971 | Association | Arthritis Rheumatoid | EOMES
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs934734
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs3087243
+32831971 | Association | Arthritis Rheumatoid | HLA-B
+32831971 | Association | Arthritis Rheumatoid | SPRED2
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs26232
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs2275806
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs9979383
+32831971 | Positive_Correlation | Arthritis Rheumatoid | p.S37C
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs4409785
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs595158
+32831971 | Association | Arthritis Rheumatoid | HLA-DRB1
+32831971 | Association | Arthritis Rheumatoid | VPS37C
+32831971 | Association | Arthritis Rheumatoid | CEP57
+32831971 | Association | Arthritis Rheumatoid | RUNX1
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs2596565
+32831971 | Association | Arthritis Rheumatoid | C5orf30
+32831971 | Positive_Correlation | Arthritis Rheumatoid | rs660895
+32831971 | Association | Arthritis Rheumatoid | LINC00824
+32831971 | Association | Arthritis Rheumatoid | 101929739
+32831971 | Association | Arthritis Rheumatoid | STAT4
+32831971 | Association | Arthritis Rheumatoid | PADI4
+32831971 | Association | Arthritis Rheumatoid | CTLA4
+33101298 | Association | KLRK1 | MICB
+33101298 | Association | Squamous Cell Carcinoma of Head and Neck | BTN1A1
+33101298 | Association | Neoplasms | BTN1A1
+33101298 | Association | Squamous Cell Carcinoma of Head and Neck | BTN3A3
+33151039 | Association | Leprosy | MICA
+33151039 | Association | Leprosy | HLA-B
+33537058 | Association | Hypotrichosis | HLA-B
+33537058 | Association | Hypotrichosis | GPX5
+37271218 | Association | Eye Infections Fungal | HLA-B
+37271218 | Association | Behcet Syndrome | rs6062789
+37271218 | Association | Behcet Syndrome | p.X60L
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | DDX60L
+37271218 | Association | Behcet Syndrome | rs76546355
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | p.X60L
+37271218 | Positive_Correlation | Eye Infections Fungal | rs76546355
+37271218 | Association | Dyskinesia Familial with Facial Myokymia | SLCO4A1
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | rs62334264
+37271218 | Association | Behcet Syndrome | DDX60L
+37271218 | Association | Dyskinesia Familial with Facial Myokymia | rs6062789
+37271218 | Association | Behcet Syndrome | rs62334264
+37271218 | Association | Behcet Syndrome | MICA
+37271218 | Association | Eye Infections Fungal | MICA
+37271218 | Association | Behcet Syndrome | HLA-B
+37271218 | Association | Behcet Syndrome | HLA-A
+37271218 | Association | Eye Infections Fungal | HLA-A
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | rs6062789
+37271218 | Association | Behcet Syndrome | SLCO4A1
+37271218 | Association | Behcet Syndrome | PALLD
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | PALLD
+37271218 | Association | Muscular dystrophy congenital with central nervous system involvement | SLCO4A1
+37711200 | Association | Neoplasms | CCL14
+37711200 | Association | Carcinoma Renal Cell | KIF14
+37711200 | Association | Neoplasms | TNFSF13
+37711200 | Association | Neoplasms | CXCL16
+37711200 | Association | Neoplasms | CD276
+37711200 | Association | Neoplasms | KIF14
+37711200 | Association | Neoplasms | TNFRSF14
+38003572 | Association | Behcet Syndrome | CD8A
+38022600 | Association | Pre-Eclampsia | HLA-C
+38022600 | Association | Pre-Eclampsia | HLA-B
+38022600 | Association | Pre-Eclampsia | HLA-DQB1
+38035108 | Association | MICA | HLA-B
+38035108 | Bind | MICA | KLRK1
+38035108 | Association | Neoplasms | MICA
+38979175 | Bind | NCR3 | NCR3LG1
+38979175 | Association | KLRK1 | ULBP2
+38979175 | Bind | KLRK1 | MICB
+39596210 | Association | Carcinoma Squamous Cell | CDKN2A
+41079618 | Bind | KLRK1 | MICB
+41079618 | Association | NCR3LG1 | CD4
+41079618 | Association | HIV Infections | NCR3
+41079618 | Bind | NCR3 | NCR3LG1
+41079618 | Association | HIV Infections | NCR3LG1
+41079618 | Association | HIV Infections | MICB
+41079618 | Association | HIV Infections | KLRK1
+7862157 | Association | Leukemia Myeloid | Runx1
+7862157 | Association | Leukemia Myeloid Acute | RUNX1
+9643569 | Association | Disease | RARA
+9643569 | Association | Leukemia Myeloid Acute | RARA
+9643569 | Association | Leukemia Myeloid Acute | RUNX1T1
+9643569 | Negative_Correlation | Neoplasm Residual | CD8A
+9643569 | Association | Leukemia Myeloid Acute | PML
+9643569 | Association | Disease | PML
+9643569 | Association | Disease | RUNX1T1
+9643569 | Association | Leukemia Myeloid Acute | RUNX1
+9643569 | Association | Disease | RUNX1
+11120804 | Association | Runx1 | Cd4

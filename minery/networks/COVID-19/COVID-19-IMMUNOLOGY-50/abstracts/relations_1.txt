@@ -1,0 +1,530 @@
+11990798 | Association | Anorchia | SOX9
+11990798 | Association | HSPA4 | SOX9
+11990798 | Association | Campomelic Dysplasia | SOX9
+11990798 | Association | Anorchia | SRY
+15746192 | Negative_Correlation | calmidazolium | CALM1
+15746192 | Association | Disorder of Sex Development 46 XY | CALM1
+15889150 | Positive_Correlation | Prostaglandin D2 | SOX9
+15937753 | Negative_Correlation | Ivermectin | Intestinal Pseudo-Obstruction
+15937753 | Negative_Correlation | Ivermectin | Strongyloidiasis
+15937753 | Negative_Correlation | Ivermectin | Malabsorption Syndromes
+17951682 | Association | 46 XX Testicular Disorders of Sex Development | SRY
+31960060 | Negative_Correlation | Ivermectin | Scabies
+31960060 | Negative_Correlation | Ivermectin | Elephantiasis Filarial
+31960060 | Negative_Correlation | Ivermectin | Malaria
+31960060 | Negative_Correlation | Ivermectin | Onchocerciasis
+31960060 | Negative_Correlation | Ivermectin | Neglected Diseases
+31960060 | Negative_Correlation | Ivermectin | Fecal Incontinence
+32020029 | Negative_Correlation | Chloroquine | COVID-19
+32020029 | Negative_Correlation | remdesivir | COVID-19
+32094225 | Association | Coronavirus Infections | SPECC1
+32094225 | Negative_Correlation | remdesivir | COVID-19
+32094225 | Negative_Correlation | remdesivir | Coronavirus Infections
+32119961 | Negative_Correlation | IDX184 | Coronaviridae Infections
+32119961 | Association | Sofosbuvir | RNA Virus Infections
+32119961 | Association | Ribavirin | RNA Virus Infections
+32119961 | Negative_Correlation | Sofosbuvir | Virus Diseases
+32119961 | Negative_Correlation | IDX184 | Virus Diseases
+32119961 | Negative_Correlation | Ribavirin | Virus Diseases
+32119961 | Negative_Correlation | IDX184 | Death
+32119961 | Negative_Correlation | Sofosbuvir | Coronaviridae Infections
+32119961 | Negative_Correlation | Ribavirin | Coronaviridae Infections
+32147628 | Negative_Correlation | Chloroquine | COVID-19
+32147628 | Negative_Correlation | favipiravir | COVID-19
+32147628 | Negative_Correlation | remdesivir | COVID-19
+32147628 | Negative_Correlation | umifenovir | COVID-19
+37638731 | Association | COVID-19 | HLA-A
+37708194 | Association | COVID-19 | HLA-A
+37777360 | Association | COVID-19 | KIR2DL1
+37777360 | Association | COVID-19 | HLA-DRB1
+37777360 | Association | COVID-19 | HLA-A
+37777360 | Association | COVID-19 | BW4
+37777360 | Association | COVID-19 | KIR3DL1
+37777360 | Association | COVID-19 | KIR2DS4
+38742159 | Association | #43740568# | p.S982A
+39173558 | Association | COVID-19 | HLA-C
+39173558 | Association | COVID-19 | HLA-B
+39364548 | Association | Virus Diseases | KIR3DL1
+39364548 | Association | Infections | HLA-B
+39364548 | Association | COVID-19 | KIR3DL1
+39364548 | Positive_Correlation | COVID-19 | KIR3DL3
+39364548 | Association | COVID-19 | HLA-B
+39364548 | Negative_Correlation | Infections | BW4
+39364548 | Association | COVID-19 | HLA-C
+39364548 | Association | Virus Diseases | KIR3DL2
+39364548 | Association | COVID-19 | HLA-A
+39487235 | Association | COVID-19 | HLA-B
+39530176 | Association | COVID-19 | HLA-A
+39684907 | Association | COVID-19 | HLA-B
+39684907 | Association | COVID-19 | HLA-DRB1
+39684907 | Association | COVID-19 | HLA-A
+39684907 | Association | COVID-19 | HLA-DQA1
+40078747 | Association | COVID-19 | HLA-A
+42147305 | Cotreatment | benzonidazole | Metronidazole
+42147305 | Negative_Correlation | benzonidazole | Chagas Disease
+42147305 | Comparison | 4-nitroimidazole | Metronidazole
+42147715 | Association | COVID-19 | MPO
+12764225 | Association | Gonadal Dysgenesis | SRY
+15297880 | Association | EP300 | SRY
+15297880 | Association | SRY | HDAC3
+18585925 | Association | Disorders of Sex Development | SOX9
+18585925 | Association | SOX9 | CALM1
+18585925 | Association | Disorders of Sex Development | XPO1
+18585925 | Association | SRY | CALM1
+18585925 | Association | SOX9 | XPO1
+18585925 | Association | Disorders of Sex Development | SRY
+18585925 | Association | SRY | XPO1
+19349578 | Association | Sox2 | Ipo7
+19349578 | Association | Sox2 | Xpo4
+19349578 | Association | Xpo4 | SRY
+19349578 | Association | Ipo9 | Xpo4
+19349578 | Association | Sox2 | Ipo9
+19349578 | Association | Ipo7 | Xpo4
+19808100 | Association | Cyclic AMP | Kpnb1
+19808100 | Association | Developmental Disabilities | Sry
+19808100 | Association | Calcium | Calm2
+19808100 | Association | 46 XX Testicular Disorders of Sex Development | Sry
+20528776 | Association | SRY | CALM1
+20528776 | Association | 46 XX Testicular Disorders of Sex Development | SRY
+20528776 | Association | 46 XX Testicular Disorders of Sex Development | CALM1
+20528776 | Bind | CETN1 | CALM1
+20528776 | Negative_Correlation | calmidazolium | SRY
+20528776 | Negative_Correlation | calmidazolium | CALM1
+21558314 | Positive_Correlation | Calm2 | Sox9
+21558314 | Association | Sox9 | Sry
+21558314 | Positive_Correlation | Calm2 | Rspo1
+21558314 | Association | SRY | CALM1
+21558314 | Positive_Correlation | Calm2 | Foxl2
+21558314 | Positive_Correlation | SOX9 | SRY
+21558314 | Association | Calm2 | Sry
+21558314 | Association | Kpnb1 | SRY
+24953690 | Association | Calcium | SRY
+24953690 | Association | Calcium | RAN
+27306458 | Association | hypusine | EIF5A
+27306458 | Association | SMAD3 | XPO4
+27306458 | Association | EIF5A | XPO4
+27306458 | Association | XPO4 | SRY
+27306458 | Association | XPO4 | SOX2
+38031143 | Association | Hepatitis C Chronic | HLA-B
+38031143 | Association | Arthritis | MRAP
+38031143 | Association | Infections | MRAP
+38031143 | Association | Arthritis Juvenile | MRAP
+38031143 | Association | Musculoskeletal Diseases | MRAP
+38590857 | Association | COVID-19 | HLA-A
+38590857 | Association | COVID-19 | HLA-DRB1
+38590857 | Association | Inflammation | HLA-A
+39768617 | Association | COVID-19 | HLA-DRB1
+39768617 | Association | COVID-19 | HLA-A
+39768617 | Association | COVID-19 | HLA-DQB1
+39906838 | Association | Lung Diseases Interstitial | RIEG2
+39906838 | Association | Inflammation | IFNG
+39906838 | Association | Skin Manifestations | RIEG2
+39906838 | Association | Citrullinemia | RIEG2
+39906838 | Association | Pulmonary Fibrosis | IFNG
+39928675 | Association | COVID-19 | IL1B
+39928675 | Association | Inflammation | IL1B
+39928675 | Association | Inflammation | FCGR3B
+39928675 | Association | Inflammation | TNF
+39928675 | Association | Soft Tissue Injuries | IL1B
+39928675 | Association | COVID-19 | TNF
+39928675 | Association | Soft Tissue Injuries | TNF
+40065352 | Association | COVID-19 | HLA-A
+40314039 | Association | COVID-19 | rs12979860
+40314039 | Association | Death | rs12979860
+40314039 | Association | COVID-19 | IL6
+40314039 | Association | COVID-19 | rs35803318
+40314039 | Association | Infections | rs12979860
+40314039 | Association | Infections | rs2070788
+40314039 | Association | COVID-19 | rs76635825
+40314039 | Association | COVID-19 | rs2070788
+40314039 | Association | COVID-19 | rs4702
+40314039 | Association | rs2070788 | Infections
+40314039 | Association | COVID-19 | TMPRSS2
+40314039 | Association | Death | rs2070788
+40314039 | Association | rs2070788 | Death
+40314039 | Association | rs12979860 | COVID-19
+40314039 | Association | rs2070788 | COVID-19
+40314039 | Association | COVID-19 | IFNL4
+40314039 | Association | Death | IFNL4
+40314039 | Association | COVID-19 | ACE2
+40314039 | Association | Infections | IFNL4
+40314039 | Association | Infections | TMPRSS2
+40314039 | Association | COVID-19 | LRP1B
+40314039 | Association | COVID-19 | FES
+40314039 | Association | Death | TMPRSS2
+40342296 | Association | Infections | HLA-B
+40342296 | Association | Infections | VTN
+40366340 | Association | COVID-19 | HLA-DRB1
+40366340 | Association | COVID-19 | HLA-A
+40366340 | Association | COVID-19 | HLA-DQB1
+40469303 | Association | HLA-A | CD8A
+40650195 | Association | HLA-B | HLA-E
+40877359 | Association | COVID-19 | HLA-B
+40892914 | Association | COVID-19 | TRBV7-2
+40892914 | Association | COVID-19 | TRAV9-2
+40892914 | Association | COVID-19 | TRBV20OR9-2
+40892914 | Association | tebuthiuron | CD8A
+40892914 | Association | COVID-19 | CD8A
+41012626 | Association | Immune System Diseases | SP110
+41012626 | Association | Immune System Diseases | IL12RB2
+41012626 | Association | COVID-19 | HLA-B
+41012626 | Association | COVID-19 | IL12RB2
+41012626 | Association | Immune System Diseases | IRF7
+41012626 | Association | Immune System Diseases | KMT2D
+41012626 | Association | Immune System Diseases | AK2
+41012626 | Association | COVID-19 | SP110
+41012626 | Association | Immune System Diseases | TAP1
+41012626 | Association | COVID-19 | HLA-DRB1
+41305516 | Association | Respiratory Tract Infections | HLA-A
+41305516 | Association | Hypoxia | HLA-DPB1
+41305516 | Association | Hypoxia | HLA-DQA1
+41314220 | Association | COVID-19 | HLA-DPB1
+41314220 | Association | COVID-19 | HLA-B
+41314220 | Association | COVID-19 | HLA-A
+41314220 | Negative_Correlation | COVID-19 | #3106#
+42146284 | Association | Nicotine | Smoke Inhalation Injury
+42146565 | Negative_Correlation | IL6 | SERPINC1
+42146565 | Positive_Correlation | Diabetes Mellitus Type 2 | F2
+42146565 | Association | Inflammation | F2
+42146565 | Positive_Correlation | F3 | IL6
+42146565 | Positive_Correlation | F3 | TNF
+42146565 | Negative_Correlation | Anemia Sickle Cell | F2
+42146565 | Negative_Correlation | SERPINC1 | TNF
+42146565 | Negative_Correlation | TFPI | TNF
+42146565 | Negative_Correlation | IL6 | TFPI
+42146565 | Positive_Correlation | F3 | IL1B
+42146628 | Association | Lipids | S
+42146704 | Association | Inflammatory Bowel Diseases | NOTCH3
+42146763 | Association | Cholesterol | Infections
+42146763 | Association | BA 1 | S
+42146763 | Bind | S | ACE2
+42146763 | Association | COVID-19 | ACE2
+42146763 | Association | Cholesterol | ACE2
+42146904 | Association | Colorectal Neoplasms | KRAS
+42147191 | Positive_Correlation | Steroids | Hyperglycemia
+42147191 | Association | Blood Glucose | COVID-19
+42147714 | Association | COVID-19 | MPO
+42147892 | Association | Fluorodeoxyglucose F18 | Neoplasm Metastasis
+42147892 | Association | Fluorodeoxyglucose F18 | Neoplasms
+42147892 | Association | Fluorodeoxyglucose F18 | Carcinoma Non-Small-Cell Lung
+16698439 | Positive_Correlation | MICA | IL15
+16698439 | Association | IL2 | JAK3
+16698439 | Positive_Correlation | Tetradecanoylphorbol Acetate | CD4
+16698439 | Bind | MICA | KLRK1
+16698439 | Positive_Correlation | MICA | IL2
+16698439 | Association | IL2 | STAT5A
+16698439 | Positive_Correlation | Ionomycin | MICA
+16698439 | Association | MICA | CD4
+16698439 | Association | IL2 | LCK
+16698439 | Association | IFNG | CD4
+16698439 | Association | IL2 | NFKB1
+16698439 | Positive_Correlation | Tetradecanoylphorbol Acetate | MICA
+16698439 | Positive_Correlation | MICA | IL4
+26971464 | Negative_Correlation | apremilast | PDE4A
+26971464 | Positive_Correlation | Alopecia Areata | Il15
+26971464 | Association | Alopecia Areata | CD8A
+26971464 | Positive_Correlation | Il2 | KLRK1
+26971464 | Association | Alopecia Areata | KCNA3
+26971464 | Association | Alopecia Areata | KLRK1
+26971464 | Positive_Correlation | Il2 | NCAM1
+26971464 | Association | Alopecia Areata | PDE4A
+26971464 | Association | KLRK1 | 1300017J02Rik
+26971464 | Association | Alopecia Areata | 1300017J02Rik
+26971464 | Association | Alopecia Areata | Il2
+26971464 | Positive_Correlation | Alopecia Areata | Ifng
+31375574 | Positive_Correlation | vpu | HLA-E
+31375574 | Association | HLA-E | CD8A
+31375574 | Association | nef | HLA-E
+31375574 | Association | Virus Diseases | HLA-E
+31375574 | Association | Virus Diseases | CD8A
+31629629 | Association | Psoriasis | SPRED1
+31705171 | Association | Neoplasms | CD274
+31705171 | Association | Neoplasms | HLA-A
+31705171 | Association | Leukemia | CD274
+31705171 | Association | Myelodysplastic Syndromes | CD274
+31705171 | Negative_Correlation | Myelodysplastic Syndromes | CD4
+33492566 | Association | COVID-19 | CHEK1
+33492566 | Association | saikosaponin D | Infections
+33492566 | Association | Infections | CHEK1
+33492566 | Association | saikosaponin D | CAT
+33492566 | Association | saikosaponin D | IL6
+33492566 | Association | COVID-19 | CAT
+33492566 | Association | saikosaponin D | CHEK1
+33492566 | Association | saikosaponin D | NOX5
+33492566 | Association | saikosaponin D | JAK3
+33492566 | Negative_Correlation | saikosaponin D | COVID-19
+33542028 | Association | Autoimmune Diseases | TYK2
+33542028 | Negative_Correlation | Oligonucleotides Antisense | TYK2
+33542028 | Association | COVID-19 | TYK2
+33542028 | Association | IFNA1 | TYK2
+33542028 | Association | IL12B | TYK2
+34210790 | Negative_Correlation | nezulcitinib | COVID-19
+35459733 | Negative_Correlation | nezulcitinib | COVID-19
+35459733 | Negative_Correlation | tofacitinib | COVID-19
+35459733 | Negative_Correlation | ruxolitinib | COVID-19
+35459733 | Negative_Correlation | baricitinib | COVID-19
+38004823 | Association | tofacitinib | Viremia
+38004823 | Association | Viremia | NFKB1
+38004823 | Negative_Correlation | 4-(4-fluorophenyl)-2-(4-hydroxyphenyl)-5-(4-pyridyl)imidazole | IL10
+38004823 | Association | 4-(4-fluorophenyl)-2-(4-hydroxyphenyl)-5-(4-pyridyl)imidazole | Viremia
+38004823 | Negative_Correlation | Inflammation | IL10
+38004823 | Negative_Correlation | tofacitinib | IL10
+38004823 | Negative_Correlation | STA-21 | IL10
+38004823 | Negative_Correlation | 3-(4-methylphenylsulfonyl)-2-propenenitrile | NFKB1
+38004823 | Positive_Correlation | Viremia | IL10
+38004823 | Association | 3-(4-methylphenylsulfonyl)-2-propenenitrile | Viremia
+38004823 | Association | IL10 | NFKB1
+38004823 | Negative_Correlation | 3-(4-methylphenylsulfonyl)-2-propenenitrile | IL10
+38004823 | Negative_Correlation | STA-21 | Viremia
+38263353 | Positive_Correlation | PF-06651600 | Nasopharyngitis
+38263353 | Association | Alopecia Areata | JAK3
+38263353 | Negative_Correlation | PF-06651600 | Alopecia Areata
+38263353 | Negative_Correlation | PF-06651600 | JAK3
+38263353 | Negative_Correlation | PF-06651600 | Skin Neoplasms
+38263353 | Association | PF-06651600 | Cardiovascular Diseases
+38263353 | Positive_Correlation | PF-06651600 | Herpes Zoster
+38263353 | Negative_Correlation | PF-06651600 | TEC
+38263353 | Positive_Correlation | PF-06651600 | Headache
+39611146 | Association | Post-Acute COVID-19 Syndrome | JAK3
+39611146 | Positive_Correlation | Severe Combined Immunodeficiency | c.1202T>C
+39611146 | Positive_Correlation | c.1202T>C | Severe Combined Immunodeficiency
+39611146 | Positive_Correlation | Severe Combined Immunodeficiency | p.L401P
+39611146 | Association | Post-Acute COVID-19 Syndrome | p.L401P
+39611146 | Association | Severe Combined Immunodeficiency | JAK3
+39611146 | Association | Post-Acute COVID-19 Syndrome | c.1202T>C
+39611146 | Association | c.1202T>C | Post-Acute COVID-19 Syndrome
+40410684 | Association | Respiratory Tract Diseases | JAK3
+40410684 | Association | Inflammation | JAK3
+40410684 | Association | COVID-19 | JAK3
+40872614 | Negative_Correlation | pyrimidine | Inflammation
+40872614 | Cotreatment | pyrimidine | benzimidazole
+40872614 | Negative_Correlation | benzimidazole | Alzheimer Disease
+40872614 | Negative_Correlation | abemaciclib | Breast Neoplasms
+40872614 | Negative_Correlation | pyrimidine | Alzheimer Disease
+40872614 | Negative_Correlation | benzimidazole | Inflammation
+40962674 | Association | COVID-19 | HLA-DRB1
+41633309 | Association | COVID-19 | HLA-A
+41659846 | Association | COVID-19 | CMTM8
+41659846 | Association | CMTM8 | S
+41659846 | Association | CEACAM8 | CMTM8
+41702968 | Association | COVID-19 | HLA-C
+41702968 | Association | COVID-19 | HLA-B
+42148226 | Positive_Correlation | Lipopolysaccharides | IL1B
+42148226 | Positive_Correlation | Lipopolysaccharides | Acute Lung Injury
+42148352 | Negative_Correlation | Azathioprine | Autoimmune Diseases
+42148352 | Negative_Correlation | Azathioprine | COVID-19
+42148352 | Negative_Correlation | Azathioprine | Colitis Ulcerative
+42148352 | Negative_Correlation | Azathioprine | Hepatitis Autoimmune
+42148352 | Negative_Correlation | Azathioprine | Jaundice
+42148571 | Association | Infections | ORF1ab
+42148571 | Association | Infections | S
+42148571 | Association | Infections | N
+42148826 | Positive_Correlation | Heparin | Hemorrhage
+42148826 | Negative_Correlation | Heparin | Blood Coagulation Disorders
+42148826 | Negative_Correlation | Heparin | Respiratory Insufficiency
+42148826 | Positive_Correlation | Heparin | Thrombocytopenia
+42148826 | Negative_Correlation | Heparin | Inflammation
+42148826 | Negative_Correlation | Heparin | COVID-19
+42149301 | Negative_Correlation | Death | PLG
+28317943 | Negative_Correlation | vpu | NFKB1
+28317943 | Negative_Correlation | vpu | BST2
+28317943 | Negative_Correlation | vpu | SLC38A1
+28317943 | Negative_Correlation | vpu | CD4
+28317943 | Association | vpu | HLA-C
+28317943 | Association | Infections | vpu
+28494720 | Association | HIV Infections | rs8321
+28494720 | Association | HIV Infections | rs3869068
+28494720 | Association | HIV Infections | ZNRD1
+28494720 | Association | HIV Infections | ZNRD1ASP
+28704647 | Association | HLA-C | KIR2DL4
+28735348 | Bind | CD4 | CD8A
+28735348 | Association | HIV Infections | HLA-C
+28735348 | Association | HLA-B | CD8A
+28735348 | Association | HLA-C | CD8A
+29023371 | Association | HIV Infections | HLA-A
+29107145 | Association | IL4 | CD4
+29107145 | Association | IFNG | CD4
+29237835 | Association | nef | HLA-A
+29237835 | Association | HIV Infections | HLA-A
+29237835 | Association | gag-pol | HLA-A
+29321314 | Association | Infections | HLA-B
+29528943 | Association | HLA-A | KIR3DL1
+29528943 | Association | HIV Infections | HLA-B
+29528943 | Association | HIV Infections | HLA-A
+29528943 | Association | HIV Infections | KIR2DL2
+29528943 | Association | HIV Infections | KIR3DL1
+30021886 | Association | IFNG | PDCD1
+30021886 | Association | Melanoma | B2M
+30021886 | Association | Melanoma | CTLA4
+30021886 | Association | Melanoma | HLA-A
+30021886 | Association | Melanoma | IFNG
+30021886 | Association | Melanoma | HLA-C
+30021886 | Association | Melanoma | HLA-B
+30021886 | Association | Melanoma | PDCD1
+30520960 | Association | HLA-C | KIR2DL3
+30520960 | Association | HIV Infections | HLA-A
+30520960 | Association | Viremia | KIR2DL3
+30520960 | Association | HIV Infections | KIR3DL1
+30520960 | Association | Acquired Immunodeficiency Syndrome | KIR2DL3
+30520960 | Association | HLA-A | KIR3DL1
+30520960 | Association | Viremia | HLA-C
+30669479 | Bind | IL4 | IL22
+30669479 | Association | Abortion Habitual | CD4
+30669479 | Bind | TBX21 | IL22
+30669479 | Association | Abortion Spontaneous | IL22
+30669479 | Association | IFNG | IL22
+30669479 | Association | IL4 | CD4
+30669479 | Association | GATA3 | IL22
+30669479 | Bind | IL17A | IL22
+30669479 | Association | IL22 | CD4
+30669479 | Bind | AHR | IL22
+30669479 | Association | IL22 | RORC
+30669479 | Association | Abortion Habitual | IL22
+31511383 | Association | KIR2DL3 | CCL4
+31511383 | Association | KIR3DL1 | LAMP1
+31511383 | Association | IFNG | KIR2DL2
+31511383 | Association | HIV Infections | HLA-A
+31511383 | Negative_Correlation | Acquired Immunodeficiency Syndrome | KIR3DL1
+31511383 | Positive_Correlation | HLA-C | KIR2DL2
+31511383 | Association | HLA-A | LAMP1
+31511383 | Association | KIR2DL2 | LAMP1
+31511383 | Association | HLA-A | IFNG
+31511383 | Association | KIR2DL3 | LAMP1
+31511383 | Association | IFNG | KIR2DL3
+31511383 | Positive_Correlation | HLA-C | KIR2DL3
+31511383 | Negative_Correlation | HIV Infections | KIR3DL1
+31511383 | Association | IFNG | KIR2DL1
+31511383 | Association | HIV Infections | HLA-C
+31511383 | Positive_Correlation | HLA-C | KIR2DL1
+31511383 | Association | HLA-A | CCL4
+31511383 | Association | HIV Infections | HLA-B
+31511383 | Association | KIR2DL1 | LAMP1
+31511383 | Positive_Correlation | KIR2DL1 | CCL4
+31511383 | Association | HIV Infections | CD4
+32027612 | Negative_Correlation | MLC1 | KIR2DL2
+32027612 | Association | HIV Infections | KIR2DL2
+32027612 | Association | HIV Infections | KIR3DL2
+32501836 | Association | KIR2DL3 | CD4
+32665270 | Association | Acquired Immunodeficiency Syndrome | HLA-C
+32665270 | Association | HIV Infections | HLA-C
+32665270 | Association | Infections | HLA-C
+32665270 | Negative_Correlation | vpu | HLA-C
+32724101 | Association | Autoimmune Diseases | CTSH
+32724101 | Association | CD59 Deficiency | CTSH
+33031103 | Association | Infections | p.S653K,Q
+33031103 | Association | gag-pol | HLA-A
+33031103 | Association | Infections | CD4
+33031103 | Association | Infections | p.S653A,T
+33031103 | Association | Infections | gag-pol
+33175614 | Association | Virus Diseases | CD8A
+33175614 | Association | Virus Diseases | CD4
+33815410 | Association | HLA-A | KIR2DL4
+35371005 | Association | COVID-19 | CXCR3
+35371005 | Association | COVID-19 | CXCR6
+35371005 | Association | COVID-19 | CCR5
+35371005 | Association | Influenza Human | CXCR3
+35371005 | Association | Influenza Human | CXCR6
+35371005 | Association | Influenza Human | CCR5
+35714803 | Association | COVID-19 | HLA-A
+35714803 | Association | COVID-19 | FURIN
+35714803 | Association | COVID-19 | AP2B1
+35714803 | Association | COVID-19 | TNF
+35714803 | Association | COVID-19 | TMPRSS2
+35714803 | Association | COVID-19 | TLL1
+35714803 | Association | COVID-19 | CCR5
+35749425 | Association | Multiple Organ Failure | CCR2
+35749425 | Positive_Correlation | Fibrosis | CCR5
+35749425 | Negative_Correlation | cenicriviroc | CCR5
+35749425 | Association | COVID-19 | CCR5
+35749425 | Association | Inflammation | CCR2
+35749425 | Negative_Correlation | cenicriviroc | Non-alcoholic Fatty Liver Disease
+35749425 | Association | Non-alcoholic Fatty Liver Disease | CCR5
+35749425 | Negative_Correlation | Dexamethasone | COVID-19
+35749425 | Negative_Correlation | cenicriviroc | Respiratory Insufficiency
+35749425 | Association | COVID-19 | CCR2
+35749425 | Association | Fibrosis | CCR2
+35749425 | Negative_Correlation | cenicriviroc | Inflammation
+35749425 | Cotreatment | cenicriviroc | Dexamethasone
+35749425 | Association | Non-alcoholic Fatty Liver Disease | CCR2
+35749425 | Negative_Correlation | cenicriviroc | Multiple Organ Failure
+35749425 | Negative_Correlation | cenicriviroc | CCR2
+35749425 | Association | Multiple Organ Failure | CCR5
+35749425 | Association | Inflammation | CCR5
+35749425 | Negative_Correlation | cenicriviroc | COVID-19
+35751199 | Association | COVID-19 | EEF1A1
+35751199 | Negative_Correlation | 2-(2-amino-3-methoxyphenyl)-4H-1-benzopyran-4-one | Asthma
+35751199 | Association | Asthma | NPM1
+35751199 | Association | Asthma | DDX5
+35751199 | Association | Asthma | UBA52
+35751199 | Association | Asthma | SRSF1
+35751199 | Association | COVID-19 | DDX5
+35751199 | Association | Asthma | ITGB1
+35751199 | Association | Asthma | PXN
+35751199 | Association | Asthma | CCR5
+35751199 | Association | Asthma | FN1
+35751199 | Association | Asthma | IL1A
+35751199 | Association | COVID-19 | EGR1
+35751199 | Association | COVID-19 | IL1A
+35751199 | Association | COVID-19 | IRF8
+35751199 | Association | Asthma | EEF1A1
+35751199 | Association | Asthma | IRF8
+35751199 | Negative_Correlation | Wortmannin | Asthma
+35751199 | Association | Asthma | VEGFA
+35751199 | Association | Asthma | EIF4E
+35751199 | Association | COVID-19 | VEGFA
+35751199 | Association | Asthma | EGR1
+35751199 | Association | Asthma | XPO1
+35751199 | Association | COVID-19 | UBA52
+35763308 | Association | c.138C>T | Coronavirus Infections
+35763308 | Association | c.138C>T | Death
+35763308 | Association | Coronavirus Infections | p.V64I
+35763308 | Association | c.2518A>G | Death
+35763308 | Association | Death | p.V64I
+35763308 | Association | c.2518A>G | Coronavirus Infections
+35763308 | Positive_Correlation | c.2518A>G | COVID-19
+35763308 | Association | g.55029A>G | Coronavirus Infections
+35763308 | Association | Death | CCR2
+35763308 | Association | Coronavirus Infections | CXCR4
+35763308 | Association | Coronavirus Infections | CCL2
+35763308 | Association | Coronavirus Infections | CCR2
+35763308 | Association | Coronavirus Infections | CCR5
+35763308 | Association | Death | CCL2
+35763308 | Association | COVID-19 | CCL2
+35763308 | Association | Coronavirus Infections | CXCL12
+35763308 | Association | Death | CXCR4
+37063893 | Association | Leukemia Large Granular Lymphocytic | CD8A
+37063893 | Association | KLRD1 | CD8A
+37063893 | Association | Lymphoproliferative Disorders | CD8A
+37063893 | Association | Myositis Inclusion Body | CD8A
+41854333 | Association | Bacterial Infections | SIGLEC1
+41854333 | Bind | Gangliosides | SIGLEC1
+41854333 | Association | SIGLEC1 | CD4
+41854333 | Association | Virus Diseases | SIGLEC1
+41854333 | Association | COVID-19 | SIGLEC1
+41854333 | Association | Gonorrhea | SIGLEC1
+41854333 | Association | Influenza Human | SIGLEC1
+41858408 | Association | TRBV20OR9-2 | CD8A
+41858408 | Association | Neoplasms | CD4
+41858408 | Positive_Correlation | CD4 | CD8A
+41858408 | Association | TRBV20OR9-2 | CD4
+41858408 | Association | Neoplasms | TRBV20OR9-2
+41884833 | Association | Inflammation | TNFRSF1A
+41884833 | Association | Inflammation | TNF
+41893738 | Association | COVID-19 | CD8A
+41893738 | Association | Neoplasms | CXCL13
+41893738 | Association | COVID-19 | CD4
+41893738 | Association | Neoplasms | CRTAM
+41939860 | Association | Huntington Disease | ACE2
+41941698 | Association | TNF | CD4
+41941698 | Association | IFNG | CD4
+41961589 | Negative_Correlation | Infections | CD8A
+41961721 | Association | Anthropophobia | CD4
+41972683 | Positive_Correlation | NFKB1 | TLR4
+41994288 | Association | Anthropophobia | p.D614G
+41994288 | Association | Anthropophobia | CD4
+41999211 | Association | Cytomegalovirus Infections | CD4
+41999211 | Association | Inflammation | TNF
+41999211 | Association | Cytomegalovirus Infections | CD8A
+41999211 | Negative_Correlation | Cytomegalovirus Infections | IFNG
+41999211 | Association | COVID-19 | CD4
+41999211 | Association | IFNG | CD4
