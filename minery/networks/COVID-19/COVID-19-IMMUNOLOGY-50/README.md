@@ -37,7 +37,7 @@ ligands.pl: Contains only entities of the "chemical" type present in the knowled
 
 ontologyGO.pl: A Prolog knowledge base that describes the Gene Ontology trees for each of the genes present in the knowledge base.
 
-ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree for each of the genes present in the knowledge base.
+ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree for the genes, proteins and chemicals present in the knowledge base.
 
 wellKnownRules.pl: A Prolog knowledge base containing logical rules of the form "A if B," which describes the MeSH identity tree for each of the genes present in the knowledge base. wellKnownRules.pl is constructed from ontologyMESH.pl. Eventually, it will also contain the rules for ontologyGO.pl. Its purpose is to facilitate programming tasks in Prolog.
 
