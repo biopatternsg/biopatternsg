@@ -16,7 +16,10 @@ minedObjects.txt: Contains all standard identifiers currently defined for the co
 
 minedObjects.pl: Provides the information found in minedObjects.txt in Prolog format, along with logical rules that allow access to the identity hierarchy (tree) constructed from MeSH. This Prolog-formatted file facilitates the system’s inference processes.
 
-aligned.pl: A report indicating the degree of equivalence between the identifiers provided by the modeler in expert_objects.txt and the identifiers used by PubTator through its normalization models. It is crucial for the modeler to know exactly how the AI ​​names its objects; this report assists the modeler in aligning their identifiers with the corresponding equivalents identified by the AI. synonyms.pl: A report that includes all objects present in the kBase.pl knowledge base, along with the synonyms recognized by the AI ​​for each of them; this is useful for assisting modelers during the identifier alignment process.
+aligned.pl: A report indicating the degree of equivalence between the identifiers provided by the modeler in expert_objects.txt and the identifiers used by PubTator through its normalization models. It is crucial for the modeler to know exactly how the AI ​​names its objects; this report assists the modeler in aligning their identifiers with the corresponding equivalents identified by the AI.
+
+synonyms.pl: A report that includes all objects present in the kBase.pl knowledge base, along with the synonyms recognized by the AI ​​for each of them; this is useful for assisting modelers during the identifier alignment process.
+
 biotypes-kbs directory: Contains files that detail the various objects present in the knowledge base. It includes the following files: biotypes.pl, genes.pl, disease.pl, variants.pl, species.pl, cell_lines.pl, and ligands.pl.
 
 biotypes-kb directory: Contains files that describe all entities present in kBase.pl, along with their corresponding type definitions. It includes the following files: biotypes.pl, disease.pl, species.pl, cell_lines.pl, genes.pl, ligands.pl, and variants.pl.
