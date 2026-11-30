@@ -2,7 +2,7 @@ BioPatternsg constructs gene regulatory networks from a core set of biological e
 
 A modeling experiment using Biopatternsg generates various outputs organized into knowledge bases and directories; here, we describe these outputs and provide a guide for reproducing the results of their analysis using generative AI. 
 
-#Description of the pipeline outputs – in modeling mode:#
+# ** Description of the pipeline outputs – in modeling mode:#
 
 kBase.pl: Contains the general list of regulatory events proposed by the system for the collection of objects of interest.
 
