@@ -20,8 +20,6 @@ aligned.pl: A report indicating the degree of equivalence between the identifier
 
 synonyms.pl: A report that includes all objects present in the kBase.pl knowledge base, along with the synonyms recognized by the AI ​​for each of them; this is useful for assisting modelers during the identifier alignment process.
 
-biotypes-kbs directory: Contains files that detail the various objects present in the knowledge base. It includes the following files: biotypes.pl, genes.pl, disease.pl, variants.pl, species.pl, cell_lines.pl, and ligands.pl.
-
 biotypes-kb directory: Contains files that describe all entities present in kBase.pl, along with their corresponding type definitions. It includes the following files: biotypes.pl, disease.pl, species.pl, cell_lines.pl, genes.pl, ligands.pl, and variants.pl.
 
 biotypes.pl: Contains all entities present in kBase.pl, along with their corresponding type definitions.
