@@ -2,7 +2,7 @@ BioPatternsg constructs gene regulatory networks from a core set of biological e
 
 A modeling experiment using Biopatternsg generates various outputs organized into knowledge bases and directories; here, we describe these outputs and provide a guide for reproducing the results of their analysis using generative AI. Biopatternsg generates other outputs in analysis mode, all of which are based on the use of logical AI; this defines Biopatternsg in analysis mode. For further details, we recommend the paper cited below:
 
-
+Lopez, J., Dávila, J., Martínez, R., Ramírez, Y. & Bastidas, M. (2026). An AI-assisted pipeline to model and analyze gene regulatory networks. Journal of Bioinformatics and Genomics, 2(32). https://doi.org/10.60797/jbg.2026.32.1. Date accessed: 07 Sep. 2026.
 
 ### Description of the pipeline outputs – in modeling mode:
 
