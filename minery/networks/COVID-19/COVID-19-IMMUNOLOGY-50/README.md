@@ -66,13 +66,11 @@ At this stage, the contents of the experiment folder reflect the state of the ex
 
 6. Review the symbol-alignment prompt, `generic_alignments_prompt.txt`, located in the `ia-prompts/` folder.
 
-7. Copy the `reference-reports/` folder into the experiment folder.
+7. Launch OpenCode.
 
-8. Launch OpenCode.
+8. Provide the `generic_alignments_prompt.txt` prompt.
 
-9. Provide the `generic_alignments_prompt.txt` prompt.
-
-10. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
+9. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
 
 
