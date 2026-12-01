@@ -72,9 +72,9 @@ At this stage, the contents of the experiment folder reflect its state upon comp
 
 9. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
-Once the prompt executes, the `aligned_reports` folder becomes visible. It contains, among other items, the `original_and_substitutions.tsv` report, which allows the review of the alignment proposed by the generative AI. This folder also contains `expert_objects.txt` and `aligned.pl`—updated versions of the original files, adjusted according to the alignments suggested by the generative AI. The purpose of these reports is to assist the modeler in determining the final list of objects to be used in the subsequent analysis of the modeling results. Once these reports have been curated, the collection of objects for the ongoing study will be finalized and stored in the `expert_objects.txt` file, located within the `aligned_reports` folder. This will be essential for the phase of the work conducted using the logical AI (details in section 3 - on process). 
+Once the prompt executes, the `aligned_reports` folder becomes visible. It contains, among other items, the `original_and_substitutions.tsv` report, which allows the review of the alignment proposed by the generative AI. This folder also contains `expert_objects.txt` and `aligned.pl`—updated versions of the original files, adjusted according to the alignments suggested by the generative AI. The purpose of these reports is to assist the modeler in determining the final list of objects to be used in the subsequent analysis of the modeling results. Once these reports have been curated, the collection of objects for the ongoing study will be finalized and stored in the `expert_objects.txt` file, located within the `aligned_reports` folder. This will be essential for the phase of the work conducted using the logical AI (details in section 3 - in progress). 
 
-Next, we execute the prompt designed to perform a general analysis of the various outputs from the modeling process; this will also help narrow down the search space for the subsequent analysis based on logic-based AI (details in section 3 - on process).
+Next, we execute the prompt designed to perform a general analysis of the various outputs from the modeling process; this will also help narrow down the search space for the subsequent analysis based on logic-based AI (details in section 3 - in progress).
 
 10. Please carefully read the `generic_analysis_prompt.txt` prompt located in the `ia-prompts` folder.
 
@@ -84,14 +84,9 @@ Next, we execute the prompt designed to perform a general analysis of the variou
 
 13. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
-14. Once the prompt execution is complete, the `reports/` folder becomes accessible; of particular note is the report titled `05_hypothesis.txt`.
+14. 14. Once the prompt execution is complete, the `reports/` folder becomes accessible; for now, we highlight the report titled `05_hypothesis.txt` within it.
 
 
 ### 3. Guide for Using Logic AI:
 
-- On process
-
-
-
-
-
+- In progress
