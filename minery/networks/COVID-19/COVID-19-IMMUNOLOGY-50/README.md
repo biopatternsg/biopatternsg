@@ -58,7 +58,7 @@ The following steps describe how to execute the prompts available in the `ia-pro
 
 3. Remove the `ia-prompts/`, `aligned-reports/`, `reference-reports/`, and `reports/` folders. It is recommended to move them elsewhere for future use.
 
-At this stage, the contents of the experiment folder reflect the state of the experiment upon completion of the modeling phase.
+At this stage, the contents of the experiment folder reflect the state upon completion of the modeling phase.
 
 4. It is recommended to review the contents of the experiment using the descriptions of the files and directories provided above.
 
