@@ -52,7 +52,7 @@ The following steps describe how to execute the prompts available in the `ia-pro
 
 **Steps:**
 
-1. Clone the `biopatternsg` repository (branch: `runnable`), as described in section 6 of the [system's wiki](https://github.com/biopatternsg/biopatternsg/wiki/Biopatternsg:-tutorial,-downloading-and-installation).
+1. Clone the `biopatternsg` repository (branch: `runnable`), as described in section 6 of the [system's wiki](https://github.com/biopatternsg/biopatternsg/wiki/Biopatternsg:-tutorial,-downloading-and-installation)
 
 2. Launch the Ghostty application and navigate to the `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50` folder.
 
