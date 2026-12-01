@@ -2,7 +2,7 @@ BioPatternsg constructs Molecular Interaction Networks (MIMs) from a core set of
 
 A modeling experiment using Biopatternsg generates various outputs organized into knowledge bases and directories; here, we describe these outputs and provide a guide for reproducing the results of their analysis using generative AI. Biopatternsg generates other outputs in analysis mode, all of which are based on the use of logical AI; this defines Biopatternsg in analysis mode. For further details, we recommend the paper cited below:
 
-Lopez, J., Dávila, J., Martínez, R., Ramírez, Y. & Bastidas, M. (2026). An AI-assisted pipeline to model and analyze gene regulatory networks. Journal of Bioinformatics and Genomics, 2(32). https://doi.org/10.60797/jbg.2026.32.1. Date accessed: 07 Sep. 2026.
+Lopez, J., Dávila, J., Martínez, R., Ramírez, Y., & Bastidas, M. (2026). An AI-assisted pipeline to model and analyze gene regulatory networks. Journal of Bioinformatics and Genomics, 2(32). https://doi.org/10.60797/jbg.2026.32.1. Date accessed: 07 Sep. 2026.
 
 ### Description of the pipeline outputs – in modeling mode:
 
@@ -43,6 +43,36 @@ ontologyGO.pl: A Prolog knowledge base that describes the Gene Ontology trees fo
 ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree for the genes, proteins and chemicals present in the knowledge base.
 
 wellKnownRules.pl: A Prolog knowledge base containing logical rules of the form "A if B," which describes the MeSH identity tree for each of the genes present in the knowledge base. wellKnownRules.pl is constructed from ontologyMESH.pl. Eventually, it will also contain the rules for ontologyGO.pl. Its purpose is to facilitate programming tasks in Prolog.
+
+### Guide for Using Generative AI:
+
+The following steps describe how to execute the prompts available in the `ia-prompts/` directory to generate the reports found in the `reports/` directory.
+
+**Requirements**: Ghostty 1.1.3, OpenCode 1.19.4, and the generative AI model DeepSeek V4.1 Flash.
+
+**Steps:**
+
+1. Clone the `biopatternsg` repository (branch: `runnable`), as described in section 6 of the system wiki.
+
+2. Launch the Ghostty application and navigate to the `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50` folder.
+
+3. Remove the `ia-prompts/`, `aligned-reports/`, `reference-reports/`, and `reports/` folders. It is recommended to move them elsewhere for future use.
+
+At this stage, the contents of the experiment folder reflect the state of the experiment upon completion of the modeling phase.
+
+4. It is recommended to review the contents of the experiment using the descriptions of the files and directories provided above.
+
+5. Copy the `expert_objects.txt` file from `data/COVID-19/COVID-19-IMMUNOLOGY-50` into the experiment folder: `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50`.
+
+6. Review the symbol-alignment prompt, `generic_alignments_prompt.txt`, located in the `ia-prompts/` folder.
+
+7. Copy the `reference-reports/` folder into the experiment folder.
+
+8. Launch OpenCode.
+
+9. Provide the `generic_alignments_prompt.txt` prompt.
+
+10. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
 
 
