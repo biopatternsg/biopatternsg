@@ -4,7 +4,7 @@ A modeling experiment using Biopatternsg generates various outputs organized int
 
 Lopez, J., Dávila, J., Martínez, R., Ramírez, Y., & Bastidas, M. (2026). An AI-assisted pipeline to model and analyze gene regulatory networks. Journal of Bioinformatics and Genomics, 2(32). https://doi.org/10.60797/jbg.2026.32.1. Date accessed: 07 Sep. 2026.
 
-### Description of the pipeline outputs – in modeling mode:
+### 1. Description of the pipeline outputs – in modeling mode:
 
 kBase.pl: Contains the general list of regulatory events proposed by the system for the collection of objects of interest.
 
@@ -44,7 +44,7 @@ ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree f
 
 wellKnownRules.pl: A Prolog knowledge base containing logical rules of the form "A if B," which describes the MeSH identity tree for each of the genes present in the knowledge base. wellKnownRules.pl is constructed from ontologyMESH.pl. Eventually, it will also contain the rules for ontologyGO.pl. Its purpose is to facilitate programming tasks in Prolog.
 
-### Guide for Using Generative AI:
+### 2. Guide for Using Generative AI:
 
 The following steps describe how to execute the prompts available in the `ia-prompts/` directory to generate the reports found in the `reports/` directory.
 
@@ -71,6 +71,27 @@ At this stage, the contents of the experiment folder reflect its state upon comp
 8. Provide the `generic_alignments_prompt.txt` prompt.
 
 9. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
+
+Once the prompt executes, the `aligned_reports` folder becomes visible. It contains, among other items, the `original_and_substitutions.tsv` report, which allows the review of the alignment proposed by the generative AI. This folder also contains `expert_objects.txt` and `aligned.pl`—updated versions of the original files, adjusted according to the alignments suggested by the generative AI. The purpose of these reports is to assist the modeler in determining the final list of objects to be used in the subsequent analysis of the modeling results. Once these reports have been curated, the collection of objects for the ongoing study will be finalized and stored in the `expert_objects.txt` file, located within the `aligned_reports` folder. This will be essential for the phase of the work conducted using the logical AI (details in section 3 - on process). 
+
+Next, we execute the prompt designed to perform a general analysis of the various outputs from the modeling process; this will also help narrow down the search space for the subsequent analysis based on logic-based AI (details in section 3 - on process).
+
+10. Please carefully read the `generic_analysis_prompt.txt` prompt located in the `ia-prompts` folder.
+
+11. Copy the `reference_reports` folder into `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50`.
+
+12. Provide the prompt mentioned in step 10 to OpenCode.
+
+13. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
+
+14. Once the prompt execution is complete, the `reports/` folder becomes accessible; of particular note is the report titled `05_hypothesis.txt`.
+
+
+### 3. Guide for Using Logic AI:
+
+- On process
+
+
 
 
 
