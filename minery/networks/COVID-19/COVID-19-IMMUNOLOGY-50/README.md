@@ -40,7 +40,7 @@ ligands.pl: Contains only entities of the "chemical" type present in the knowled
 
 ontologyGO.pl: A Prolog knowledge base that describes the Gene Ontology trees for each of the genes present in the knowledge base.
 
-ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree for the genes, proteins and chemicals present in the knowledge base.
+ontologyMESH.pl: A Prolog knowledge base that describes the MeSH identity tree for the genes, proteins, and chemicals present in the knowledge base.
 
 wellKnownRules.pl: A Prolog knowledge base containing logical rules of the form "A if B," which describes the MeSH identity tree for each of the genes present in the knowledge base. wellKnownRules.pl is constructed from ontologyMESH.pl. Eventually, it will also contain the rules for ontologyGO.pl. Its purpose is to facilitate programming tasks in Prolog.
 
@@ -52,7 +52,7 @@ The following steps describe how to execute the prompts available in the `ia-pro
 
 **Steps:**
 
-1. Clone the `biopatternsg` repository (branch: `runnable`), as described in section 6 of the [system's wiki](https://github.com/biopatternsg/biopatternsg/wiki/Biopatternsg:-tutorial,-downloading-and-installation)
+1. Clone the `biopatternsg` repository (branch: `runnable`), as described in section 6 of the [system's wiki](https://github.com/biopatternsg/biopatternsg/wiki).
 
 2. Launch the Ghostty application and navigate to the `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50` folder.
 
