@@ -80,11 +80,13 @@ Next, we execute the prompt designed to perform a general analysis of the variou
 
 11. Copy the `reference_reports` folder into `minery/networks/COVID-19/COVID-19-IMMUNOLOGY-50`.
 
-12. Provide the prompt mentioned in step 10 to OpenCode.
+12. Provide the prompt to OpenCode.
 
 13. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
-14. Once the prompt execution is complete, the `reports/` folder becomes accessible; for now, we highlight the report titled `05_hypothesis.txt` within it.
+14. Once the prompt execution is complete, the `reports/` folder becomes accessible.
+    
+15. From the folder reports/, review the report titled `05_hypothesis.txt` to see how the generative AI has completed one of the tasks indicated in the prompt. Other reports are available, and they include a description of their function.
 
 
 ### 3. Guide for Using Logic AI:
