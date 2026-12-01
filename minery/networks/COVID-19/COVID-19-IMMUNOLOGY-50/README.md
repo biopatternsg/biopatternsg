@@ -84,7 +84,7 @@ Next, we execute the prompt designed to perform a general analysis of the variou
 
 13. Respond to any requests for clarification from OpenCode, then proceed with the execution of the prompt.
 
-14. 14. Once the prompt execution is complete, the `reports/` folder becomes accessible; for now, we highlight the report titled `05_hypothesis.txt` within it.
+14. Once the prompt execution is complete, the `reports/` folder becomes accessible; for now, we highlight the report titled `05_hypothesis.txt` within it.
 
 
 ### 3. Guide for Using Logic AI:
